@@ -1,0 +1,6 @@
+# Starting dependencies. Pin the exact versions used for the final reproducible run.
+numpy
+pandas
+scikit-learn
+matplotlib
+jupyter
