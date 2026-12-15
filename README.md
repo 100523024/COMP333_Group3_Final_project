@@ -1,89 +1,39 @@
 # COMP333: Football Prediction with an LLM-Assisted Pipeline
 
-**Repository:** [100523024/comp333](https://github.com/100523024/comp333)
+Predict football match outcomes using Football-Data match records and Transfermarkt squad valuations. The project uses two different LLMs to support the data science workflow and compares a trained classifier with direct LLM predictions.
 
-Predict home wins, draws, and away wins using Football-Data match records and Transfermarkt squad valuations. Compare a trained pipeline with direct LLM predictions, and document how the team validates and improves suggestions from two different LLMs.
+**Status:** Empty project workspace. Data, notebooks, prompt records, results, and the final presentation will be added by the team.
 
-**Status: project setup.** This repository contains the collaboration plan and experiment templates. The team's existing Part 1 exports, completed pipeline, actual LLM responses, measured results, and final slides still need to be added. Empty result templates do not represent completed experiments.
+## Folders
 
-## Start here
-
-1. Follow the [sequential team plan](docs/team-plan.md). **Adrian is Person 1**; assign names to Persons 2-6.
-2. Adrian starts with the [first-part checklist](docs/adrian-first-part.md): original inputs, awareness probes, integration, fixed splits and an executable baseline.
-3. Each person receives and extends the previous person's complete package using the [handoff contract](docs/handoff-contract.md) and [experiment plan](docs/experiment-plan.md).
-4. Each contributor saves their own prompts, full responses, checks, and decisions in [prompts/](prompts/README.md).
-5. Start from the [starter notebook](notebooks/00_project_starter.ipynb) and extend one working `notebooks/final_pipeline.ipynb`. Person 4 verifies the completed pipeline.
-6. Record real scores in [results/](results/README.md), complete the [presentation outline](docs/presentation-outline.md), and work through the [submission checklist](docs/submission-checklist.md).
-
-[Open the starter notebook in Colab](https://colab.research.google.com/github/100523024/comp333/blob/main/notebooks/00_project_starter.ipynb). This opens the repository's starter; the final team-owned Colab link and instructor/TA sharing are still pending.
-
-## Project decisions
-
-| Item | Agreed starting proposal / status |
+| Folder | Purpose |
 | --- | --- |
-| Task | Three-class classification: `H` = home win, `D` = draw, `A` = away win |
-| Sources | Football-Data and Transfermarkt; exact snapshots and download links pending |
-| Main metric | Macro-F1, consistently evaluated over `H`, `D`, and `A` |
-| Split | Chronological training, validation, and held-out test periods; exact dates and match IDs pending |
-| Preparation | Baseline, then cumulative cleaning, transformation, and feature selection |
-| LLM A | Name and version to be recorded by the team |
-| LLM B | A different model; name and version to be recorded by the team |
-| Shared Colab project | Pending creation and access sharing with the instructor and TAs |
-| Final slides | Pending; Person 6 produces root `slides.pdf` from the completed results and presentation outline |
+| `data/` | Original source data, integrated and prepared datasets, or reproducible download links |
+| `notebooks/` | Working pipeline and the final exported Colab notebook |
+| `prompts/` | Actual prompts, full LLM responses, validation, and human decisions, organized by stage and model |
+| `results/` | Evaluation tables, saved predictions, LLM comparisons, and dataset-awareness checks |
 
-The baseline must start before the preparation being measured. Recover the original collected inputs instead of relabeling an already-cleaned Part 1 table as raw. Document any indispensable conversion needed to run the baseline.
+Each folder contains only a `.gitkeep` placeholder so Git can retain it.
 
-## Team
+## Project approach
 
-Known members from Part 1: **Adrian, Idriss, and Shenhuan**. Add the other three members and everyone's GitHub username before submission. These role labels describe the new phase and are not the original Part 1 person numbers.
+- Predict `H` (home win), `D` (draw), or `A` (away win).
+- Document the original inputs and integration, then establish a baseline before the preparation being measured.
+- Apply cleaning, transformation, and feature selection; record the effect of each step against the original baseline.
+- Use both LLMs at each technical stage, saving their suggestions, the team's checks, and the final human decisions.
+- Keep a fixed chronological split and classifier configuration when comparing preparation steps. Use validation to make choices.
+- Use macro-F1 on the same held-out matches for the baseline, prepared pipeline variants, and direct LLM predictions.
+- Keep held-out answers and trained-model predictions out of direct LLM inputs. Save direct predictions before final test scoring.
+- Check dataset awareness in fresh LLM conversations before exposing the details being tested.
 
-| Order | Owner | Complete package to hand over |
-| --- | --- | --- |
-| 1 | **Adrian** | Original inputs, awareness probes, validated integration, fixed splits and executable baseline |
-| 2 | To assign | Cleaning and transformation, each with fixed-model validation results |
-| 3 | To assign | Feature selection, four frozen variants, test predictions and blind LLM input exports |
-| 4 | To assign | Direct LLM predictions, final test scoring, independent verification and complete Colab |
-| 5 | Presenter A, to assign | Evidence synthesis, LLM/awareness summary and slides 1-4 |
-| 6 | Presenter B, to assign | Slides 5-8, combined final PDF, rehearsals and delivery checks |
+## Team and submission
 
-Persons 1-4 have substantial technical work. Persons 5-6 have lighter technical duties and prepare the ten-minute presentation. Each owner passes the same runnable notebook forward, along with inputs, outputs, real LLM evidence and a short handoff note. Persons 1-3 use validation for decisions; Person 4 scores the held-out test set only after direct predictions have been saved.
+Known team members: **Adrian, Idriss, and Shenhuan**. Add the remaining three members before submission.
 
-## Repository guide
+- **LLM A:** Name and version to be added.
+- **LLM B:** A different model; name and version to be added.
+- **Final shared Colab:** Link to be added; share access with the instructor and TAs.
+- **Final notebook:** Add the agreed pipeline under `notebooks/` and verify it runs from top to bottom.
+- **Final presentation:** Add `slides.pdf` at the repository root after the results are complete.
 
-| Path | Contents |
-| --- | --- |
-| `data/` | Source manifest, data documentation, and approved data files or retrieval links |
-| `docs/` | Task allocation, experiment protocol, and submission checklist |
-| `prompts/` | Prompt drafts, templates, and actual responses organized by stage and LLM |
-| `notebooks/` | Starter notebook and, later, the final agreed Colab export |
-| `results/` | Improvement table, LLM comparisons, awareness checks, and saved predictions |
-| `docs/handoff-contract.md` | Shared interface, handoff packet and acceptance checks |
-| `docs/adrian-first-part.md` | Adrian's first-stage checklist and starting prompt |
-| `slides.pdf` | Required final presentation, to be produced after the experiments |
-
-## Experimental rules
-
-- Consult both LLMs at integration, preparation, modeling, and testing; record their actual names and versions.
-- Keep the classifier and its settings fixed while measuring preparation effects.
-- Report `new_score - baseline_score` after each preparation step, including negative changes.
-- Use the same held-out match IDs and the same metric for the baseline, final pipeline, and direct LLM predictions.
-- Fit transformations and feature selection on training data; use validation to make choices.
-- Use only information available before the match. Check the timestamps of squad valuations and lag any recent-form features.
-- Give direct-prediction LLMs labeled training data and test inputs with their targets withheld.
-- Run dataset-awareness checks in fresh sessions before showing the information to be recalled.
-- Preserve actual prompts and responses. Mark reusable prompts as drafts until they have been executed.
-
-## Running a handoff
-
-Use the documented Colab environment and data locations in the incoming handoff. Adrian records the actual dependency versions and baseline configuration; each next owner reruns the completed sections in a fresh session before extending them. The completed notebook must not depend on an undocumented personal folder or a previous author's runtime state.
-
-## Delivery
-
-The supplied assignment brief gives a deadline of **December 18 at 9:00 a.m.** The project plan uses the course's Montreal/Toronto local time; confirm the Moodle deadline display. Submit the slides PDF on Moodle with links to this public repository and the shared Colab.
-
-The final Colab must contain only the agreed pipeline, run from top to bottom, and reproduce the evaluation results. The presentation is ten minutes, given by at least two team members, with about eight slides.
-
-## Sources and data reuse
-
-Requirements are summarized from the team's supplied COMP333 final-project brief. The course PDF is not redistributed here. Record the exact source URLs, snapshot dates, and reuse terms for the datasets in `data/source_manifest.csv`. Source datasets retain their original terms; this setup does not grant a new license over them.
-
+Repository: [100523024/comp333](https://github.com/100523024/comp333)
