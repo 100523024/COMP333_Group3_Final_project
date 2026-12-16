@@ -1,0 +1,153 @@
+competition_id,football_team,club_id,support,name,conflicting_ids,approved
+ES1,Alaves,1108,24,Deportivo Alavés,False,False
+ES1,Almeria,3302,7,UD Almería,False,False
+ES1,Ath Bilbao,621,50,Athletic Bilbao,False,False
+ES1,Ath Madrid,13,11,Atlético de Madrid,False,False
+ES1,Barcelona,131,14,FC Barcelona,False,False
+ES1,Betis,150,46,Real Betis Balompié,False,False
+ES1,Cadiz,2687,23,Cádiz CF,False,False
+ES1,Celta,940,43,Celta de Vigo,False,False
+ES1,Eibar,1533,26,SD Eibar,False,False
+ES1,Elche,1531,19,Elche CF,False,False
+ES1,Espanol,714,40,RCD Espanyol Barcelona,False,False
+ES1,Getafe,3709,38,Getafe CF,False,False
+ES1,Girona,12321,19,Girona FC,False,False
+ES1,Granada,16795,28,Granada CF,False,False
+ES1,Huesca,5358,11,SD Huesca,False,False
+ES1,La Coruna,897,17,Deportivo de La Coruña,False,False
+ES1,Las Palmas,472,23,UD Las Palmas,False,False
+ES1,Leganes,1244,22,CD Leganés,False,False
+ES1,Levante,3368,43,Levante UD,False,False
+ES1,Malaga,1084,22,Málaga CF,False,False
+ES1,Mallorca,237,15,RCD Mallorca,False,False
+ES1,Osasuna,331,24,CA Osasuna,False,False
+ES1,Real Madrid,418,15,Real Madrid,False,False
+ES1,Sevilla,368,23,Sevilla FC,False,False
+ES1,Sociedad,681,42,Real Sociedad,False,False
+ES1,Sp Gijon,2448,12,Sporting Gijón,False,False
+ES1,Valencia,1049,25,Valencia CF,False,False
+ES1,Valladolid,366,20,Real Valladolid CF,False,False
+ES1,Vallecano,367,27,Rayo Vallecano,False,False
+ES1,Villarreal,1050,21,Villarreal CF,False,False
+FR1,Ajaccio,1147,5,AC Ajaccio,False,False
+FR1,Ajaccio GFCO,3558,1,GFC Ajaccio,False,False
+FR1,Amiens,1416,6,Amiens SC,False,False
+FR1,Angers,1420,25,Angers SCO,False,False
+FR1,Auxerre,290,4,AJ Auxerre,False,False
+FR1,Bastia,595,5,SC Bastia,False,False
+FR1,Bordeaux,40,22,FC Girondins Bordeaux,False,False
+FR1,Brest,3911,6,Stade Brestois 29,False,False
+FR1,Caen,1162,10,SM Caen,False,False
+FR1,Dijon,2969,11,Dijon FCO,False,False
+FR1,Guingamp,855,5,EA Guingamp,False,False
+FR1,Lens,826,15,RC Lens,False,False
+FR1,Lille,1082,37,LOSC Lille,False,False
+FR1,Lorient,1158,10,FC Lorient,False,False
+FR1,Lyon,1041,42,Olympique Lyon,False,False
+FR1,Marseille,244,40,Olympique Marseille,False,False
+FR1,Metz,347,10,FC Metz,False,False
+FR1,Monaco,162,31,AS Monaco,False,False
+FR1,Montpellier,969,26,Montpellier HSC,False,False
+FR1,Nancy,1159,3,AS Nancy-Lorraine,False,False
+FR1,Nantes,995,21,FC Nantes,False,False
+FR1,Nice,417,26,OGC Nice,False,False
+FR1,Nimes,1160,10,Nîmes Olympique,False,False
+FR1,Paris SG,583,39,Paris Saint-Germain,False,False
+FR1,Reims,1421,9,Stade Reims,False,False
+FR1,Rennes,273,30,Stade Rennais FC,False,False
+FR1,St Etienne,618,29,AS Saint-Étienne,False,False
+FR1,Strasbourg,667,19,RC Strasbourg Alsace,False,False
+FR1,Toulouse,415,13,FC Toulouse,False,False
+FR1,Troyes,1095,6,ESTAC Troyes,False,False
+GB1,Arsenal,11,38,Arsenal FC,False,False
+GB1,Aston Villa,405,17,Aston Villa,False,False
+GB1,Bournemouth,989,9,AFC Bournemouth,False,False
+GB1,Brentford,1148,7,Brentford FC,False,False
+GB1,Brighton,1237,23,Brighton & Hove Albion,False,False
+GB1,Burnley,1132,19,Burnley FC,False,False
+GB1,Cardiff,603,3,Cardiff City,False,False
+GB1,Chelsea,631,29,Chelsea FC,False,False
+GB1,Crystal Palace,873,29,Crystal Palace,False,False
+GB1,Everton,29,30,Everton FC,False,False
+GB1,Fulham,931,9,Fulham FC,False,False
+GB1,Huddersfield,1110,3,Huddersfield Town,False,False
+GB1,Hull,3008,2,Hull City,False,False
+GB1,Leeds,399,16,Leeds United,False,False
+GB1,Leicester,1003,28,Leicester City,False,False
+GB1,Liverpool,31,41,Liverpool FC,False,False
+GB1,Man City,281,28,Manchester City,False,False
+GB1,Man United,985,34,Manchester United,False,False
+GB1,Middlesbrough,641,4,Middlesbrough FC,False,False
+GB1,Newcastle,762,32,Newcastle United,False,False
+GB1,Norwich,1123,9,Norwich City,False,False
+GB1,Nott'm Forest,703,3,Nottingham Forest,False,False
+GB1,Sheffield United,350,5,Sheffield United,False,False
+GB1,Southampton,180,27,Southampton FC,False,False
+GB1,Stoke,512,10,Stoke City,False,False
+GB1,Sunderland,289,3,Sunderland AFC,False,False
+GB1,Swansea,2288,7,Swansea City,False,False
+GB1,Tottenham,148,28,Tottenham Hotspur,False,False
+GB1,Watford,1010,16,Watford FC,False,False
+GB1,West Brom,984,9,West Bromwich Albion,False,False
+GB1,West Ham,379,30,West Ham United,False,False
+GB1,Wolves,543,22,Wolverhampton Wanderers,False,False
+IT1,Atalanta,800,24,Atalanta BC,False,False
+IT1,Benevento,4171,7,Benevento Calcio,False,False
+IT1,Bologna,1025,29,Bologna Football Club 1909,False,False
+IT1,Brescia,19,5,Brescia Calcio,False,False
+IT1,Cagliari,1390,14,Cagliari Calcio,False,False
+IT1,Carpi,4102,2,AC Carpi,False,False
+IT1,Chievo,862,5,Chievo Verona,False,False
+IT1,Cremonese,2239,2,US Cremonese,False,False
+IT1,Crotone,4083,4,FC Crotone,False,False
+IT1,Empoli,749,18,FC Empoli,False,False
+IT1,Fiorentina,430,25,ACF Fiorentina,False,False
+IT1,Frosinone,8970,4,Frosinone Calcio,False,False
+IT1,Genoa,252,18,Genoa CFC,False,False
+IT1,Inter,46,21,Inter Milan,False,False
+IT1,Juventus,506,25,Juventus FC,False,False
+IT1,Lazio,398,25,Società Sportiva Lazio S.p.A.,False,False
+IT1,Lecce,1005,7,US Lecce,False,False
+IT1,Milan,5,25,AC Milan,False,False
+IT1,Monza,2919,1,AC Monza,False,False
+IT1,Napoli,6195,18,SSC Napoli,False,False
+IT1,Palermo,458,4,Palermo FC,False,False
+IT1,Parma,130,7,Parma Calcio 1913,False,False
+IT1,Pescara,2921,3,Delfino Pescara 1936,False,False
+IT1,Roma,12,23,Associazione Sportiva Roma,False,False
+IT1,Salernitana,380,9,US Salernitana 1919,False,False
+IT1,Sampdoria,1038,23,UC Sampdoria,False,False
+IT1,Sassuolo,6574,19,US Sassuolo,False,False
+IT1,Spal,2722,6,SPAL,False,False
+IT1,Spezia,3522,6,Spezia Calcio,False,False
+IT1,Torino,416,32,Torino FC,False,False
+IT1,Udinese,410,14,Udinese Calcio,False,False
+IT1,Venezia,607,5,Venezia FC,False,False
+IT1,Verona,276,22,Hellas Verona,False,False
+L1,Augsburg,167,28,FC Augsburg,False,False
+L1,Bayern Munich,27,29,Bayern Munich,False,False
+L1,Bielefeld,10,8,Arminia Bielefeld,False,False
+L1,Bochum,80,7,VfL Bochum,False,False
+L1,Darmstadt,105,2,SV Darmstadt 98,False,False
+L1,Dortmund,16,33,Borussia Dortmund,False,False
+L1,Ein Frankfurt,24,32,Eintracht Frankfurt,False,False
+L1,FC Koln,3,30,1.FC Köln,False,False
+L1,Fortuna Dusseldorf,38,8,Fortuna Düsseldorf,False,False
+L1,Freiburg,60,18,SC Freiburg,False,False
+L1,Greuther Furth,65,4,SpVgg Greuther Fürth,False,False
+L1,Hamburg,41,14,Hamburger SV,False,False
+L1,Hannover,42,11,Hannover 96,False,False
+L1,Hertha,44,32,Hertha BSC,False,False
+L1,Hoffenheim,533,32,TSG 1899 Hoffenheim,False,False
+L1,Ingolstadt,4795,2,FC Ingolstadt 04,False,False
+L1,Leverkusen,15,25,Bayer 04 Leverkusen,False,False
+L1,M'gladbach,18,30,Borussia Mönchengladbach,False,False
+L1,Mainz,39,36,1.FSV Mainz 05,False,False
+L1,Nurnberg,4,4,1.FC Nuremberg,False,False
+L1,Paderborn,127,4,SC Paderborn 07,False,False
+L1,RB Leipzig,23826,24,RB Leipzig,False,False
+L1,Schalke 04,33,26,FC Schalke 04,False,False
+L1,Stuttgart,79,22,VfB Stuttgart,False,False
+L1,Union Berlin,89,12,1.FC Union Berlin,False,False
+L1,Werder Bremen,86,28,SV Werder Bremen,False,False
+L1,Wolfsburg,82,21,VfL Wolfsburg,False,False

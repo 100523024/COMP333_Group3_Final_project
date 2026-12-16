@@ -1,0 +1,7 @@
+stage,llm_a_name,llm_a_version,llm_a_evidence,llm_b_name,llm_b_version,llm_b_evidence,human_decision,measured_effect,status
+Integration,GPT-6,gpt-6-astra,prompts/02_data_preparation/gpt-6-astra,,,,,,second_model_pending
+Cleaning,GPT-6,gpt-6-astra,prompts/02_data_preparation/gpt-6-astra,,,,,,second_model_pending
+Transformation,GPT-6,gpt-6-astra,prompts/02_data_preparation/gpt-6-astra,,,,,,second_model_pending
+Feature selection,GPT-6,gpt-6-astra,prompts/02_data_preparation/gpt-6-astra,,,,,,second_model_pending
+Modeling,,,,,,,,,pending
+Testing,,,,,,,,,pending

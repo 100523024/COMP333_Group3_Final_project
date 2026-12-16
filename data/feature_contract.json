@@ -1,0 +1,54 @@
+{
+  "target": "target",
+  "target_values": [
+    "H",
+    "D",
+    "A"
+  ],
+  "join_key": "match_id",
+  "prediction_timing": "before each match using results from earlier dates",
+  "main_metric": "macro_f1",
+  "categorical_columns": [
+    "Div",
+    "HomeTeam",
+    "AwayTeam",
+    "month"
+  ],
+  "numeric_columns": [
+    "home_rest_days",
+    "home_prior_matches",
+    "home_points_last5",
+    "home_goal_difference_last5",
+    "away_rest_days",
+    "away_prior_matches",
+    "away_points_last5",
+    "away_goal_difference_last5"
+  ],
+  "metadata_not_features": [
+    "match_id",
+    "date",
+    "season_start"
+  ],
+  "features_file": "results/preparation/prematch_features.csv",
+  "targets_file": "results/preparation/targets_SEPARATE.csv",
+  "split_file": "data/split_manifest.csv",
+  "train_seasons": [
+    2015,
+    2022
+  ],
+  "validation_seasons": [
+    2023,
+    2023
+  ],
+  "test_seasons": [
+    2024,
+    2025
+  ],
+  "transfermarkt_features_included": false,
+  "test_scored": false,
+  "input_sha256": {
+    "results/preparation/prematch_features.csv": "fdb8e4e459758dc9fa6d0a855f9189db83078db7a47352a94c47fd68b6228253",
+    "results/preparation/targets_SEPARATE.csv": "849e96613b4c94055b3c87565e929d21acbd622870950bc2200d473db035a225",
+    "data/split_manifest.csv": "dc9cf0569e9a8a33af4d608b2a257a33e5a7ad8ed0514d654ed3935c40427ed9"
+  }
+}

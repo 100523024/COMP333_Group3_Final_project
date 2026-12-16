@@ -1,0 +1,10 @@
+{
+  "club_id": 31,
+  "kickoff_date": "2022-10-19",
+  "previous_roster_date": "2022-10-16",
+  "previous_roster_players": 20,
+  "valued_players": 19,
+  "coverage": 0.95,
+  "observed_previous_squad_value_eur": 730000000.0,
+  "mean_valuation_age_days": 103.52631578947368
+}

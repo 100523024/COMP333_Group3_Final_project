@@ -2,7 +2,25 @@
 
 Predict football match outcomes using Football-Data match records and Transfermarkt squad valuations. The project uses two different LLMs to support the data science workflow and compares a trained classifier with direct LLM predictions.
 
-**Status:** Empty project workspace. Data, notebooks, prompt records, results, and the final presentation will be added by the team.
+**Status:** Website-based preparation and a team starter are included. Transfermarkt identity mappings still require review; the final model and submission remain to be completed.
+
+## Teammates: start here
+
+Read [TEAM_START_HERE.md](TEAM_START_HERE.md), claim a work package, then open
+[the team starter in Colab](https://colab.research.google.com/github/100523024/COMP333_Group3_Final_project/blob/main/notebooks/team_starter.ipynb).
+The starter uses committed prepared inputs, so modeling can begin without downloading
+the raw archive. [The requirement checklist](FINAL_PROJECT_CHECKLIST.md) identifies
+what is delivered and what remains. The starter is not the final submitted Colab.
+
+## Website-based data preparation
+
+- Sources: [Football-Data](https://www.football-data.co.uk/data.php) and the specified [Kaggle dataset](https://www.kaggle.com/datasets/davidcariboo/player-scores).
+- Scope assumption: five top divisions, completed seasons 2015/16–2025/26.
+- Prediction timing: before each match, using results from earlier dates.
+- Start with [the preparation notebook](notebooks/data_preparation.ipynb) and [the findings and plan](results/preparation/PREPARATION_PLAN.md).
+- Download originals with `python notebooks/download_sources.py`; profile them with `python notebooks/audit_sources.py`; run preparation with `python notebooks/data_preparation.py`.
+- The scripts require pandas, numpy and scikit-learn. Originals stay in `data/raw_web/`, excluded from Git; the download manifest is saved with the results.
+- The prepared feature table and target table are separate. Transfermarkt candidate joins are for review and are excluded from the fitted baseline. No test score has been computed.
 
 ## Folders
 
@@ -13,7 +31,9 @@ Predict football match outcomes using Football-Data match records and Transferma
 | `prompts/` | Actual prompts, full LLM responses, validation, and human decisions, organized by stage and model |
 | `results/` | Evaluation tables, saved predictions, LLM comparisons, and dataset-awareness checks |
 
-Each folder contains only a `.gitkeep` placeholder so Git can retain it.
+Raw downloads are excluded from Git; `data/README.md` supplies source links and
+reproduction instructions. Prepared features, separate targets and fixed splits
+are committed. Prompt records include the source correction and full public responses.
 
 ## Project approach
 
@@ -30,10 +50,10 @@ Each folder contains only a `.gitkeep` placeholder so Git can retain it.
 
 Known team members: **Adrian, Idriss, and Shenhuan**. Add the remaining three members before submission.
 
-- **LLM A:** Name and version to be added.
+- **LLM A:** GPT-6 in Codex; recorded model identifier `gpt-6-astra`.
 - **LLM B:** A different model; name and version to be added.
 - **Final shared Colab:** Link to be added; share access with the instructor and TAs.
 - **Final notebook:** Add the agreed pipeline under `notebooks/` and verify it runs from top to bottom.
 - **Final presentation:** Add `slides.pdf` at the repository root after the results are complete.
 
-Repository: [100523024/comp333](https://github.com/100523024/comp333)
+Repository: [100523024/COMP333_Group3_Final_project](https://github.com/100523024/COMP333_Group3_Final_project)

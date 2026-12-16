@@ -1,0 +1,4 @@
+stage,baseline_macro_f1,new_macro_f1,delta_new_minus_baseline,status,notes
+Cleaning,,,,not_measured,Requires true pre-preparation baseline and fixed evaluation protocol
+Transformation,,,,not_measured,Existing training-fold feature ablation is not the required raw-baseline comparison
+Feature selection,,,,not_measured,Measure against the same original baseline after agreeing stage variants

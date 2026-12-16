@@ -1,0 +1,7 @@
+validation_season,feature_set,macro_f1
+2020,identity_calendar,0.39791920653918594
+2020,identity_calendar_history,0.4115594400221922
+2021,identity_calendar,0.40676217290417754
+2021,identity_calendar_history,0.4170951821684175
+2022,identity_calendar,0.40146078658915596
+2022,identity_calendar_history,0.4210407965882555

@@ -1,0 +1,6 @@
+# Downloaded originals are reproducible with notebooks/download_sources.py.
+data/raw_web/
+results/superseded_local_export/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
