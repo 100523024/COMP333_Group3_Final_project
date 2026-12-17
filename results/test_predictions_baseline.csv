@@ -1,0 +1,3505 @@
+match_id,prediction
+D1_20240823_M'gladbach_Leverkusen,A
+D1_20240824_Augsburg_Werder Bremen,A
+D1_20240824_Freiburg_Stuttgart,H
+D1_20240824_Hoffenheim_Holstein Kiel,H
+D1_20240824_Mainz_Union Berlin,H
+D1_20240824_RB Leipzig_Bochum,H
+D1_20240824_Dortmund_Ein Frankfurt,H
+D1_20240825_Wolfsburg_Bayern Munich,A
+D1_20240825_St Pauli_Heidenheim,D
+D1_20240830_Union Berlin_St Pauli,H
+D1_20240831_Bochum_M'gladbach,H
+D1_20240831_Ein Frankfurt_Hoffenheim,D
+D1_20240831_Holstein Kiel_Wolfsburg,A
+D1_20240831_Stuttgart_Mainz,H
+D1_20240831_Werder Bremen_Dortmund,A
+D1_20240831_Leverkusen_RB Leipzig,A
+D1_20240901_Heidenheim_Augsburg,H
+D1_20240901_Bayern Munich_Freiburg,H
+D1_20240913_Dortmund_Heidenheim,H
+D1_20240914_Freiburg_Bochum,H
+D1_20240914_Hoffenheim_Leverkusen,A
+D1_20240914_M'gladbach_Stuttgart,H
+D1_20240914_RB Leipzig_Union Berlin,H
+D1_20240914_Wolfsburg_Ein Frankfurt,H
+D1_20240914_Holstein Kiel_Bayern Munich,A
+D1_20240915_Augsburg_St Pauli,H
+D1_20240915_Mainz_Werder Bremen,H
+D1_20240920_Augsburg_Mainz,H
+D1_20240921_Bochum_Holstein Kiel,H
+D1_20240921_Heidenheim_Freiburg,H
+D1_20240921_Union Berlin_Hoffenheim,H
+D1_20240921_Werder Bremen_Bayern Munich,A
+D1_20240921_Ein Frankfurt_M'gladbach,H
+D1_20240922_Leverkusen_Wolfsburg,H
+D1_20240922_Stuttgart_Dortmund,A
+D1_20240922_St Pauli_RB Leipzig,A
+D1_20240927_Dortmund_Bochum,H
+D1_20240928_Freiburg_St Pauli,H
+D1_20240928_Mainz_Heidenheim,D
+D1_20240928_M'gladbach_Union Berlin,H
+D1_20240928_RB Leipzig_Augsburg,H
+D1_20240928_Wolfsburg_Stuttgart,H
+D1_20240928_Bayern Munich_Leverkusen,H
+D1_20240929_Holstein Kiel_Ein Frankfurt,H
+D1_20240929_Hoffenheim_Werder Bremen,H
+D1_20241004_Augsburg_M'gladbach,H
+D1_20241005_Bochum_Wolfsburg,H
+D1_20241005_Leverkusen_Holstein Kiel,H
+D1_20241005_Union Berlin_Dortmund,H
+D1_20241005_Werder Bremen_Freiburg,A
+D1_20241005_St Pauli_Mainz,H
+D1_20241006_Heidenheim_RB Leipzig,A
+D1_20241006_Ein Frankfurt_Bayern Munich,A
+D1_20241006_Stuttgart_Hoffenheim,H
+D1_20241018_Dortmund_St Pauli,H
+D1_20241019_Freiburg_Augsburg,H
+D1_20241019_Hoffenheim_Bochum,H
+D1_20241019_Leverkusen_Ein Frankfurt,H
+D1_20241019_Mainz_RB Leipzig,A
+D1_20241019_M'gladbach_Heidenheim,H
+D1_20241019_Bayern Munich_Stuttgart,H
+D1_20241020_Holstein Kiel_Union Berlin,H
+D1_20241020_Wolfsburg_Werder Bremen,H
+D1_20241025_Mainz_M'gladbach,H
+D1_20241026_Augsburg_Dortmund,A
+D1_20241026_RB Leipzig_Freiburg,H
+D1_20241026_St Pauli_Wolfsburg,H
+D1_20241026_Stuttgart_Holstein Kiel,H
+D1_20241026_Werder Bremen_Leverkusen,A
+D1_20241027_Bochum_Bayern Munich,A
+D1_20241027_Union Berlin_Ein Frankfurt,H
+D1_20241027_Heidenheim_Hoffenheim,H
+D1_20241101_Leverkusen_Stuttgart,H
+D1_20241102_Bayern Munich_Union Berlin,H
+D1_20241102_Ein Frankfurt_Bochum,H
+D1_20241102_Hoffenheim_St Pauli,H
+D1_20241102_Holstein Kiel_Heidenheim,D
+D1_20241102_Wolfsburg_Augsburg,H
+D1_20241102_Dortmund_RB Leipzig,H
+D1_20241103_Freiburg_Mainz,H
+D1_20241103_M'gladbach_Werder Bremen,H
+D1_20241108_Union Berlin_Freiburg,H
+D1_20241109_Bochum_Leverkusen,A
+D1_20241109_Mainz_Dortmund,A
+D1_20241109_St Pauli_Bayern Munich,A
+D1_20241109_Werder Bremen_Holstein Kiel,A
+D1_20241109_RB Leipzig_M'gladbach,H
+D1_20241110_Augsburg_Hoffenheim,A
+D1_20241110_Stuttgart_Ein Frankfurt,H
+D1_20241110_Heidenheim_Wolfsburg,H
+D1_20241122_Bayern Munich_Augsburg,H
+D1_20241123_Dortmund_Freiburg,H
+D1_20241123_Hoffenheim_RB Leipzig,A
+D1_20241123_Leverkusen_Heidenheim,H
+D1_20241123_Stuttgart_Bochum,H
+D1_20241123_Wolfsburg_Union Berlin,H
+D1_20241123_Ein Frankfurt_Werder Bremen,H
+D1_20241124_Holstein Kiel_Mainz,H
+D1_20241124_M'gladbach_St Pauli,H
+D1_20241129_St Pauli_Holstein Kiel,H
+D1_20241130_Augsburg_Bochum,H
+D1_20241130_Freiburg_M'gladbach,H
+D1_20241130_RB Leipzig_Wolfsburg,H
+D1_20241130_Union Berlin_Leverkusen,H
+D1_20241130_Werder Bremen_Stuttgart,H
+D1_20241130_Dortmund_Bayern Munich,A
+D1_20241201_Mainz_Hoffenheim,H
+D1_20241201_Heidenheim_Ein Frankfurt,H
+D1_20241206_Stuttgart_Union Berlin,H
+D1_20241207_Bayern Munich_Heidenheim,H
+D1_20241207_Bochum_Werder Bremen,H
+D1_20241207_Ein Frankfurt_Augsburg,H
+D1_20241207_Holstein Kiel_RB Leipzig,A
+D1_20241207_Leverkusen_St Pauli,H
+D1_20241207_M'gladbach_Dortmund,A
+D1_20241208_Wolfsburg_Mainz,H
+D1_20241208_Hoffenheim_Freiburg,H
+D1_20241213_Freiburg_Wolfsburg,H
+D1_20241214_Augsburg_Leverkusen,A
+D1_20241214_Mainz_Bayern Munich,A
+D1_20241214_M'gladbach_Holstein Kiel,H
+D1_20241214_Union Berlin_Bochum,H
+D1_20241214_St Pauli_Werder Bremen,H
+D1_20241215_Heidenheim_Stuttgart,H
+D1_20241215_Dortmund_Hoffenheim,H
+D1_20241215_RB Leipzig_Ein Frankfurt,H
+D1_20241220_Bayern Munich_RB Leipzig,H
+D1_20241221_Ein Frankfurt_Mainz,H
+D1_20241221_Hoffenheim_M'gladbach,H
+D1_20241221_Holstein Kiel_Augsburg,H
+D1_20241221_Stuttgart_St Pauli,H
+D1_20241221_Werder Bremen_Union Berlin,H
+D1_20241221_Leverkusen_Freiburg,H
+D1_20241222_Bochum_Heidenheim,D
+D1_20241222_Wolfsburg_Dortmund,A
+D1_20250110_Dortmund_Leverkusen,H
+D1_20250111_Freiburg_Holstein Kiel,H
+D1_20250111_Heidenheim_Union Berlin,H
+D1_20250111_Hoffenheim_Wolfsburg,H
+D1_20250111_Mainz_Bochum,H
+D1_20250111_St Pauli_Ein Frankfurt,H
+D1_20250111_M'gladbach_Bayern Munich,A
+D1_20250112_RB Leipzig_Werder Bremen,H
+D1_20250112_Augsburg_Stuttgart,H
+D1_20250114_Holstein Kiel_Dortmund,A
+D1_20250114_Ein Frankfurt_Freiburg,H
+D1_20250114_Leverkusen_Mainz,H
+D1_20250114_Wolfsburg_M'gladbach,H
+D1_20250115_Bochum_St Pauli,H
+D1_20250115_Bayern Munich_Hoffenheim,H
+D1_20250115_Stuttgart_RB Leipzig,A
+D1_20250115_Union Berlin_Augsburg,H
+D1_20250115_Werder Bremen_Heidenheim,D
+D1_20250117_Ein Frankfurt_Dortmund,A
+D1_20250118_Bayern Munich_Wolfsburg,H
+D1_20250118_Bochum_RB Leipzig,A
+D1_20250118_Heidenheim_St Pauli,H
+D1_20250118_Holstein Kiel_Hoffenheim,H
+D1_20250118_Stuttgart_Freiburg,H
+D1_20250118_Leverkusen_M'gladbach,H
+D1_20250119_Union Berlin_Mainz,H
+D1_20250119_Werder Bremen_Augsburg,H
+D1_20250124_Wolfsburg_Holstein Kiel,H
+D1_20250125_Augsburg_Heidenheim,D
+D1_20250125_Dortmund_Werder Bremen,H
+D1_20250125_Freiburg_Bayern Munich,A
+D1_20250125_Mainz_Stuttgart,H
+D1_20250125_RB Leipzig_Leverkusen,H
+D1_20250125_M'gladbach_Bochum,H
+D1_20250126_Hoffenheim_Ein Frankfurt,H
+D1_20250126_St Pauli_Union Berlin,H
+D1_20250131_Werder Bremen_Mainz,A
+D1_20250201_Bayern Munich_Holstein Kiel,H
+D1_20250201_Bochum_Freiburg,H
+D1_20250201_Heidenheim_Dortmund,A
+D1_20250201_St Pauli_Augsburg,H
+D1_20250201_Stuttgart_M'gladbach,H
+D1_20250201_Union Berlin_RB Leipzig,H
+D1_20250202_Ein Frankfurt_Wolfsburg,H
+D1_20250202_Leverkusen_Hoffenheim,H
+D1_20250207_Bayern Munich_Werder Bremen,H
+D1_20250208_Dortmund_Stuttgart,H
+D1_20250208_Freiburg_Heidenheim,D
+D1_20250208_Hoffenheim_Union Berlin,H
+D1_20250208_Mainz_Augsburg,H
+D1_20250208_Wolfsburg_Leverkusen,A
+D1_20250208_M'gladbach_Ein Frankfurt,H
+D1_20250209_Holstein Kiel_Bochum,H
+D1_20250209_RB Leipzig_St Pauli,H
+D1_20250214_Augsburg_RB Leipzig,A
+D1_20250215_Bochum_Dortmund,A
+D1_20250215_St Pauli_Freiburg,H
+D1_20250215_Stuttgart_Wolfsburg,H
+D1_20250215_Union Berlin_M'gladbach,H
+D1_20250215_Leverkusen_Bayern Munich,A
+D1_20250216_Werder Bremen_Hoffenheim,A
+D1_20250216_Ein Frankfurt_Holstein Kiel,H
+D1_20250216_Heidenheim_Mainz,H
+D1_20250221_Freiburg_Werder Bremen,H
+D1_20250222_Holstein Kiel_Leverkusen,A
+D1_20250222_Mainz_St Pauli,H
+D1_20250222_M'gladbach_Augsburg,H
+D1_20250222_Wolfsburg_Bochum,H
+D1_20250222_Dortmund_Union Berlin,H
+D1_20250223_RB Leipzig_Heidenheim,H
+D1_20250223_Bayern Munich_Ein Frankfurt,H
+D1_20250223_Hoffenheim_Stuttgart,H
+D1_20250228_Stuttgart_Bayern Munich,A
+D1_20250301_Bochum_Hoffenheim,H
+D1_20250301_Heidenheim_M'gladbach,H
+D1_20250301_RB Leipzig_Mainz,H
+D1_20250301_St Pauli_Dortmund,A
+D1_20250301_Werder Bremen_Wolfsburg,A
+D1_20250301_Ein Frankfurt_Leverkusen,A
+D1_20250302_Union Berlin_Holstein Kiel,H
+D1_20250302_Augsburg_Freiburg,A
+D1_20250307_M'gladbach_Mainz,H
+D1_20250308_Bayern Munich_Bochum,H
+D1_20250308_Dortmund_Augsburg,H
+D1_20250308_Holstein Kiel_Stuttgart,H
+D1_20250308_Leverkusen_Werder Bremen,H
+D1_20250308_Wolfsburg_St Pauli,H
+D1_20250308_Freiburg_RB Leipzig,A
+D1_20250309_Ein Frankfurt_Union Berlin,H
+D1_20250309_Hoffenheim_Heidenheim,H
+D1_20250314_St Pauli_Hoffenheim,H
+D1_20250315_Augsburg_Wolfsburg,A
+D1_20250315_Mainz_Freiburg,H
+D1_20250315_Union Berlin_Bayern Munich,A
+D1_20250315_Werder Bremen_M'gladbach,A
+D1_20250315_RB Leipzig_Dortmund,H
+D1_20250316_Bochum_Ein Frankfurt,H
+D1_20250316_Heidenheim_Holstein Kiel,H
+D1_20250316_Stuttgart_Leverkusen,A
+D1_20250328_Leverkusen_Bochum,H
+D1_20250329_Bayern Munich_St Pauli,H
+D1_20250329_Hoffenheim_Augsburg,H
+D1_20250329_Holstein Kiel_Werder Bremen,H
+D1_20250329_M'gladbach_RB Leipzig,A
+D1_20250329_Wolfsburg_Heidenheim,D
+D1_20250329_Ein Frankfurt_Stuttgart,H
+D1_20250330_Freiburg_Union Berlin,H
+D1_20250330_Dortmund_Mainz,H
+D1_20250404_Augsburg_Bayern Munich,A
+D1_20250405_Bochum_Stuttgart,H
+D1_20250405_Freiburg_Dortmund,A
+D1_20250405_Heidenheim_Leverkusen,A
+D1_20250405_Mainz_Holstein Kiel,H
+D1_20250405_RB Leipzig_Hoffenheim,H
+D1_20250405_Werder Bremen_Ein Frankfurt,A
+D1_20250406_St Pauli_M'gladbach,H
+D1_20250406_Union Berlin_Wolfsburg,H
+D1_20250411_Wolfsburg_RB Leipzig,A
+D1_20250412_Bochum_Augsburg,H
+D1_20250412_Hoffenheim_Mainz,H
+D1_20250412_Holstein Kiel_St Pauli,H
+D1_20250412_Leverkusen_Union Berlin,H
+D1_20250412_M'gladbach_Freiburg,H
+D1_20250412_Bayern Munich_Dortmund,H
+D1_20250413_Stuttgart_Werder Bremen,H
+D1_20250413_Ein Frankfurt_Heidenheim,D
+D1_20250419_Freiburg_Hoffenheim,H
+D1_20250419_Heidenheim_Bayern Munich,A
+D1_20250419_Mainz_Wolfsburg,H
+D1_20250419_RB Leipzig_Holstein Kiel,H
+D1_20250419_Werder Bremen_Bochum,H
+D1_20250419_Union Berlin_Stuttgart,H
+D1_20250420_Augsburg_Ein Frankfurt,A
+D1_20250420_Dortmund_M'gladbach,H
+D1_20250420_St Pauli_Leverkusen,A
+D1_20250425_Stuttgart_Heidenheim,H
+D1_20250426_Bayern Munich_Mainz,H
+D1_20250426_Hoffenheim_Dortmund,A
+D1_20250426_Holstein Kiel_M'gladbach,H
+D1_20250426_Leverkusen_Augsburg,H
+D1_20250426_Wolfsburg_Freiburg,H
+D1_20250426_Ein Frankfurt_RB Leipzig,A
+D1_20250427_Bochum_Union Berlin,H
+D1_20250427_Werder Bremen_St Pauli,H
+D1_20250502_Heidenheim_Bochum,H
+D1_20250503_M'gladbach_Hoffenheim,H
+D1_20250503_RB Leipzig_Bayern Munich,A
+D1_20250503_St Pauli_Stuttgart,H
+D1_20250503_Union Berlin_Werder Bremen,H
+D1_20250503_Dortmund_Wolfsburg,H
+D1_20250504_Augsburg_Holstein Kiel,H
+D1_20250504_Freiburg_Leverkusen,A
+D1_20250504_Mainz_Ein Frankfurt,H
+D1_20250509_Wolfsburg_Hoffenheim,H
+D1_20250510_Bochum_Mainz,H
+D1_20250510_Holstein Kiel_Freiburg,H
+D1_20250510_Union Berlin_Heidenheim,H
+D1_20250510_Werder Bremen_RB Leipzig,A
+D1_20250510_Bayern Munich_M'gladbach,H
+D1_20250511_Leverkusen_Dortmund,A
+D1_20250511_Ein Frankfurt_St Pauli,H
+D1_20250511_Stuttgart_Augsburg,H
+D1_20250517_Augsburg_Union Berlin,H
+D1_20250517_Dortmund_Holstein Kiel,H
+D1_20250517_Freiburg_Ein Frankfurt,H
+D1_20250517_Heidenheim_Werder Bremen,H
+D1_20250517_Hoffenheim_Bayern Munich,A
+D1_20250517_Mainz_Leverkusen,A
+D1_20250517_M'gladbach_Wolfsburg,H
+D1_20250517_RB Leipzig_Stuttgart,H
+D1_20250517_St Pauli_Bochum,H
+E0_20240816_Man United_Fulham,H
+E0_20240817_Ipswich_Liverpool,A
+E0_20240817_Arsenal_Wolves,H
+E0_20240817_Everton_Brighton,H
+E0_20240817_Newcastle_Southampton,H
+E0_20240817_Nott'm Forest_Bournemouth,H
+E0_20240817_West Ham_Aston Villa,H
+E0_20240818_Brentford_Crystal Palace,H
+E0_20240818_Chelsea_Man City,A
+E0_20240819_Leicester_Tottenham,A
+E0_20240824_Brighton_Man United,A
+E0_20240824_Crystal Palace_West Ham,A
+E0_20240824_Fulham_Leicester,A
+E0_20240824_Man City_Ipswich,H
+E0_20240824_Southampton_Nott'm Forest,H
+E0_20240824_Tottenham_Everton,H
+E0_20240824_Aston Villa_Arsenal,A
+E0_20240825_Bournemouth_Newcastle,H
+E0_20240825_Wolves_Chelsea,A
+E0_20240825_Liverpool_Brentford,H
+E0_20240831_Arsenal_Brighton,H
+E0_20240831_Brentford_Southampton,H
+E0_20240831_Everton_Bournemouth,H
+E0_20240831_Ipswich_Fulham,H
+E0_20240831_Leicester_Aston Villa,H
+E0_20240831_Nott'm Forest_Wolves,H
+E0_20240831_West Ham_Man City,A
+E0_20240901_Chelsea_Crystal Palace,H
+E0_20240901_Newcastle_Tottenham,A
+E0_20240901_Man United_Liverpool,A
+E0_20240914_Southampton_Man United,A
+E0_20240914_Brighton_Ipswich,H
+E0_20240914_Crystal Palace_Leicester,A
+E0_20240914_Fulham_West Ham,A
+E0_20240914_Liverpool_Nott'm Forest,H
+E0_20240914_Man City_Brentford,H
+E0_20240914_Aston Villa_Everton,H
+E0_20240914_Bournemouth_Chelsea,A
+E0_20240915_Tottenham_Arsenal,H
+E0_20240915_Wolves_Newcastle,H
+E0_20240921_West Ham_Chelsea,A
+E0_20240921_Aston Villa_Wolves,H
+E0_20240921_Fulham_Newcastle,A
+E0_20240921_Leicester_Everton,H
+E0_20240921_Liverpool_Bournemouth,H
+E0_20240921_Southampton_Ipswich,H
+E0_20240921_Tottenham_Brentford,H
+E0_20240921_Crystal Palace_Man United,A
+E0_20240922_Brighton_Nott'm Forest,H
+E0_20240922_Man City_Arsenal,H
+E0_20240928_Newcastle_Man City,A
+E0_20240928_Arsenal_Leicester,H
+E0_20240928_Brentford_West Ham,H
+E0_20240928_Chelsea_Brighton,H
+E0_20240928_Everton_Crystal Palace,H
+E0_20240928_Nott'm Forest_Fulham,H
+E0_20240928_Wolves_Liverpool,A
+E0_20240929_Ipswich_Aston Villa,H
+E0_20240929_Man United_Tottenham,H
+E0_20240930_Bournemouth_Southampton,H
+E0_20241005_Crystal Palace_Liverpool,A
+E0_20241005_Arsenal_Southampton,H
+E0_20241005_Brentford_Wolves,H
+E0_20241005_Leicester_Bournemouth,H
+E0_20241005_Man City_Fulham,H
+E0_20241005_West Ham_Ipswich,H
+E0_20241005_Everton_Newcastle,H
+E0_20241006_Aston Villa_Man United,A
+E0_20241006_Chelsea_Nott'm Forest,H
+E0_20241006_Brighton_Tottenham,D
+E0_20241019_Tottenham_West Ham,H
+E0_20241019_Fulham_Aston Villa,A
+E0_20241019_Ipswich_Everton,H
+E0_20241019_Man United_Brentford,H
+E0_20241019_Newcastle_Brighton,H
+E0_20241019_Southampton_Leicester,A
+E0_20241019_Bournemouth_Arsenal,A
+E0_20241020_Wolves_Man City,A
+E0_20241020_Liverpool_Chelsea,H
+E0_20241021_Nott'm Forest_Crystal Palace,H
+E0_20241025_Leicester_Nott'm Forest,H
+E0_20241026_Aston Villa_Bournemouth,H
+E0_20241026_Brentford_Ipswich,H
+E0_20241026_Brighton_Wolves,D
+E0_20241026_Man City_Southampton,H
+E0_20241026_Everton_Fulham,H
+E0_20241027_Chelsea_Newcastle,H
+E0_20241027_Crystal Palace_Tottenham,A
+E0_20241027_West Ham_Man United,A
+E0_20241027_Arsenal_Liverpool,H
+E0_20241102_Newcastle_Arsenal,A
+E0_20241102_Bournemouth_Man City,A
+E0_20241102_Ipswich_Leicester,A
+E0_20241102_Liverpool_Brighton,H
+E0_20241102_Nott'm Forest_West Ham,H
+E0_20241102_Southampton_Everton,D
+E0_20241102_Wolves_Crystal Palace,H
+E0_20241103_Tottenham_Aston Villa,H
+E0_20241103_Man United_Chelsea,H
+E0_20241104_Fulham_Brentford,A
+E0_20241109_Brentford_Bournemouth,H
+E0_20241109_Crystal Palace_Fulham,H
+E0_20241109_West Ham_Everton,H
+E0_20241109_Wolves_Southampton,H
+E0_20241109_Brighton_Man City,A
+E0_20241109_Liverpool_Aston Villa,H
+E0_20241110_Man United_Leicester,H
+E0_20241110_Nott'm Forest_Newcastle,H
+E0_20241110_Tottenham_Ipswich,H
+E0_20241110_Chelsea_Arsenal,H
+E0_20241123_Leicester_Chelsea,A
+E0_20241123_Arsenal_Nott'm Forest,H
+E0_20241123_Aston Villa_Crystal Palace,H
+E0_20241123_Bournemouth_Brighton,D
+E0_20241123_Everton_Brentford,H
+E0_20241123_Fulham_Wolves,A
+E0_20241123_Man City_Tottenham,H
+E0_20241124_Southampton_Liverpool,A
+E0_20241124_Ipswich_Man United,A
+E0_20241125_Newcastle_West Ham,H
+E0_20241129_Brighton_Southampton,D
+E0_20241130_Brentford_Leicester,H
+E0_20241130_Crystal Palace_Newcastle,H
+E0_20241130_Nott'm Forest_Ipswich,H
+E0_20241130_Wolves_Bournemouth,H
+E0_20241130_West Ham_Arsenal,A
+E0_20241201_Chelsea_Aston Villa,H
+E0_20241201_Man United_Everton,H
+E0_20241201_Tottenham_Fulham,H
+E0_20241201_Liverpool_Man City,H
+E0_20241203_Ipswich_Crystal Palace,H
+E0_20241203_Leicester_West Ham,H
+E0_20241204_Everton_Wolves,H
+E0_20241204_Man City_Nott'm Forest,H
+E0_20241204_Newcastle_Liverpool,A
+E0_20241204_Southampton_Chelsea,A
+E0_20241204_Arsenal_Man United,H
+E0_20241204_Aston Villa_Brentford,H
+E0_20241205_Fulham_Brighton,A
+E0_20241205_Bournemouth_Tottenham,A
+E0_20241207_Aston Villa_Southampton,H
+E0_20241207_Brentford_Newcastle,H
+E0_20241207_Crystal Palace_Man City,A
+E0_20241207_Man United_Nott'm Forest,H
+E0_20241208_Fulham_Arsenal,A
+E0_20241208_Ipswich_Bournemouth,H
+E0_20241208_Leicester_Brighton,H
+E0_20241208_Tottenham_Chelsea,H
+E0_20241209_West Ham_Wolves,H
+E0_20241214_Arsenal_Everton,H
+E0_20241214_Liverpool_Fulham,H
+E0_20241214_Newcastle_Leicester,H
+E0_20241214_Wolves_Ipswich,H
+E0_20241214_Nott'm Forest_Aston Villa,H
+E0_20241215_Brighton_Crystal Palace,D
+E0_20241215_Man City_Man United,H
+E0_20241215_Chelsea_Brentford,H
+E0_20241215_Southampton_Tottenham,A
+E0_20241216_Bournemouth_West Ham,H
+E0_20241221_Aston Villa_Man City,A
+E0_20241221_Brentford_Nott'm Forest,H
+E0_20241221_Ipswich_Newcastle,H
+E0_20241221_West Ham_Brighton,H
+E0_20241221_Crystal Palace_Arsenal,A
+E0_20241222_Everton_Chelsea,A
+E0_20241222_Fulham_Southampton,A
+E0_20241222_Leicester_Wolves,H
+E0_20241222_Man United_Bournemouth,H
+E0_20241222_Tottenham_Liverpool,A
+E0_20241226_Man City_Everton,H
+E0_20241226_Bournemouth_Crystal Palace,H
+E0_20241226_Chelsea_Fulham,H
+E0_20241226_Newcastle_Aston Villa,H
+E0_20241226_Nott'm Forest_Tottenham,A
+E0_20241226_Southampton_West Ham,A
+E0_20241226_Wolves_Man United,A
+E0_20241226_Liverpool_Leicester,H
+E0_20241227_Brighton_Brentford,H
+E0_20241227_Arsenal_Ipswich,H
+E0_20241229_Leicester_Man City,A
+E0_20241229_Crystal Palace_Southampton,H
+E0_20241229_Everton_Nott'm Forest,H
+E0_20241229_Fulham_Bournemouth,H
+E0_20241229_Tottenham_Wolves,H
+E0_20241229_West Ham_Liverpool,A
+E0_20241230_Aston Villa_Brighton,H
+E0_20241230_Ipswich_Chelsea,A
+E0_20241230_Man United_Newcastle,H
+E0_20250101_Brentford_Arsenal,A
+E0_20250104_Tottenham_Newcastle,H
+E0_20250104_Aston Villa_Leicester,A
+E0_20250104_Bournemouth_Everton,H
+E0_20250104_Crystal Palace_Chelsea,A
+E0_20250104_Man City_West Ham,H
+E0_20250104_Southampton_Brentford,A
+E0_20250104_Brighton_Arsenal,A
+E0_20250105_Fulham_Ipswich,A
+E0_20250105_Liverpool_Man United,H
+E0_20250106_Wolves_Nott'm Forest,H
+E0_20250114_Brentford_Man City,A
+E0_20250114_Chelsea_Bournemouth,H
+E0_20250114_West Ham_Fulham,H
+E0_20250114_Nott'm Forest_Liverpool,A
+E0_20250115_Everton_Aston Villa,H
+E0_20250115_Leicester_Crystal Palace,H
+E0_20250115_Newcastle_Wolves,H
+E0_20250115_Arsenal_Tottenham,H
+E0_20250116_Ipswich_Brighton,H
+E0_20250116_Man United_Southampton,H
+E0_20250118_Newcastle_Bournemouth,H
+E0_20250118_Brentford_Liverpool,A
+E0_20250118_Leicester_Fulham,H
+E0_20250118_West Ham_Crystal Palace,H
+E0_20250118_Arsenal_Aston Villa,H
+E0_20250119_Everton_Tottenham,A
+E0_20250119_Man United_Brighton,H
+E0_20250119_Nott'm Forest_Southampton,H
+E0_20250119_Ipswich_Man City,A
+E0_20250120_Chelsea_Wolves,H
+E0_20250125_Bournemouth_Nott'm Forest,H
+E0_20250125_Brighton_Everton,D
+E0_20250125_Liverpool_Ipswich,H
+E0_20250125_Southampton_Newcastle,A
+E0_20250125_Wolves_Arsenal,A
+E0_20250125_Man City_Chelsea,H
+E0_20250126_Crystal Palace_Brentford,A
+E0_20250126_Tottenham_Leicester,H
+E0_20250126_Aston Villa_West Ham,H
+E0_20250126_Fulham_Man United,A
+E0_20250201_Nott'm Forest_Brighton,D
+E0_20250201_Bournemouth_Liverpool,A
+E0_20250201_Everton_Leicester,H
+E0_20250201_Ipswich_Southampton,H
+E0_20250201_Newcastle_Fulham,H
+E0_20250201_Wolves_Aston Villa,H
+E0_20250202_Brentford_Tottenham,A
+E0_20250202_Man United_Crystal Palace,H
+E0_20250202_Arsenal_Man City,A
+E0_20250203_Chelsea_West Ham,H
+E0_20250212_Everton_Liverpool,A
+E0_20250214_Brighton_Chelsea,A
+E0_20250215_Leicester_Arsenal,A
+E0_20250215_Aston Villa_Ipswich,H
+E0_20250215_Fulham_Nott'm Forest,H
+E0_20250215_Man City_Newcastle,H
+E0_20250215_Southampton_Bournemouth,H
+E0_20250215_West Ham_Brentford,H
+E0_20250215_Crystal Palace_Everton,H
+E0_20250216_Liverpool_Wolves,H
+E0_20250216_Tottenham_Man United,H
+E0_20250219_Aston Villa_Liverpool,A
+E0_20250221_Leicester_Brentford,H
+E0_20250222_Everton_Man United,A
+E0_20250222_Arsenal_West Ham,H
+E0_20250222_Bournemouth_Wolves,H
+E0_20250222_Fulham_Crystal Palace,A
+E0_20250222_Ipswich_Tottenham,A
+E0_20250222_Southampton_Brighton,D
+E0_20250222_Aston Villa_Chelsea,A
+E0_20250223_Newcastle_Nott'm Forest,H
+E0_20250223_Man City_Liverpool,H
+E0_20250225_Brighton_Bournemouth,H
+E0_20250225_Crystal Palace_Aston Villa,H
+E0_20250225_Wolves_Fulham,H
+E0_20250225_Chelsea_Southampton,H
+E0_20250226_Brentford_Everton,H
+E0_20250226_Man United_Ipswich,H
+E0_20250226_Nott'm Forest_Arsenal,A
+E0_20250226_Tottenham_Man City,A
+E0_20250226_Liverpool_Newcastle,H
+E0_20250227_West Ham_Leicester,H
+E0_20250308_Nott'm Forest_Man City,A
+E0_20250308_Brighton_Fulham,H
+E0_20250308_Crystal Palace_Ipswich,H
+E0_20250308_Liverpool_Southampton,H
+E0_20250308_Brentford_Aston Villa,H
+E0_20250308_Wolves_Everton,H
+E0_20250309_Chelsea_Leicester,H
+E0_20250309_Tottenham_Bournemouth,H
+E0_20250309_Man United_Arsenal,H
+E0_20250310_West Ham_Newcastle,H
+E0_20250315_Everton_West Ham,H
+E0_20250315_Ipswich_Nott'm Forest,H
+E0_20250315_Man City_Brighton,H
+E0_20250315_Southampton_Wolves,A
+E0_20250315_Bournemouth_Brentford,H
+E0_20250316_Arsenal_Chelsea,H
+E0_20250316_Fulham_Tottenham,A
+E0_20250316_Leicester_Man United,A
+E0_20250401_Arsenal_Fulham,H
+E0_20250401_Wolves_West Ham,H
+E0_20250401_Nott'm Forest_Man United,A
+E0_20250402_Bournemouth_Ipswich,H
+E0_20250402_Brighton_Aston Villa,H
+E0_20250402_Man City_Leicester,H
+E0_20250402_Newcastle_Brentford,H
+E0_20250402_Southampton_Crystal Palace,A
+E0_20250402_Liverpool_Everton,H
+E0_20250403_Chelsea_Tottenham,H
+E0_20250405_Everton_Arsenal,A
+E0_20250405_Crystal Palace_Brighton,H
+E0_20250405_Ipswich_Wolves,H
+E0_20250405_West Ham_Bournemouth,H
+E0_20250405_Aston Villa_Nott'm Forest,H
+E0_20250406_Brentford_Chelsea,A
+E0_20250406_Fulham_Liverpool,A
+E0_20250406_Tottenham_Southampton,H
+E0_20250406_Man United_Man City,A
+E0_20250407_Leicester_Newcastle,H
+E0_20250412_Man City_Crystal Palace,H
+E0_20250412_Brighton_Leicester,D
+E0_20250412_Nott'm Forest_Everton,H
+E0_20250412_Southampton_Aston Villa,A
+E0_20250412_Arsenal_Brentford,H
+E0_20250413_Chelsea_Ipswich,H
+E0_20250413_Liverpool_West Ham,H
+E0_20250413_Wolves_Tottenham,A
+E0_20250413_Newcastle_Man United,A
+E0_20250414_Bournemouth_Fulham,H
+E0_20250416_Newcastle_Crystal Palace,H
+E0_20250419_Brentford_Brighton,H
+E0_20250419_Crystal Palace_Bournemouth,H
+E0_20250419_Everton_Man City,A
+E0_20250419_West Ham_Southampton,H
+E0_20250419_Aston Villa_Newcastle,H
+E0_20250420_Fulham_Chelsea,A
+E0_20250420_Ipswich_Arsenal,A
+E0_20250420_Man United_Wolves,H
+E0_20250420_Leicester_Liverpool,A
+E0_20250421_Tottenham_Nott'm Forest,H
+E0_20250422_Man City_Aston Villa,H
+E0_20250423_Arsenal_Crystal Palace,H
+E0_20250426_Chelsea_Everton,H
+E0_20250426_Brighton_West Ham,H
+E0_20250426_Newcastle_Ipswich,H
+E0_20250426_Southampton_Fulham,H
+E0_20250426_Wolves_Leicester,H
+E0_20250427_Bournemouth_Man United,A
+E0_20250427_Liverpool_Tottenham,H
+E0_20250501_Nott'm Forest_Brentford,H
+E0_20250502_Man City_Wolves,H
+E0_20250503_Aston Villa_Fulham,H
+E0_20250503_Everton_Ipswich,H
+E0_20250503_Leicester_Southampton,H
+E0_20250503_Arsenal_Bournemouth,H
+E0_20250504_Brentford_Man United,A
+E0_20250504_Brighton_Newcastle,H
+E0_20250504_West Ham_Tottenham,A
+E0_20250504_Chelsea_Liverpool,A
+E0_20250505_Crystal Palace_Nott'm Forest,H
+E0_20250510_Fulham_Everton,A
+E0_20250510_Ipswich_Brentford,H
+E0_20250510_Southampton_Man City,A
+E0_20250510_Wolves_Brighton,H
+E0_20250510_Bournemouth_Aston Villa,H
+E0_20250511_Newcastle_Chelsea,A
+E0_20250511_Man United_West Ham,H
+E0_20250511_Nott'm Forest_Leicester,A
+E0_20250511_Tottenham_Crystal Palace,H
+E0_20250511_Liverpool_Arsenal,H
+E0_20250516_Aston Villa_Tottenham,A
+E0_20250516_Chelsea_Man United,H
+E0_20250518_Everton_Southampton,H
+E0_20250518_West Ham_Nott'm Forest,H
+E0_20250518_Brentford_Fulham,H
+E0_20250518_Leicester_Ipswich,H
+E0_20250518_Arsenal_Newcastle,H
+E0_20250519_Brighton_Liverpool,A
+E0_20250520_Crystal Palace_Wolves,A
+E0_20250520_Man City_Bournemouth,H
+E0_20250525_Bournemouth_Leicester,A
+E0_20250525_Fulham_Man City,A
+E0_20250525_Ipswich_West Ham,H
+E0_20250525_Liverpool_Crystal Palace,H
+E0_20250525_Man United_Aston Villa,H
+E0_20250525_Newcastle_Everton,H
+E0_20250525_Nott'm Forest_Chelsea,A
+E0_20250525_Southampton_Arsenal,A
+E0_20250525_Tottenham_Brighton,H
+E0_20250525_Wolves_Brentford,H
+F1_20240816_Le Havre_Paris SG,A
+F1_20240817_Brest_Marseille,A
+F1_20240817_Reims_Lille,A
+F1_20240817_Monaco_St Etienne,H
+F1_20240818_Auxerre_Nice,D
+F1_20240818_Angers_Lens,A
+F1_20240818_Montpellier_Strasbourg,H
+F1_20240818_Toulouse_Nantes,D
+F1_20240818_Rennes_Lyon,A
+F1_20240823_Paris SG_Montpellier,H
+F1_20240824_Lyon_Monaco,A
+F1_20240824_Lille_Angers,H
+F1_20240824_St Etienne_Le Havre,D
+F1_20240825_Lens_Brest,H
+F1_20240825_Nantes_Auxerre,H
+F1_20240825_Nice_Toulouse,H
+F1_20240825_Strasbourg_Rennes,D
+F1_20240825_Marseille_Reims,D
+F1_20240830_Lyon_Strasbourg,H
+F1_20240831_Brest_St Etienne,H
+F1_20240831_Montpellier_Nantes,H
+F1_20240831_Toulouse_Marseille,A
+F1_20240901_Monaco_Lens,H
+F1_20240901_Angers_Nice,A
+F1_20240901_Le Havre_Auxerre,H
+F1_20240901_Reims_Rennes,D
+F1_20240901_Lille_Paris SG,A
+F1_20240913_St Etienne_Lille,A
+F1_20240914_Marseille_Nice,H
+F1_20240914_Auxerre_Monaco,A
+F1_20240914_Paris SG_Brest,H
+F1_20240915_Rennes_Montpellier,H
+F1_20240915_Nantes_Reims,A
+F1_20240915_Strasbourg_Angers,H
+F1_20240915_Toulouse_Le Havre,D
+F1_20240915_Lens_Lyon,H
+F1_20240920_Nice_St Etienne,H
+F1_20240921_Lille_Strasbourg,H
+F1_20240921_Rennes_Lens,H
+F1_20240921_Reims_Paris SG,A
+F1_20240922_Monaco_Le Havre,H
+F1_20240922_Angers_Nantes,A
+F1_20240922_Brest_Toulouse,H
+F1_20240922_Montpellier_Auxerre,H
+F1_20240922_Lyon_Marseille,H
+F1_20240927_Auxerre_Brest,A
+F1_20240927_Paris SG_Rennes,H
+F1_20240928_Lens_Nice,H
+F1_20240928_Le Havre_Lille,A
+F1_20240928_Monaco_Montpellier,H
+F1_20240929_Toulouse_Lyon,A
+F1_20240929_Angers_Reims,A
+F1_20240929_Nantes_St Etienne,H
+F1_20240929_Strasbourg_Marseille,A
+F1_20241004_Marseille_Angers,H
+F1_20241005_St Etienne_Auxerre,H
+F1_20241005_Lille_Toulouse,H
+F1_20241005_Rennes_Monaco,A
+F1_20241006_Lyon_Nantes,H
+F1_20241006_Brest_Le Havre,D
+F1_20241006_Reims_Montpellier,D
+F1_20241006_Strasbourg_Lens,A
+F1_20241006_Nice_Paris SG,A
+F1_20241018_Monaco_Lille,H
+F1_20241019_Brest_Rennes,H
+F1_20241019_St Etienne_Lens,D
+F1_20241019_Paris SG_Strasbourg,H
+F1_20241020_Le Havre_Lyon,A
+F1_20241020_Auxerre_Reims,D
+F1_20241020_Nantes_Nice,A
+F1_20241020_Toulouse_Angers,H
+F1_20241020_Montpellier_Marseille,A
+F1_20241025_Rennes_Le Havre,H
+F1_20241026_Angers_St Etienne,H
+F1_20241026_Reims_Brest,H
+F1_20241026_Lens_Lille,H
+F1_20241027_Lyon_Auxerre,H
+F1_20241027_Montpellier_Toulouse,H
+F1_20241027_Nice_Monaco,A
+F1_20241027_Strasbourg_Nantes,H
+F1_20241027_Marseille_Paris SG,A
+F1_20241101_Monaco_Angers,H
+F1_20241101_Lille_Lyon,H
+F1_20241102_Paris SG_Lens,H
+F1_20241102_Brest_Nice,D
+F1_20241102_St Etienne_Strasbourg,H
+F1_20241103_Toulouse_Reims,D
+F1_20241103_Auxerre_Rennes,D
+F1_20241103_Le Havre_Montpellier,A
+F1_20241103_Nantes_Marseille,A
+F1_20241108_Marseille_Auxerre,H
+F1_20241109_Strasbourg_Monaco,A
+F1_20241109_Lens_Nantes,H
+F1_20241109_Angers_Paris SG,A
+F1_20241110_Nice_Lille,H
+F1_20241110_Le Havre_Reims,A
+F1_20241110_Montpellier_Brest,H
+F1_20241110_Rennes_Toulouse,H
+F1_20241110_Lyon_St Etienne,H
+F1_20241122_Monaco_Brest,H
+F1_20241122_Paris SG_Toulouse,H
+F1_20241123_Lens_Marseille,H
+F1_20241123_St Etienne_Montpellier,H
+F1_20241123_Reims_Lyon,A
+F1_20241124_Lille_Rennes,H
+F1_20241124_Auxerre_Angers,D
+F1_20241124_Nantes_Le Havre,D
+F1_20241124_Nice_Strasbourg,H
+F1_20241129_Reims_Lens,D
+F1_20241130_Rennes_St Etienne,H
+F1_20241130_Brest_Strasbourg,H
+F1_20241130_Paris SG_Nantes,H
+F1_20241201_Montpellier_Lille,A
+F1_20241201_Le Havre_Angers,H
+F1_20241201_Lyon_Nice,H
+F1_20241201_Toulouse_Auxerre,H
+F1_20241201_Marseille_Monaco,H
+F1_20241206_Lille_Brest,H
+F1_20241206_Auxerre_Paris SG,A
+F1_20241207_Monaco_Toulouse,H
+F1_20241207_Nice_Le Havre,H
+F1_20241207_Angers_Lyon,A
+F1_20241208_Lens_Montpellier,H
+F1_20241208_Nantes_Rennes,A
+F1_20241208_Strasbourg_Reims,D
+F1_20241208_St Etienne_Marseille,A
+F1_20241213_Toulouse_St Etienne,A
+F1_20241214_Marseille_Lille,H
+F1_20241214_Auxerre_Lens,D
+F1_20241214_Reims_Monaco,A
+F1_20241215_Montpellier_Nice,A
+F1_20241215_Brest_Nantes,H
+F1_20241215_Le Havre_Strasbourg,H
+F1_20241215_Rennes_Angers,H
+F1_20241215_Paris SG_Lyon,H
+F1_20241218_Monaco_Paris SG,A
+F1_20250103_Nice_Rennes,H
+F1_20250104_St Etienne_Reims,D
+F1_20250104_Lille_Nantes,H
+F1_20250104_Lyon_Montpellier,H
+F1_20250105_Angers_Brest,A
+F1_20250105_Lens_Toulouse,H
+F1_20250105_Strasbourg_Auxerre,H
+F1_20250105_Marseille_Le Havre,D
+F1_20250110_Nantes_Monaco,A
+F1_20250110_Auxerre_Lille,A
+F1_20250111_Brest_Lyon,A
+F1_20250111_Reims_Nice,D
+F1_20250111_Rennes_Marseille,A
+F1_20250112_Le Havre_Lens,A
+F1_20250112_Montpellier_Angers,H
+F1_20250112_Toulouse_Strasbourg,D
+F1_20250112_Paris SG_St Etienne,H
+F1_20250117_Montpellier_Monaco,A
+F1_20250117_Lille_Nice,H
+F1_20250118_Lens_Paris SG,A
+F1_20250118_Rennes_Brest,H
+F1_20250118_Lyon_Toulouse,H
+F1_20250119_St Etienne_Nantes,H
+F1_20250119_Angers_Auxerre,H
+F1_20250119_Reims_Le Havre,D
+F1_20250119_Marseille_Strasbourg,H
+F1_20250124_Auxerre_St Etienne,A
+F1_20250125_Monaco_Rennes,H
+F1_20250125_Strasbourg_Lille,A
+F1_20250125_Paris SG_Reims,H
+F1_20250126_Le Havre_Brest,A
+F1_20250126_Lens_Angers,H
+F1_20250126_Nantes_Lyon,A
+F1_20250126_Toulouse_Montpellier,A
+F1_20250126_Nice_Marseille,A
+F1_20250131_Montpellier_Lens,A
+F1_20250201_Brest_Paris SG,A
+F1_20250201_Monaco_Auxerre,H
+F1_20250201_Lille_St Etienne,H
+F1_20250202_Toulouse_Nice,A
+F1_20250202_Angers_Le Havre,D
+F1_20250202_Reims_Nantes,H
+F1_20250202_Rennes_Strasbourg,H
+F1_20250202_Marseille_Lyon,H
+F1_20250207_Nantes_Brest,H
+F1_20250207_Paris SG_Monaco,H
+F1_20250208_Nice_Lens,H
+F1_20250208_Lille_Le Havre,D
+F1_20250208_St Etienne_Rennes,D
+F1_20250209_Lyon_Reims,H
+F1_20250209_Auxerre_Toulouse,D
+F1_20250209_Strasbourg_Montpellier,H
+F1_20250209_Angers_Marseille,A
+F1_20250214_Brest_Auxerre,H
+F1_20250215_Marseille_St Etienne,H
+F1_20250215_Monaco_Nantes,H
+F1_20250215_Toulouse_Paris SG,A
+F1_20250216_Montpellier_Lyon,A
+F1_20250216_Le Havre_Nice,A
+F1_20250216_Lens_Strasbourg,H
+F1_20250216_Reims_Angers,H
+F1_20250216_Rennes_Lille,H
+F1_20250221_Rennes_Reims,H
+F1_20250222_Lille_Monaco,H
+F1_20250222_St Etienne_Angers,H
+F1_20250222_Auxerre_Marseille,A
+F1_20250223_Nantes_Lens,A
+F1_20250223_Le Havre_Toulouse,H
+F1_20250223_Nice_Montpellier,H
+F1_20250223_Strasbourg_Brest,H
+F1_20250223_Lyon_Paris SG,A
+F1_20250228_Monaco_Reims,H
+F1_20250301_St Etienne_Nice,D
+F1_20250301_Lens_Le Havre,H
+F1_20250301_Paris SG_Lille,H
+F1_20250302_Lyon_Brest,H
+F1_20250302_Angers_Toulouse,H
+F1_20250302_Auxerre_Strasbourg,D
+F1_20250302_Montpellier_Rennes,A
+F1_20250302_Marseille_Nantes,H
+F1_20250307_Toulouse_Monaco,A
+F1_20250308_Rennes_Paris SG,A
+F1_20250308_Lille_Montpellier,H
+F1_20250308_Marseille_Lens,H
+F1_20250309_Brest_Angers,H
+F1_20250309_Le Havre_St Etienne,A
+F1_20250309_Nantes_Strasbourg,H
+F1_20250309_Reims_Auxerre,H
+F1_20250309_Nice_Lyon,A
+F1_20250314_Nice_Auxerre,H
+F1_20250315_Nantes_Lille,A
+F1_20250315_Angers_Monaco,A
+F1_20250315_Lens_Rennes,H
+F1_20250316_Lyon_Le Havre,H
+F1_20250316_Brest_Reims,D
+F1_20250316_Montpellier_St Etienne,H
+F1_20250316_Strasbourg_Toulouse,H
+F1_20250316_Paris SG_Marseille,H
+F1_20250328_Strasbourg_Lyon,A
+F1_20250329_Reims_Marseille,A
+F1_20250329_St Etienne_Paris SG,A
+F1_20250329_Monaco_Nice,H
+F1_20250330_Toulouse_Brest,A
+F1_20250330_Angers_Rennes,A
+F1_20250330_Auxerre_Montpellier,D
+F1_20250330_Le Havre_Nantes,A
+F1_20250330_Lille_Lens,H
+F1_20250404_Nice_Nantes,H
+F1_20250405_Paris SG_Angers,H
+F1_20250405_Brest_Monaco,A
+F1_20250405_Lyon_Lille,H
+F1_20250406_Lens_St Etienne,H
+F1_20250406_Montpellier_Le Havre,D
+F1_20250406_Reims_Strasbourg,H
+F1_20250406_Rennes_Auxerre,H
+F1_20250406_Marseille_Toulouse,H
+F1_20250411_Lens_Reims,H
+F1_20250412_Monaco_Marseille,H
+F1_20250412_Toulouse_Lille,A
+F1_20250412_Strasbourg_Nice,A
+F1_20250413_St Etienne_Brest,H
+F1_20250413_Angers_Montpellier,A
+F1_20250413_Le Havre_Rennes,A
+F1_20250413_Auxerre_Lyon,A
+F1_20250418_Rennes_Nantes,H
+F1_20250419_Paris SG_Le Havre,H
+F1_20250419_Monaco_Strasbourg,H
+F1_20250419_Marseille_Montpellier,H
+F1_20250420_Lille_Auxerre,H
+F1_20250420_Brest_Lens,A
+F1_20250420_Nice_Angers,H
+F1_20250420_Reims_Toulouse,H
+F1_20250420_St Etienne_Lyon,A
+F1_20250422_Nantes_Paris SG,A
+F1_20250425_Paris SG_Nice,H
+F1_20250426_Strasbourg_St Etienne,H
+F1_20250426_Le Havre_Monaco,A
+F1_20250426_Lyon_Rennes,H
+F1_20250427_Angers_Lille,A
+F1_20250427_Lens_Auxerre,H
+F1_20250427_Montpellier_Reims,D
+F1_20250427_Nantes_Toulouse,H
+F1_20250427_Marseille_Brest,H
+F1_20250502_Nice_Reims,H
+F1_20250503_Strasbourg_Paris SG,A
+F1_20250503_Toulouse_Rennes,A
+F1_20250503_St Etienne_Monaco,A
+F1_20250504_Nantes_Angers,H
+F1_20250504_Auxerre_Le Havre,D
+F1_20250504_Brest_Montpellier,H
+F1_20250504_Lyon_Lens,H
+F1_20250504_Lille_Marseille,H
+F1_20250510_Angers_Strasbourg,H
+F1_20250510_Auxerre_Nantes,D
+F1_20250510_Brest_Lille,H
+F1_20250510_Le Havre_Marseille,A
+F1_20250510_Monaco_Lyon,H
+F1_20250510_Montpellier_Paris SG,A
+F1_20250510_Reims_St Etienne,H
+F1_20250510_Rennes_Nice,H
+F1_20250510_Toulouse_Lens,A
+F1_20250517_Lens_Monaco,H
+F1_20250517_Lille_Reims,H
+F1_20250517_Lyon_Angers,H
+F1_20250517_Marseille_Rennes,H
+F1_20250517_Nantes_Montpellier,H
+F1_20250517_Nice_Brest,H
+F1_20250517_Paris SG_Auxerre,H
+F1_20250517_St Etienne_Toulouse,H
+F1_20250517_Strasbourg_Le Havre,D
+I1_20240817_Genoa_Inter,A
+I1_20240817_Parma_Fiorentina,A
+I1_20240817_Empoli_Monza,A
+I1_20240817_Milan_Torino,H
+I1_20240818_Bologna_Udinese,H
+I1_20240818_Verona_Napoli,A
+I1_20240818_Cagliari_Roma,A
+I1_20240818_Lazio_Venezia,H
+I1_20240819_Lecce_Atalanta,A
+I1_20240819_Juventus_Como,H
+I1_20240824_Parma_Milan,A
+I1_20240824_Udinese_Lazio,A
+I1_20240824_Inter_Lecce,H
+I1_20240824_Monza_Genoa,H
+I1_20240825_Fiorentina_Venezia,H
+I1_20240825_Torino_Atalanta,A
+I1_20240825_Napoli_Bologna,H
+I1_20240825_Roma_Empoli,H
+I1_20240826_Cagliari_Como,H
+I1_20240826_Verona_Juventus,A
+I1_20240830_Venezia_Torino,A
+I1_20240830_Inter_Atalanta,H
+I1_20240831_Bologna_Empoli,H
+I1_20240831_Lecce_Cagliari,D
+I1_20240831_Lazio_Milan,A
+I1_20240831_Napoli_Parma,H
+I1_20240901_Fiorentina_Monza,H
+I1_20240901_Genoa_Verona,H
+I1_20240901_Juventus_Roma,H
+I1_20240901_Udinese_Como,H
+I1_20240914_Como_Bologna,H
+I1_20240914_Empoli_Juventus,A
+I1_20240914_Milan_Venezia,H
+I1_20240915_Genoa_Roma,A
+I1_20240915_Atalanta_Fiorentina,H
+I1_20240915_Torino_Lecce,H
+I1_20240915_Cagliari_Napoli,A
+I1_20240915_Monza_Inter,A
+I1_20240916_Parma_Udinese,A
+I1_20240916_Lazio_Verona,H
+I1_20240920_Cagliari_Empoli,H
+I1_20240920_Verona_Torino,A
+I1_20240921_Venezia_Genoa,A
+I1_20240921_Juventus_Napoli,H
+I1_20240921_Lecce_Parma,A
+I1_20240922_Fiorentina_Lazio,A
+I1_20240922_Monza_Bologna,H
+I1_20240922_Roma_Udinese,H
+I1_20240922_Inter_Milan,H
+I1_20240924_Atalanta_Como,H
+I1_20240927_Milan_Lecce,H
+I1_20240928_Udinese_Inter,A
+I1_20240928_Genoa_Juventus,A
+I1_20240928_Bologna_Atalanta,A
+I1_20240929_Torino_Lazio,A
+I1_20240929_Como_Verona,H
+I1_20240929_Roma_Venezia,H
+I1_20240929_Empoli_Fiorentina,A
+I1_20240929_Napoli_Monza,H
+I1_20240930_Parma_Cagliari,H
+I1_20241004_Napoli_Como,H
+I1_20241004_Verona_Venezia,H
+I1_20241005_Udinese_Lecce,H
+I1_20241005_Atalanta_Genoa,H
+I1_20241005_Inter_Torino,H
+I1_20241006_Juventus_Cagliari,H
+I1_20241006_Bologna_Parma,H
+I1_20241006_Lazio_Empoli,H
+I1_20241006_Monza_Roma,A
+I1_20241006_Fiorentina_Milan,D
+I1_20241019_Como_Parma,H
+I1_20241019_Genoa_Bologna,H
+I1_20241019_Milan_Udinese,H
+I1_20241019_Juventus_Lazio,H
+I1_20241020_Empoli_Napoli,A
+I1_20241020_Lecce_Fiorentina,A
+I1_20241020_Venezia_Atalanta,A
+I1_20241020_Cagliari_Torino,D
+I1_20241020_Roma_Inter,H
+I1_20241021_Verona_Monza,A
+I1_20241025_Udinese_Cagliari,H
+I1_20241025_Torino_Como,H
+I1_20241026_Napoli_Lecce,H
+I1_20241026_Atalanta_Verona,H
+I1_20241027_Parma_Empoli,H
+I1_20241027_Lazio_Genoa,H
+I1_20241027_Monza_Venezia,H
+I1_20241027_Inter_Juventus,H
+I1_20241027_Fiorentina_Roma,D
+I1_20241029_Cagliari_Bologna,H
+I1_20241029_Lecce_Verona,D
+I1_20241029_Milan_Napoli,A
+I1_20241030_Empoli_Inter,A
+I1_20241030_Venezia_Udinese,A
+I1_20241030_Atalanta_Monza,H
+I1_20241030_Juventus_Parma,H
+I1_20241031_Genoa_Fiorentina,H
+I1_20241031_Como_Lazio,A
+I1_20241031_Roma_Torino,H
+I1_20241102_Bologna_Lecce,H
+I1_20241102_Udinese_Juventus,A
+I1_20241102_Monza_Milan,A
+I1_20241103_Napoli_Atalanta,H
+I1_20241103_Torino_Fiorentina,H
+I1_20241103_Verona_Roma,A
+I1_20241103_Inter_Venezia,H
+I1_20241104_Empoli_Como,H
+I1_20241104_Parma_Genoa,D
+I1_20241104_Lazio_Cagliari,H
+I1_20241107_Genoa_Como,H
+I1_20241108_Lecce_Empoli,D
+I1_20241109_Venezia_Parma,A
+I1_20241109_Cagliari_Milan,A
+I1_20241109_Juventus_Torino,H
+I1_20241110_Atalanta_Udinese,H
+I1_20241110_Fiorentina_Verona,H
+I1_20241110_Roma_Bologna,H
+I1_20241110_Monza_Lazio,A
+I1_20241110_Inter_Napoli,H
+I1_20241123_Verona_Inter,A
+I1_20241123_Milan_Juventus,A
+I1_20241123_Parma_Atalanta,A
+I1_20241124_Genoa_Cagliari,H
+I1_20241124_Como_Fiorentina,A
+I1_20241124_Torino_Monza,D
+I1_20241124_Napoli_Roma,H
+I1_20241124_Lazio_Bologna,H
+I1_20241125_Empoli_Udinese,H
+I1_20241125_Venezia_Lecce,A
+I1_20241129_Cagliari_Verona,H
+I1_20241130_Como_Monza,A
+I1_20241130_Milan_Empoli,H
+I1_20241130_Bologna_Venezia,H
+I1_20241201_Udinese_Genoa,D
+I1_20241201_Parma_Lazio,A
+I1_20241201_Torino_Napoli,A
+I1_20241201_Lecce_Juventus,A
+I1_20241202_Roma_Atalanta,H
+I1_20241206_Inter_Parma,H
+I1_20241206_Atalanta_Milan,A
+I1_20241207_Genoa_Torino,D
+I1_20241207_Juventus_Bologna,H
+I1_20241207_Roma_Lecce,H
+I1_20241208_Fiorentina_Cagliari,H
+I1_20241208_Verona_Empoli,H
+I1_20241208_Venezia_Como,A
+I1_20241208_Napoli_Lazio,H
+I1_20241209_Monza_Udinese,H
+I1_20241213_Empoli_Torino,A
+I1_20241214_Cagliari_Atalanta,A
+I1_20241214_Udinese_Napoli,A
+I1_20241214_Juventus_Venezia,H
+I1_20241215_Lecce_Monza,A
+I1_20241215_Bologna_Fiorentina,H
+I1_20241215_Parma_Verona,D
+I1_20241215_Como_Roma,A
+I1_20241215_Milan_Genoa,H
+I1_20241216_Lazio_Inter,A
+I1_20241220_Verona_Milan,A
+I1_20241221_Torino_Bologna,H
+I1_20241221_Genoa_Napoli,A
+I1_20241221_Lecce_Lazio,A
+I1_20241222_Roma_Parma,H
+I1_20241222_Venezia_Cagliari,A
+I1_20241222_Atalanta_Empoli,H
+I1_20241222_Monza_Juventus,A
+I1_20241223_Fiorentina_Udinese,H
+I1_20241223_Inter_Como,H
+I1_20241228_Empoli_Genoa,H
+I1_20241228_Parma_Monza,A
+I1_20241228_Cagliari_Inter,A
+I1_20241228_Lazio_Atalanta,H
+I1_20241229_Udinese_Torino,D
+I1_20241229_Napoli_Venezia,H
+I1_20241229_Juventus_Fiorentina,H
+I1_20241229_Milan_Roma,H
+I1_20241230_Como_Lecce,H
+I1_20241230_Bologna_Verona,H
+I1_20250104_Venezia_Empoli,A
+I1_20250104_Fiorentina_Napoli,A
+I1_20250104_Verona_Udinese,A
+I1_20250105_Monza_Cagliari,H
+I1_20250105_Lecce_Genoa,D
+I1_20250105_Torino_Parma,H
+I1_20250105_Roma_Lazio,H
+I1_20250110_Lazio_Como,H
+I1_20250111_Empoli_Lecce,H
+I1_20250111_Udinese_Atalanta,A
+I1_20250111_Torino_Juventus,A
+I1_20250111_Milan_Cagliari,H
+I1_20250112_Genoa_Parma,H
+I1_20250112_Venezia_Inter,A
+I1_20250112_Bologna_Roma,A
+I1_20250112_Napoli_Verona,H
+I1_20250113_Monza_Fiorentina,A
+I1_20250114_Como_Milan,A
+I1_20250114_Atalanta_Juventus,A
+I1_20250115_Inter_Bologna,H
+I1_20250117_Roma_Genoa,H
+I1_20250118_Bologna_Monza,A
+I1_20250118_Juventus_Milan,H
+I1_20250118_Atalanta_Napoli,A
+I1_20250119_Fiorentina_Torino,D
+I1_20250119_Cagliari_Lecce,H
+I1_20250119_Parma_Venezia,H
+I1_20250119_Verona_Lazio,A
+I1_20250119_Inter_Empoli,H
+I1_20250120_Como_Udinese,H
+I1_20250124_Torino_Cagliari,H
+I1_20250125_Como_Atalanta,A
+I1_20250125_Napoli_Juventus,H
+I1_20250125_Empoli_Bologna,A
+I1_20250126_Milan_Parma,H
+I1_20250126_Udinese_Roma,A
+I1_20250126_Lecce_Inter,A
+I1_20250126_Lazio_Fiorentina,H
+I1_20250127_Venezia_Verona,D
+I1_20250127_Genoa_Monza,A
+I1_20250131_Parma_Lecce,A
+I1_20250201_Monza_Verona,H
+I1_20250201_Udinese_Venezia,H
+I1_20250201_Atalanta_Torino,H
+I1_20250201_Bologna_Como,H
+I1_20250202_Juventus_Empoli,H
+I1_20250202_Fiorentina_Genoa,H
+I1_20250202_Milan_Inter,A
+I1_20250202_Roma_Napoli,A
+I1_20250203_Cagliari_Lazio,A
+I1_20250206_Fiorentina_Inter,A
+I1_20250207_Como_Juventus,A
+I1_20250208_Verona_Atalanta,A
+I1_20250208_Empoli_Milan,A
+I1_20250208_Torino_Genoa,H
+I1_20250209_Venezia_Roma,A
+I1_20250209_Cagliari_Parma,H
+I1_20250209_Lazio_Monza,H
+I1_20250209_Lecce_Bologna,D
+I1_20250209_Napoli_Udinese,H
+I1_20250210_Inter_Fiorentina,H
+I1_20250214_Bologna_Torino,H
+I1_20250215_Atalanta_Cagliari,H
+I1_20250215_Lazio_Napoli,A
+I1_20250215_Milan_Verona,H
+I1_20250216_Fiorentina_Como,H
+I1_20250216_Monza_Lecce,H
+I1_20250216_Udinese_Empoli,H
+I1_20250216_Parma_Roma,A
+I1_20250216_Juventus_Inter,H
+I1_20250217_Genoa_Venezia,H
+I1_20250221_Lecce_Udinese,A
+I1_20250222_Parma_Bologna,A
+I1_20250222_Venezia_Lazio,A
+I1_20250222_Torino_Milan,A
+I1_20250222_Inter_Genoa,H
+I1_20250223_Como_Napoli,A
+I1_20250223_Verona_Fiorentina,A
+I1_20250223_Empoli_Atalanta,A
+I1_20250223_Cagliari_Juventus,A
+I1_20250224_Roma_Monza,H
+I1_20250227_Bologna_Milan,A
+I1_20250228_Fiorentina_Lecce,H
+I1_20250301_Atalanta_Venezia,H
+I1_20250301_Napoli_Inter,H
+I1_20250301_Udinese_Parma,H
+I1_20250302_Monza_Torino,D
+I1_20250302_Bologna_Cagliari,H
+I1_20250302_Genoa_Empoli,H
+I1_20250302_Roma_Como,H
+I1_20250302_Milan_Lazio,H
+I1_20250303_Juventus_Verona,H
+I1_20250307_Cagliari_Genoa,H
+I1_20250308_Como_Venezia,H
+I1_20250308_Parma_Torino,A
+I1_20250308_Lecce_Milan,A
+I1_20250308_Inter_Monza,H
+I1_20250309_Verona_Bologna,H
+I1_20250309_Napoli_Fiorentina,H
+I1_20250309_Empoli_Roma,A
+I1_20250309_Juventus_Atalanta,H
+I1_20250310_Lazio_Udinese,H
+I1_20250314_Genoa_Lecce,H
+I1_20250315_Monza_Parma,H
+I1_20250315_Udinese_Verona,D
+I1_20250315_Milan_Como,H
+I1_20250315_Torino_Empoli,H
+I1_20250316_Venezia_Napoli,A
+I1_20250316_Bologna_Lazio,A
+I1_20250316_Roma_Cagliari,H
+I1_20250316_Fiorentina_Juventus,A
+I1_20250316_Atalanta_Inter,A
+I1_20250329_Como_Empoli,H
+I1_20250329_Venezia_Bologna,A
+I1_20250329_Juventus_Genoa,H
+I1_20250329_Lecce_Roma,A
+I1_20250330_Cagliari_Monza,A
+I1_20250330_Fiorentina_Atalanta,A
+I1_20250330_Inter_Udinese,H
+I1_20250330_Napoli_Milan,H
+I1_20250331_Verona_Parma,H
+I1_20250331_Lazio_Torino,H
+I1_20250404_Genoa_Udinese,H
+I1_20250405_Monza_Como,H
+I1_20250405_Parma_Inter,A
+I1_20250405_Milan_Fiorentina,H
+I1_20250406_Lecce_Venezia,H
+I1_20250406_Empoli_Cagliari,H
+I1_20250406_Torino_Verona,H
+I1_20250406_Atalanta_Lazio,H
+I1_20250406_Roma_Juventus,H
+I1_20250407_Bologna_Napoli,A
+I1_20250411_Udinese_Milan,A
+I1_20250412_Venezia_Monza,A
+I1_20250412_Inter_Cagliari,H
+I1_20250412_Juventus_Lecce,H
+I1_20250413_Atalanta_Bologna,H
+I1_20250413_Fiorentina_Parma,H
+I1_20250413_Verona_Genoa,H
+I1_20250413_Como_Torino,D
+I1_20250413_Lazio_Roma,H
+I1_20250414_Napoli_Empoli,H
+I1_20250419_Lecce_Como,A
+I1_20250419_Monza_Napoli,A
+I1_20250419_Roma_Verona,H
+I1_20250420_Empoli_Venezia,H
+I1_20250420_Bologna_Inter,A
+I1_20250420_Milan_Atalanta,H
+I1_20250423_Cagliari_Fiorentina,A
+I1_20250423_Genoa_Lazio,A
+I1_20250423_Parma_Juventus,A
+I1_20250423_Torino_Udinese,H
+I1_20250427_Como_Genoa,H
+I1_20250427_Venezia_Milan,A
+I1_20250427_Fiorentina_Empoli,H
+I1_20250427_Inter_Roma,H
+I1_20250427_Juventus_Monza,H
+I1_20250427_Atalanta_Lecce,H
+I1_20250427_Napoli_Torino,H
+I1_20250428_Udinese_Bologna,H
+I1_20250428_Lazio_Parma,H
+I1_20250428_Verona_Cagliari,H
+I1_20250502_Torino_Venezia,H
+I1_20250503_Cagliari_Udinese,H
+I1_20250503_Parma_Como,A
+I1_20250503_Lecce_Napoli,A
+I1_20250503_Inter_Verona,H
+I1_20250504_Empoli_Lazio,A
+I1_20250504_Monza_Atalanta,A
+I1_20250504_Roma_Fiorentina,H
+I1_20250504_Bologna_Juventus,A
+I1_20250505_Genoa_Milan,A
+I1_20250509_Milan_Bologna,H
+I1_20250510_Como_Cagliari,H
+I1_20250510_Lazio_Juventus,A
+I1_20250510_Empoli_Parma,H
+I1_20250511_Udinese_Monza,A
+I1_20250511_Verona_Lecce,H
+I1_20250511_Torino_Inter,A
+I1_20250511_Napoli_Genoa,H
+I1_20250512_Venezia_Fiorentina,A
+I1_20250512_Atalanta_Roma,H
+I1_20250517_Genoa_Atalanta,A
+I1_20250518_Cagliari_Venezia,H
+I1_20250518_Fiorentina_Bologna,H
+I1_20250518_Inter_Lazio,H
+I1_20250518_Juventus_Udinese,H
+I1_20250518_Lecce_Torino,D
+I1_20250518_Monza_Empoli,H
+I1_20250518_Parma_Napoli,A
+I1_20250518_Roma_Milan,H
+I1_20250518_Verona_Como,H
+I1_20250523_Como_Inter,A
+I1_20250523_Napoli_Cagliari,H
+I1_20250524_Bologna_Genoa,H
+I1_20250524_Milan_Monza,H
+I1_20250525_Atalanta_Parma,H
+I1_20250525_Empoli_Verona,H
+I1_20250525_Lazio_Lecce,H
+I1_20250525_Torino_Roma,A
+I1_20250525_Udinese_Fiorentina,A
+I1_20250525_Venezia_Juventus,A
+SP1_20240815_Ath Bilbao_Getafe,H
+SP1_20240815_Betis_Girona,H
+SP1_20240816_Celta_Alaves,H
+SP1_20240816_Las Palmas_Sevilla,A
+SP1_20240817_Osasuna_Leganes,H
+SP1_20240817_Valencia_Barcelona,A
+SP1_20240818_Sociedad_Vallecano,H
+SP1_20240818_Mallorca_Real Madrid,A
+SP1_20240819_Valladolid_Espanol,D
+SP1_20240819_Villarreal_Ath Madrid,A
+SP1_20240823_Celta_Valencia,H
+SP1_20240823_Sevilla_Villarreal,H
+SP1_20240824_Osasuna_Mallorca,H
+SP1_20240824_Barcelona_Ath Bilbao,H
+SP1_20240824_Espanol_Sociedad,A
+SP1_20240824_Getafe_Vallecano,H
+SP1_20240825_Real Madrid_Valladolid,H
+SP1_20240825_Leganes_Las Palmas,H
+SP1_20240825_Alaves_Betis,A
+SP1_20240825_Ath Madrid_Girona,H
+SP1_20240826_Villarreal_Celta,H
+SP1_20240827_Mallorca_Sevilla,D
+SP1_20240827_Vallecano_Barcelona,A
+SP1_20240828_Ath Bilbao_Valencia,H
+SP1_20240828_Valladolid_Leganes,D
+SP1_20240828_Ath Madrid_Espanol,H
+SP1_20240828_Sociedad_Alaves,H
+SP1_20240829_Girona_Osasuna,H
+SP1_20240829_Las Palmas_Real Madrid,A
+SP1_20240831_Barcelona_Valladolid,H
+SP1_20240831_Ath Bilbao_Ath Madrid,A
+SP1_20240831_Espanol_Vallecano,H
+SP1_20240831_Leganes_Mallorca,H
+SP1_20240831_Valencia_Villarreal,D
+SP1_20240901_Alaves_Las Palmas,H
+SP1_20240901_Osasuna_Celta,H
+SP1_20240901_Sevilla_Girona,H
+SP1_20240901_Getafe_Sociedad,A
+SP1_20240901_Real Madrid_Betis,H
+SP1_20240913_Betis_Leganes,H
+SP1_20240914_Mallorca_Villarreal,A
+SP1_20240914_Espanol_Alaves,H
+SP1_20240914_Sevilla_Getafe,H
+SP1_20240914_Sociedad_Real Madrid,A
+SP1_20240915_Celta_Valladolid,H
+SP1_20240915_Girona_Barcelona,A
+SP1_20240915_Las Palmas_Ath Bilbao,A
+SP1_20240915_Ath Madrid_Valencia,H
+SP1_20240916_Vallecano_Osasuna,H
+SP1_20240917_Mallorca_Sociedad,A
+SP1_20240918_Betis_Getafe,H
+SP1_20240919_Leganes_Ath Bilbao,A
+SP1_20240920_Alaves_Sevilla,A
+SP1_20240921_Valladolid_Sociedad,A
+SP1_20240921_Osasuna_Las Palmas,H
+SP1_20240921_Valencia_Girona,H
+SP1_20240921_Real Madrid_Espanol,H
+SP1_20240922_Getafe_Leganes,H
+SP1_20240922_Ath Bilbao_Celta,H
+SP1_20240922_Villarreal_Barcelona,A
+SP1_20240922_Vallecano_Ath Madrid,A
+SP1_20240923_Betis_Mallorca,H
+SP1_20240924_Sevilla_Valladolid,H
+SP1_20240924_Valencia_Osasuna,H
+SP1_20240924_Real Madrid_Alaves,H
+SP1_20240925_Girona_Vallecano,H
+SP1_20240925_Barcelona_Getafe,H
+SP1_20240926_Espanol_Villarreal,A
+SP1_20240926_Las Palmas_Betis,A
+SP1_20240926_Celta_Ath Madrid,A
+SP1_20240927_Valladolid_Mallorca,H
+SP1_20240928_Getafe_Alaves,H
+SP1_20240928_Vallecano_Leganes,H
+SP1_20240928_Sociedad_Valencia,H
+SP1_20240928_Osasuna_Barcelona,A
+SP1_20240929_Celta_Girona,A
+SP1_20240929_Ath Bilbao_Sevilla,H
+SP1_20240929_Betis_Espanol,H
+SP1_20240929_Ath Madrid_Real Madrid,H
+SP1_20240930_Villarreal_Las Palmas,H
+SP1_20241004_Leganes_Valencia,H
+SP1_20241005_Espanol_Mallorca,H
+SP1_20241005_Getafe_Osasuna,H
+SP1_20241005_Las Palmas_Celta,H
+SP1_20241005_Valladolid_Vallecano,H
+SP1_20241005_Real Madrid_Villarreal,H
+SP1_20241006_Girona_Ath Bilbao,H
+SP1_20241006_Alaves_Barcelona,A
+SP1_20241006_Sevilla_Betis,H
+SP1_20241006_Sociedad_Ath Madrid,A
+SP1_20241018_Alaves_Valladolid,H
+SP1_20241019_Ath Bilbao_Espanol,H
+SP1_20241019_Osasuna_Betis,A
+SP1_20241019_Girona_Sociedad,A
+SP1_20241019_Celta_Real Madrid,A
+SP1_20241020_Mallorca_Vallecano,H
+SP1_20241020_Ath Madrid_Leganes,H
+SP1_20241020_Villarreal_Getafe,H
+SP1_20241020_Barcelona_Sevilla,H
+SP1_20241021_Valencia_Las Palmas,H
+SP1_20241025_Espanol_Sevilla,D
+SP1_20241026_Valladolid_Villarreal,A
+SP1_20241026_Vallecano_Alaves,H
+SP1_20241026_Las Palmas_Girona,A
+SP1_20241026_Real Madrid_Barcelona,H
+SP1_20241027_Leganes_Celta,H
+SP1_20241027_Getafe_Valencia,H
+SP1_20241027_Betis_Ath Madrid,A
+SP1_20241027_Sociedad_Osasuna,H
+SP1_20241028_Mallorca_Ath Bilbao,H
+SP1_20241101_Alaves_Mallorca,H
+SP1_20241102_Osasuna_Valladolid,H
+SP1_20241102_Girona_Leganes,H
+SP1_20241103_Ath Madrid_Las Palmas,H
+SP1_20241103_Barcelona_Espanol,H
+SP1_20241103_Sevilla_Sociedad,H
+SP1_20241103_Ath Bilbao_Betis,H
+SP1_20241104_Celta_Getafe,H
+SP1_20241108_Vallecano_Las Palmas,H
+SP1_20241109_Real Madrid_Osasuna,H
+SP1_20241109_Villarreal_Alaves,H
+SP1_20241109_Leganes_Sevilla,A
+SP1_20241110_Betis_Celta,H
+SP1_20241110_Mallorca_Ath Madrid,A
+SP1_20241110_Getafe_Girona,A
+SP1_20241110_Valladolid_Ath Bilbao,D
+SP1_20241110_Sociedad_Barcelona,A
+SP1_20241122_Getafe_Valladolid,H
+SP1_20241123_Valencia_Betis,H
+SP1_20241123_Ath Madrid_Alaves,H
+SP1_20241123_Girona_Espanol,H
+SP1_20241123_Las Palmas_Mallorca,H
+SP1_20241123_Celta_Barcelona,A
+SP1_20241124_Osasuna_Villarreal,A
+SP1_20241124_Sevilla_Vallecano,H
+SP1_20241124_Leganes_Real Madrid,A
+SP1_20241124_Ath Bilbao_Sociedad,H
+SP1_20241129_Mallorca_Valencia,H
+SP1_20241130_Barcelona_Las Palmas,H
+SP1_20241130_Alaves_Leganes,H
+SP1_20241130_Espanol_Celta,H
+SP1_20241130_Valladolid_Ath Madrid,A
+SP1_20241201_Villarreal_Girona,H
+SP1_20241201_Real Madrid_Getafe,H
+SP1_20241201_Vallecano_Ath Bilbao,D
+SP1_20241201_Sociedad_Betis,H
+SP1_20241202_Sevilla_Osasuna,H
+SP1_20241203_Mallorca_Barcelona,A
+SP1_20241204_Ath Bilbao_Real Madrid,A
+SP1_20241206_Celta_Mallorca,H
+SP1_20241207_Las Palmas_Valladolid,H
+SP1_20241207_Betis_Barcelona,A
+SP1_20241207_Valencia_Vallecano,H
+SP1_20241207_Girona_Real Madrid,A
+SP1_20241208_Leganes_Sociedad,A
+SP1_20241208_Ath Bilbao_Villarreal,H
+SP1_20241208_Osasuna_Alaves,H
+SP1_20241208_Ath Madrid_Sevilla,H
+SP1_20241209_Getafe_Espanol,H
+SP1_20241213_Valladolid_Valencia,D
+SP1_20241214_Espanol_Osasuna,H
+SP1_20241214_Mallorca_Girona,H
+SP1_20241214_Sevilla_Celta,H
+SP1_20241214_Vallecano_Real Madrid,A
+SP1_20241215_Ath Madrid_Getafe,H
+SP1_20241215_Alaves_Ath Bilbao,H
+SP1_20241215_Sociedad_Las Palmas,H
+SP1_20241215_Villarreal_Betis,H
+SP1_20241215_Barcelona_Leganes,H
+SP1_20241218_Espanol_Valencia,H
+SP1_20241218_Villarreal_Vallecano,H
+SP1_20241220_Girona_Valladolid,H
+SP1_20241221_Getafe_Mallorca,H
+SP1_20241221_Celta_Sociedad,A
+SP1_20241221_Osasuna_Ath Bilbao,D
+SP1_20241221_Barcelona_Ath Madrid,H
+SP1_20241222_Valencia_Alaves,H
+SP1_20241222_Real Madrid_Sevilla,H
+SP1_20241222_Las Palmas_Espanol,H
+SP1_20241222_Leganes_Villarreal,A
+SP1_20241222_Betis_Vallecano,H
+SP1_20250103_Valencia_Real Madrid,A
+SP1_20250110_Vallecano_Celta,H
+SP1_20250111_Alaves_Girona,A
+SP1_20250111_Valladolid_Betis,A
+SP1_20250111_Espanol_Leganes,H
+SP1_20250111_Sevilla_Valencia,H
+SP1_20250112_Las Palmas_Getafe,H
+SP1_20250112_Ath Madrid_Osasuna,H
+SP1_20250113_Sociedad_Villarreal,H
+SP1_20250117_Espanol_Valladolid,H
+SP1_20250118_Girona_Sevilla,A
+SP1_20250118_Leganes_Ath Madrid,A
+SP1_20250118_Betis_Alaves,H
+SP1_20250118_Getafe_Barcelona,A
+SP1_20250119_Celta_Ath Bilbao,H
+SP1_20250119_Real Madrid_Las Palmas,H
+SP1_20250119_Osasuna_Vallecano,H
+SP1_20250119_Valencia_Sociedad,H
+SP1_20250120_Villarreal_Mallorca,H
+SP1_20250124_Las Palmas_Osasuna,A
+SP1_20250125_Mallorca_Betis,H
+SP1_20250125_Ath Madrid_Villarreal,H
+SP1_20250125_Sevilla_Espanol,H
+SP1_20250125_Valladolid_Real Madrid,A
+SP1_20250126_Vallecano_Girona,A
+SP1_20250126_Sociedad_Getafe,H
+SP1_20250126_Ath Bilbao_Leganes,H
+SP1_20250126_Barcelona_Valencia,H
+SP1_20250127_Alaves_Celta,H
+SP1_20250131_Leganes_Vallecano,H
+SP1_20250201_Getafe_Sevilla,H
+SP1_20250201_Villarreal_Valladolid,H
+SP1_20250201_Ath Madrid_Mallorca,H
+SP1_20250201_Espanol_Real Madrid,A
+SP1_20250202_Barcelona_Alaves,H
+SP1_20250202_Valencia_Celta,H
+SP1_20250202_Osasuna_Sociedad,A
+SP1_20250202_Betis_Ath Bilbao,H
+SP1_20250203_Girona_Las Palmas,H
+SP1_20250207_Vallecano_Valladolid,H
+SP1_20250208_Celta_Betis,H
+SP1_20250208_Ath Bilbao_Girona,H
+SP1_20250208_Las Palmas_Villarreal,A
+SP1_20250208_Real Madrid_Ath Madrid,H
+SP1_20250209_Alaves_Getafe,H
+SP1_20250209_Valencia_Leganes,H
+SP1_20250209_Sociedad_Espanol,H
+SP1_20250209_Sevilla_Barcelona,A
+SP1_20250210_Mallorca_Osasuna,H
+SP1_20250214_Girona_Getafe,H
+SP1_20250215_Leganes_Alaves,H
+SP1_20250215_Osasuna_Real Madrid,A
+SP1_20250215_Ath Madrid_Celta,H
+SP1_20250215_Villarreal_Valencia,H
+SP1_20250216_Espanol_Ath Bilbao,H
+SP1_20250216_Valladolid_Sevilla,A
+SP1_20250216_Mallorca_Las Palmas,H
+SP1_20250216_Betis_Sociedad,A
+SP1_20250217_Barcelona_Vallecano,H
+SP1_20250221_Celta_Osasuna,H
+SP1_20250222_Alaves_Espanol,H
+SP1_20250222_Vallecano_Villarreal,A
+SP1_20250222_Valencia_Ath Madrid,A
+SP1_20250222_Las Palmas_Barcelona,A
+SP1_20250223_Ath Bilbao_Valladolid,H
+SP1_20250223_Real Madrid_Girona,H
+SP1_20250223_Getafe_Betis,H
+SP1_20250223_Sociedad_Leganes,H
+SP1_20250224_Sevilla_Mallorca,H
+SP1_20250228_Valladolid_Las Palmas,H
+SP1_20250301_Girona_Celta,H
+SP1_20250301_Vallecano_Sevilla,A
+SP1_20250301_Betis_Real Madrid,A
+SP1_20250301_Ath Madrid_Ath Bilbao,H
+SP1_20250302_Leganes_Getafe,D
+SP1_20250302_Barcelona_Sociedad,H
+SP1_20250302_Mallorca_Alaves,H
+SP1_20250302_Osasuna_Valencia,A
+SP1_20250308_Celta_Leganes,H
+SP1_20250308_Alaves_Villarreal,A
+SP1_20250308_Valencia_Valladolid,H
+SP1_20250309_Getafe_Ath Madrid,A
+SP1_20250309_Real Madrid_Vallecano,H
+SP1_20250309_Ath Bilbao_Mallorca,H
+SP1_20250309_Betis_Las Palmas,H
+SP1_20250309_Sociedad_Sevilla,H
+SP1_20250310_Espanol_Girona,A
+SP1_20250314_Las Palmas_Alaves,H
+SP1_20250315_Valladolid_Celta,D
+SP1_20250315_Mallorca_Espanol,H
+SP1_20250315_Villarreal_Real Madrid,A
+SP1_20250315_Girona_Valencia,H
+SP1_20250316_Leganes_Betis,A
+SP1_20250316_Sevilla_Ath Bilbao,H
+SP1_20250316_Osasuna_Getafe,D
+SP1_20250316_Vallecano_Sociedad,A
+SP1_20250316_Ath Madrid_Barcelona,H
+SP1_20250327_Barcelona_Osasuna,H
+SP1_20250329_Sociedad_Valladolid,H
+SP1_20250329_Espanol_Ath Madrid,A
+SP1_20250329_Alaves_Vallecano,H
+SP1_20250329_Real Madrid_Leganes,H
+SP1_20250330_Getafe_Villarreal,A
+SP1_20250330_Barcelona_Girona,H
+SP1_20250330_Ath Bilbao_Osasuna,H
+SP1_20250330_Valencia_Mallorca,H
+SP1_20250330_Betis_Sevilla,H
+SP1_20250331_Celta_Las Palmas,H
+SP1_20250404_Vallecano_Espanol,H
+SP1_20250405_Girona_Alaves,H
+SP1_20250405_Real Madrid_Valencia,H
+SP1_20250405_Mallorca_Celta,H
+SP1_20250405_Barcelona_Betis,H
+SP1_20250406_Las Palmas_Sociedad,A
+SP1_20250406_Sevilla_Ath Madrid,A
+SP1_20250406_Valladolid_Getafe,D
+SP1_20250406_Villarreal_Ath Bilbao,H
+SP1_20250407_Leganes_Osasuna,H
+SP1_20250411_Valencia_Sevilla,H
+SP1_20250412_Sociedad_Mallorca,H
+SP1_20250412_Getafe_Las Palmas,H
+SP1_20250412_Celta_Espanol,H
+SP1_20250412_Leganes_Barcelona,A
+SP1_20250413_Osasuna_Girona,A
+SP1_20250413_Alaves_Real Madrid,A
+SP1_20250413_Betis_Villarreal,A
+SP1_20250413_Ath Bilbao_Vallecano,H
+SP1_20250414_Ath Madrid_Valladolid,H
+SP1_20250418_Espanol_Getafe,H
+SP1_20250419_Vallecano_Valencia,H
+SP1_20250419_Barcelona_Celta,H
+SP1_20250419_Mallorca_Leganes,H
+SP1_20250419_Las Palmas_Ath Madrid,A
+SP1_20250420_Valladolid_Osasuna,A
+SP1_20250420_Villarreal_Sociedad,H
+SP1_20250420_Sevilla_Alaves,H
+SP1_20250420_Real Madrid_Ath Bilbao,H
+SP1_20250421_Girona_Betis,H
+SP1_20250422_Valencia_Espanol,H
+SP1_20250422_Barcelona_Mallorca,H
+SP1_20250423_Ath Bilbao_Las Palmas,H
+SP1_20250423_Celta_Villarreal,A
+SP1_20250423_Alaves_Sociedad,A
+SP1_20250423_Getafe_Real Madrid,A
+SP1_20250424_Leganes_Girona,A
+SP1_20250424_Osasuna_Sevilla,A
+SP1_20250424_Ath Madrid_Vallecano,H
+SP1_20250424_Betis_Valladolid,H
+SP1_20250427_Villarreal_Espanol,H
+SP1_20250502_Vallecano_Getafe,H
+SP1_20250503_Alaves_Ath Madrid,A
+SP1_20250503_Villarreal_Osasuna,H
+SP1_20250503_Las Palmas_Valencia,H
+SP1_20250503_Valladolid_Barcelona,A
+SP1_20250504_Real Madrid_Celta,H
+SP1_20250504_Sevilla_Leganes,H
+SP1_20250504_Espanol_Betis,H
+SP1_20250504_Sociedad_Ath Bilbao,H
+SP1_20250505_Girona_Mallorca,H
+SP1_20250509_Las Palmas_Vallecano,H
+SP1_20250510_Valencia_Getafe,H
+SP1_20250510_Celta_Sevilla,H
+SP1_20250510_Girona_Villarreal,A
+SP1_20250510_Mallorca_Valladolid,H
+SP1_20250510_Ath Madrid_Sociedad,H
+SP1_20250511_Leganes_Espanol,H
+SP1_20250511_Barcelona_Real Madrid,H
+SP1_20250511_Ath Bilbao_Alaves,H
+SP1_20250511_Betis_Osasuna,H
+SP1_20250513_Valladolid_Girona,A
+SP1_20250513_Sociedad_Celta,H
+SP1_20250513_Sevilla_Las Palmas,H
+SP1_20250514_Alaves_Valencia,H
+SP1_20250514_Villarreal_Leganes,H
+SP1_20250514_Real Madrid_Mallorca,H
+SP1_20250515_Vallecano_Betis,A
+SP1_20250515_Osasuna_Ath Madrid,A
+SP1_20250515_Espanol_Barcelona,A
+SP1_20250515_Getafe_Ath Bilbao,H
+SP1_20250518_Ath Madrid_Betis,H
+SP1_20250518_Barcelona_Villarreal,H
+SP1_20250518_Celta_Vallecano,H
+SP1_20250518_Las Palmas_Leganes,H
+SP1_20250518_Mallorca_Getafe,H
+SP1_20250518_Osasuna_Espanol,H
+SP1_20250518_Sevilla_Real Madrid,A
+SP1_20250518_Sociedad_Girona,H
+SP1_20250518_Valencia_Ath Bilbao,H
+SP1_20250518_Valladolid_Alaves,H
+SP1_20250523_Betis_Valencia,H
+SP1_20250524_Real Madrid_Sociedad,H
+SP1_20250524_Espanol_Las Palmas,H
+SP1_20250524_Leganes_Valladolid,H
+SP1_20250524_Alaves_Osasuna,H
+SP1_20250524_Getafe_Celta,H
+SP1_20250524_Vallecano_Mallorca,H
+SP1_20250525_Girona_Ath Madrid,A
+SP1_20250525_Villarreal_Sevilla,H
+SP1_20250525_Ath Bilbao_Barcelona,A
+D1_20250822_Bayern Munich_RB Leipzig,H
+D1_20250823_Ein Frankfurt_Werder Bremen,H
+D1_20250823_Freiburg_Augsburg,H
+D1_20250823_Heidenheim_Wolfsburg,H
+D1_20250823_Leverkusen_Hoffenheim,H
+D1_20250823_Union Berlin_Stuttgart,H
+D1_20250823_St Pauli_Dortmund,A
+D1_20250824_Mainz_FC Koln,H
+D1_20250824_M'gladbach_Hamburg,H
+D1_20250829_Hamburg_St Pauli,H
+D1_20250830_Hoffenheim_Ein Frankfurt,H
+D1_20250830_RB Leipzig_Heidenheim,H
+D1_20250830_Stuttgart_M'gladbach,H
+D1_20250830_Werder Bremen_Leverkusen,A
+D1_20250830_Augsburg_Bayern Munich,A
+D1_20250831_Wolfsburg_Mainz,H
+D1_20250831_Dortmund_Union Berlin,H
+D1_20250831_FC Koln_Freiburg,A
+D1_20250912_Leverkusen_Ein Frankfurt,H
+D1_20250913_Freiburg_Stuttgart,H
+D1_20250913_Heidenheim_Dortmund,A
+D1_20250913_Mainz_RB Leipzig,A
+D1_20250913_Union Berlin_Hoffenheim,H
+D1_20250913_Wolfsburg_FC Koln,H
+D1_20250913_Bayern Munich_Hamburg,H
+D1_20250914_St Pauli_Augsburg,H
+D1_20250914_M'gladbach_Werder Bremen,H
+D1_20250919_Stuttgart_St Pauli,H
+D1_20250920_Augsburg_Mainz,H
+D1_20250920_Hamburg_Heidenheim,D
+D1_20250920_Hoffenheim_Bayern Munich,A
+D1_20250920_Werder Bremen_Freiburg,A
+D1_20250920_RB Leipzig_FC Koln,H
+D1_20250921_Ein Frankfurt_Union Berlin,H
+D1_20250921_Leverkusen_M'gladbach,H
+D1_20250921_Dortmund_Wolfsburg,H
+D1_20250926_Bayern Munich_Werder Bremen,H
+D1_20250927_Heidenheim_Augsburg,H
+D1_20250927_Mainz_Dortmund,A
+D1_20250927_St Pauli_Leverkusen,A
+D1_20250927_Wolfsburg_RB Leipzig,A
+D1_20250927_M'gladbach_Ein Frankfurt,H
+D1_20250928_Freiburg_Hoffenheim,H
+D1_20250928_FC Koln_Stuttgart,H
+D1_20250928_Union Berlin_Hamburg,H
+D1_20251003_Hoffenheim_FC Koln,H
+D1_20251004_Augsburg_Wolfsburg,A
+D1_20251004_Dortmund_RB Leipzig,H
+D1_20251004_Leverkusen_Union Berlin,H
+D1_20251004_Werder Bremen_St Pauli,H
+D1_20251004_Ein Frankfurt_Bayern Munich,A
+D1_20251005_Stuttgart_Heidenheim,H
+D1_20251005_Hamburg_Mainz,H
+D1_20251005_M'gladbach_Freiburg,H
+D1_20251017_Union Berlin_M'gladbach,H
+D1_20251018_FC Koln_Augsburg,H
+D1_20251018_Heidenheim_Werder Bremen,H
+D1_20251018_Mainz_Leverkusen,A
+D1_20251018_RB Leipzig_Hamburg,H
+D1_20251018_Wolfsburg_Stuttgart,H
+D1_20251018_Bayern Munich_Dortmund,H
+D1_20251019_Freiburg_Ein Frankfurt,H
+D1_20251019_St Pauli_Hoffenheim,H
+D1_20251024_Werder Bremen_Union Berlin,H
+D1_20251025_Augsburg_RB Leipzig,A
+D1_20251025_Ein Frankfurt_St Pauli,H
+D1_20251025_Hamburg_Wolfsburg,A
+D1_20251025_Hoffenheim_Heidenheim,H
+D1_20251025_M'gladbach_Bayern Munich,A
+D1_20251025_Dortmund_FC Koln,H
+D1_20251026_Leverkusen_Freiburg,H
+D1_20251026_Stuttgart_Mainz,H
+D1_20251031_Augsburg_Dortmund,A
+D1_20251101_Heidenheim_Ein Frankfurt,H
+D1_20251101_Mainz_Werder Bremen,H
+D1_20251101_RB Leipzig_Stuttgart,H
+D1_20251101_St Pauli_M'gladbach,H
+D1_20251101_Union Berlin_Freiburg,H
+D1_20251101_Bayern Munich_Leverkusen,H
+D1_20251102_FC Koln_Hamburg,H
+D1_20251102_Wolfsburg_Hoffenheim,D
+D1_20251107_Werder Bremen_Wolfsburg,A
+D1_20251108_Hamburg_Dortmund,A
+D1_20251108_Hoffenheim_RB Leipzig,A
+D1_20251108_Leverkusen_Heidenheim,H
+D1_20251108_Union Berlin_Bayern Munich,A
+D1_20251108_M'gladbach_FC Koln,H
+D1_20251109_Freiburg_St Pauli,H
+D1_20251109_Stuttgart_Augsburg,H
+D1_20251109_Ein Frankfurt_Mainz,H
+D1_20251121_Mainz_Hoffenheim,H
+D1_20251122_Augsburg_Hamburg,H
+D1_20251122_Bayern Munich_Freiburg,H
+D1_20251122_Dortmund_Stuttgart,H
+D1_20251122_Heidenheim_M'gladbach,H
+D1_20251122_Wolfsburg_Leverkusen,A
+D1_20251122_FC Koln_Ein Frankfurt,A
+D1_20251123_RB Leipzig_Werder Bremen,H
+D1_20251123_St Pauli_Union Berlin,H
+D1_20251128_M'gladbach_RB Leipzig,A
+D1_20251129_Bayern Munich_St Pauli,H
+D1_20251129_Hoffenheim_Augsburg,H
+D1_20251129_Union Berlin_Heidenheim,H
+D1_20251129_Werder Bremen_FC Koln,D
+D1_20251129_Leverkusen_Dortmund,A
+D1_20251130_Hamburg_Stuttgart,H
+D1_20251130_Ein Frankfurt_Wolfsburg,H
+D1_20251130_Freiburg_Mainz,H
+D1_20251205_Mainz_M'gladbach,H
+D1_20251206_Augsburg_Leverkusen,A
+D1_20251206_FC Koln_St Pauli,H
+D1_20251206_Heidenheim_Freiburg,H
+D1_20251206_Stuttgart_Bayern Munich,A
+D1_20251206_Wolfsburg_Union Berlin,H
+D1_20251206_RB Leipzig_Ein Frankfurt,H
+D1_20251207_Hamburg_Werder Bremen,H
+D1_20251207_Dortmund_Hoffenheim,H
+D1_20251212_Union Berlin_RB Leipzig,H
+D1_20251213_Ein Frankfurt_Augsburg,H
+D1_20251213_Hoffenheim_Hamburg,H
+D1_20251213_M'gladbach_Wolfsburg,H
+D1_20251213_St Pauli_Heidenheim,D
+D1_20251213_Leverkusen_FC Koln,H
+D1_20251214_Freiburg_Dortmund,A
+D1_20251214_Bayern Munich_Mainz,H
+D1_20251214_Werder Bremen_Stuttgart,H
+D1_20251219_Dortmund_M'gladbach,H
+D1_20251220_Augsburg_Werder Bremen,A
+D1_20251220_FC Koln_Union Berlin,H
+D1_20251220_Hamburg_Ein Frankfurt,H
+D1_20251220_Stuttgart_Hoffenheim,H
+D1_20251220_Wolfsburg_Freiburg,H
+D1_20251220_RB Leipzig_Leverkusen,H
+D1_20251221_Mainz_St Pauli,H
+D1_20251221_Heidenheim_Bayern Munich,A
+D1_20260109_Ein Frankfurt_Dortmund,A
+D1_20260110_Freiburg_Hamburg,H
+D1_20260110_Heidenheim_FC Koln,H
+D1_20260110_Union Berlin_Mainz,H
+D1_20260110_Leverkusen_Stuttgart,H
+D1_20260111_M'gladbach_Augsburg,H
+D1_20260111_Bayern Munich_Wolfsburg,H
+D1_20260113_Stuttgart_Ein Frankfurt,H
+D1_20260113_Dortmund_Werder Bremen,H
+D1_20260113_Mainz_Heidenheim,D
+D1_20260114_Wolfsburg_St Pauli,H
+D1_20260114_FC Koln_Bayern Munich,A
+D1_20260114_Hoffenheim_M'gladbach,H
+D1_20260114_RB Leipzig_Freiburg,H
+D1_20260115_Augsburg_Union Berlin,A
+D1_20260116_Werder Bremen_Ein Frankfurt,A
+D1_20260117_Dortmund_St Pauli,H
+D1_20260117_FC Koln_Mainz,H
+D1_20260117_Hamburg_M'gladbach,H
+D1_20260117_Hoffenheim_Leverkusen,A
+D1_20260117_Wolfsburg_Heidenheim,D
+D1_20260117_RB Leipzig_Bayern Munich,A
+D1_20260118_Stuttgart_Union Berlin,H
+D1_20260118_Augsburg_Freiburg,A
+D1_20260123_St Pauli_Hamburg,H
+D1_20260124_Bayern Munich_Augsburg,H
+D1_20260124_Ein Frankfurt_Hoffenheim,D
+D1_20260124_Heidenheim_RB Leipzig,A
+D1_20260124_Leverkusen_Werder Bremen,H
+D1_20260124_Mainz_Wolfsburg,A
+D1_20260124_Union Berlin_Dortmund,A
+D1_20260125_M'gladbach_Stuttgart,H
+D1_20260125_Freiburg_FC Koln,H
+D1_20260127_St Pauli_RB Leipzig,A
+D1_20260127_Werder Bremen_Hoffenheim,A
+D1_20260130_FC Koln_Wolfsburg,A
+D1_20260131_Augsburg_St Pauli,H
+D1_20260131_Ein Frankfurt_Leverkusen,A
+D1_20260131_Hoffenheim_Union Berlin,H
+D1_20260131_RB Leipzig_Mainz,H
+D1_20260131_Werder Bremen_M'gladbach,A
+D1_20260131_Hamburg_Bayern Munich,A
+D1_20260201_Stuttgart_Freiburg,H
+D1_20260201_Dortmund_Heidenheim,H
+D1_20260206_Union Berlin_Ein Frankfurt,H
+D1_20260207_Freiburg_Werder Bremen,H
+D1_20260207_Heidenheim_Hamburg,H
+D1_20260207_Mainz_Augsburg,H
+D1_20260207_St Pauli_Stuttgart,H
+D1_20260207_Wolfsburg_Dortmund,A
+D1_20260207_M'gladbach_Leverkusen,A
+D1_20260208_FC Koln_RB Leipzig,A
+D1_20260208_Bayern Munich_Hoffenheim,H
+D1_20260213_Dortmund_Mainz,H
+D1_20260214_Ein Frankfurt_M'gladbach,H
+D1_20260214_Hamburg_Union Berlin,H
+D1_20260214_Hoffenheim_Freiburg,H
+D1_20260214_Leverkusen_St Pauli,H
+D1_20260214_Werder Bremen_Bayern Munich,A
+D1_20260214_Stuttgart_FC Koln,H
+D1_20260215_Augsburg_Heidenheim,D
+D1_20260215_RB Leipzig_Wolfsburg,H
+D1_20260220_Mainz_Hamburg,H
+D1_20260221_Bayern Munich_Ein Frankfurt,H
+D1_20260221_FC Koln_Hoffenheim,A
+D1_20260221_Union Berlin_Leverkusen,H
+D1_20260221_Wolfsburg_Augsburg,H
+D1_20260221_RB Leipzig_Dortmund,H
+D1_20260222_Freiburg_M'gladbach,H
+D1_20260222_St Pauli_Werder Bremen,H
+D1_20260222_Heidenheim_Stuttgart,H
+D1_20260227_Augsburg_FC Koln,D
+D1_20260228_Hoffenheim_St Pauli,H
+D1_20260228_Leverkusen_Mainz,H
+D1_20260228_M'gladbach_Union Berlin,H
+D1_20260228_Werder Bremen_Heidenheim,D
+D1_20260228_Dortmund_Bayern Munich,A
+D1_20260301_Stuttgart_Wolfsburg,H
+D1_20260301_Ein Frankfurt_Freiburg,H
+D1_20260301_Hamburg_RB Leipzig,A
+D1_20260304_Hamburg_Leverkusen,A
+D1_20260306_Bayern Munich_M'gladbach,H
+D1_20260307_Freiburg_Leverkusen,A
+D1_20260307_Heidenheim_Hoffenheim,H
+D1_20260307_Mainz_Stuttgart,H
+D1_20260307_RB Leipzig_Augsburg,H
+D1_20260307_Wolfsburg_Hamburg,H
+D1_20260307_FC Koln_Dortmund,A
+D1_20260308_St Pauli_Ein Frankfurt,H
+D1_20260308_Union Berlin_Werder Bremen,H
+D1_20260313_M'gladbach_St Pauli,H
+D1_20260314_Dortmund_Augsburg,H
+D1_20260314_Ein Frankfurt_Heidenheim,D
+D1_20260314_Hoffenheim_Wolfsburg,H
+D1_20260314_Leverkusen_Bayern Munich,A
+D1_20260314_Hamburg_FC Koln,H
+D1_20260315_Werder Bremen_Mainz,H
+D1_20260315_Freiburg_Union Berlin,H
+D1_20260315_Stuttgart_RB Leipzig,A
+D1_20260320_RB Leipzig_Hoffenheim,H
+D1_20260321_Bayern Munich_Union Berlin,H
+D1_20260321_FC Koln_M'gladbach,H
+D1_20260321_Heidenheim_Leverkusen,A
+D1_20260321_Wolfsburg_Werder Bremen,H
+D1_20260321_Dortmund_Hamburg,H
+D1_20260322_Mainz_Ein Frankfurt,H
+D1_20260322_St Pauli_Freiburg,H
+D1_20260322_Augsburg_Stuttgart,H
+D1_20260404_Freiburg_Bayern Munich,A
+D1_20260404_Hamburg_Augsburg,H
+D1_20260404_Hoffenheim_Mainz,H
+D1_20260404_Leverkusen_Wolfsburg,H
+D1_20260404_M'gladbach_Heidenheim,H
+D1_20260404_Werder Bremen_RB Leipzig,A
+D1_20260404_Stuttgart_Dortmund,A
+D1_20260405_Union Berlin_St Pauli,H
+D1_20260405_Ein Frankfurt_FC Koln,H
+D1_20260410_Augsburg_Hoffenheim,A
+D1_20260411_Dortmund_Leverkusen,H
+D1_20260411_Heidenheim_Union Berlin,H
+D1_20260411_RB Leipzig_M'gladbach,H
+D1_20260411_Wolfsburg_Ein Frankfurt,H
+D1_20260411_St Pauli_Bayern Munich,A
+D1_20260412_FC Koln_Werder Bremen,A
+D1_20260412_Stuttgart_Hamburg,H
+D1_20260412_Mainz_Freiburg,H
+D1_20260417_St Pauli_FC Koln,H
+D1_20260418_Hoffenheim_Dortmund,A
+D1_20260418_Leverkusen_Augsburg,H
+D1_20260418_Union Berlin_Wolfsburg,H
+D1_20260418_Werder Bremen_Hamburg,H
+D1_20260418_Ein Frankfurt_RB Leipzig,A
+D1_20260419_Freiburg_Heidenheim,D
+D1_20260419_Bayern Munich_Stuttgart,H
+D1_20260419_M'gladbach_Mainz,H
+D1_20260424_RB Leipzig_Union Berlin,H
+D1_20260425_Augsburg_Ein Frankfurt,A
+D1_20260425_FC Koln_Leverkusen,A
+D1_20260425_Heidenheim_St Pauli,H
+D1_20260425_Mainz_Bayern Munich,A
+D1_20260425_Wolfsburg_M'gladbach,H
+D1_20260425_Hamburg_Hoffenheim,A
+D1_20260426_Stuttgart_Werder Bremen,H
+D1_20260426_Dortmund_Freiburg,H
+D1_20260502_Bayern Munich_Heidenheim,H
+D1_20260502_Ein Frankfurt_Hamburg,H
+D1_20260502_Hoffenheim_Stuttgart,H
+D1_20260502_Union Berlin_FC Koln,H
+D1_20260502_Werder Bremen_Augsburg,H
+D1_20260502_Leverkusen_RB Leipzig,A
+D1_20260503_St Pauli_Mainz,H
+D1_20260503_M'gladbach_Dortmund,A
+D1_20260503_Freiburg_Wolfsburg,H
+D1_20260508_Dortmund_Ein Frankfurt,H
+D1_20260509_Augsburg_M'gladbach,H
+D1_20260509_Hoffenheim_Werder Bremen,H
+D1_20260509_RB Leipzig_St Pauli,H
+D1_20260509_Stuttgart_Leverkusen,A
+D1_20260509_Wolfsburg_Bayern Munich,A
+D1_20260510_Hamburg_Freiburg,H
+D1_20260510_FC Koln_Heidenheim,D
+D1_20260510_Mainz_Union Berlin,H
+D1_20260516_Bayern Munich_FC Koln,H
+D1_20260516_Ein Frankfurt_Stuttgart,H
+D1_20260516_Freiburg_RB Leipzig,A
+D1_20260516_Heidenheim_Mainz,H
+D1_20260516_Leverkusen_Hamburg,H
+D1_20260516_M'gladbach_Hoffenheim,H
+D1_20260516_St Pauli_Wolfsburg,H
+D1_20260516_Union Berlin_Augsburg,H
+D1_20260516_Werder Bremen_Dortmund,A
+E0_20250815_Liverpool_Bournemouth,H
+E0_20250816_Aston Villa_Newcastle,H
+E0_20250816_Brighton_Fulham,H
+E0_20250816_Sunderland_West Ham,A
+E0_20250816_Tottenham_Burnley,H
+E0_20250816_Wolves_Man City,A
+E0_20250817_Chelsea_Crystal Palace,H
+E0_20250817_Nott'm Forest_Brentford,H
+E0_20250817_Man United_Arsenal,H
+E0_20250818_Leeds_Everton,D
+E0_20250822_West Ham_Chelsea,A
+E0_20250823_Man City_Tottenham,H
+E0_20250823_Bournemouth_Wolves,A
+E0_20250823_Brentford_Aston Villa,H
+E0_20250823_Burnley_Sunderland,H
+E0_20250823_Arsenal_Leeds,H
+E0_20250824_Crystal Palace_Nott'm Forest,H
+E0_20250824_Everton_Brighton,H
+E0_20250824_Fulham_Man United,A
+E0_20250825_Newcastle_Liverpool,A
+E0_20250830_Chelsea_Fulham,H
+E0_20250830_Man United_Burnley,H
+E0_20250830_Sunderland_Brentford,A
+E0_20250830_Tottenham_Bournemouth,H
+E0_20250830_Wolves_Everton,H
+E0_20250830_Leeds_Newcastle,D
+E0_20250831_Brighton_Man City,A
+E0_20250831_Nott'm Forest_West Ham,H
+E0_20250831_Liverpool_Arsenal,H
+E0_20250831_Aston Villa_Crystal Palace,H
+E0_20250913_Arsenal_Nott'm Forest,H
+E0_20250913_Bournemouth_Brighton,H
+E0_20250913_Crystal Palace_Sunderland,H
+E0_20250913_Everton_Aston Villa,H
+E0_20250913_Fulham_Leeds,A
+E0_20250913_Newcastle_Wolves,H
+E0_20250913_West Ham_Tottenham,A
+E0_20250913_Brentford_Chelsea,A
+E0_20250914_Burnley_Liverpool,A
+E0_20250914_Man City_Man United,H
+E0_20250920_Liverpool_Everton,H
+E0_20250920_Brighton_Tottenham,A
+E0_20250920_Burnley_Nott'm Forest,H
+E0_20250920_West Ham_Crystal Palace,H
+E0_20250920_Wolves_Leeds,H
+E0_20250920_Man United_Chelsea,H
+E0_20250920_Fulham_Brentford,A
+E0_20250921_Bournemouth_Newcastle,H
+E0_20250921_Sunderland_Aston Villa,A
+E0_20250921_Arsenal_Man City,A
+E0_20250927_Brentford_Man United,A
+E0_20250927_Chelsea_Brighton,H
+E0_20250927_Crystal Palace_Liverpool,A
+E0_20250927_Leeds_Bournemouth,H
+E0_20250927_Man City_Burnley,H
+E0_20250927_Nott'm Forest_Sunderland,H
+E0_20250927_Tottenham_Wolves,H
+E0_20250928_Aston Villa_Fulham,H
+E0_20250928_Newcastle_Arsenal,A
+E0_20250929_Everton_West Ham,H
+E0_20251003_Bournemouth_Fulham,H
+E0_20251004_Leeds_Tottenham,A
+E0_20251004_Arsenal_West Ham,H
+E0_20251004_Man United_Sunderland,H
+E0_20251004_Chelsea_Liverpool,A
+E0_20251005_Aston Villa_Burnley,H
+E0_20251005_Everton_Crystal Palace,H
+E0_20251005_Newcastle_Nott'm Forest,H
+E0_20251005_Wolves_Brighton,H
+E0_20251005_Brentford_Man City,A
+E0_20251018_Nott'm Forest_Chelsea,A
+E0_20251018_Brighton_Newcastle,H
+E0_20251018_Burnley_Leeds,A
+E0_20251018_Crystal Palace_Bournemouth,H
+E0_20251018_Man City_Everton,H
+E0_20251018_Sunderland_Wolves,A
+E0_20251018_Fulham_Arsenal,A
+E0_20251019_Tottenham_Aston Villa,H
+E0_20251019_Liverpool_Man United,H
+E0_20251020_West Ham_Brentford,H
+E0_20251024_Leeds_West Ham,H
+E0_20251025_Chelsea_Sunderland,H
+E0_20251025_Newcastle_Fulham,H
+E0_20251025_Man United_Brighton,H
+E0_20251025_Brentford_Liverpool,A
+E0_20251026_Arsenal_Crystal Palace,H
+E0_20251026_Aston Villa_Man City,A
+E0_20251026_Bournemouth_Nott'm Forest,H
+E0_20251026_Wolves_Burnley,H
+E0_20251026_Everton_Tottenham,A
+E0_20251101_Brighton_Leeds,H
+E0_20251101_Burnley_Arsenal,A
+E0_20251101_Crystal Palace_Brentford,A
+E0_20251101_Fulham_Wolves,A
+E0_20251101_Nott'm Forest_Man United,A
+E0_20251101_Tottenham_Chelsea,H
+E0_20251101_Liverpool_Aston Villa,H
+E0_20251102_West Ham_Newcastle,H
+E0_20251102_Man City_Bournemouth,H
+E0_20251103_Sunderland_Everton,A
+E0_20251108_Tottenham_Man United,H
+E0_20251108_Everton_Fulham,H
+E0_20251108_West Ham_Burnley,H
+E0_20251108_Sunderland_Arsenal,A
+E0_20251108_Chelsea_Wolves,H
+E0_20251109_Aston Villa_Bournemouth,H
+E0_20251109_Brentford_Newcastle,H
+E0_20251109_Crystal Palace_Brighton,D
+E0_20251109_Nott'm Forest_Leeds,H
+E0_20251109_Man City_Liverpool,H
+E0_20251122_Burnley_Chelsea,A
+E0_20251122_Bournemouth_West Ham,H
+E0_20251122_Brighton_Brentford,H
+E0_20251122_Fulham_Sunderland,H
+E0_20251122_Liverpool_Nott'm Forest,H
+E0_20251122_Wolves_Crystal Palace,H
+E0_20251122_Newcastle_Man City,A
+E0_20251123_Leeds_Aston Villa,H
+E0_20251123_Arsenal_Tottenham,H
+E0_20251124_Man United_Everton,H
+E0_20251129_Brentford_Burnley,H
+E0_20251129_Man City_Leeds,H
+E0_20251129_Sunderland_Bournemouth,A
+E0_20251129_Everton_Newcastle,H
+E0_20251129_Tottenham_Fulham,H
+E0_20251130_Crystal Palace_Man United,A
+E0_20251130_Aston Villa_Wolves,H
+E0_20251130_Nott'm Forest_Brighton,D
+E0_20251130_West Ham_Liverpool,A
+E0_20251130_Chelsea_Arsenal,H
+E0_20251202_Bournemouth_Everton,H
+E0_20251202_Fulham_Man City,A
+E0_20251202_Newcastle_Tottenham,A
+E0_20251203_Arsenal_Brentford,H
+E0_20251203_Brighton_Aston Villa,H
+E0_20251203_Burnley_Crystal Palace,A
+E0_20251203_Wolves_Nott'm Forest,H
+E0_20251203_Leeds_Chelsea,A
+E0_20251203_Liverpool_Sunderland,H
+E0_20251204_Man United_West Ham,H
+E0_20251206_Aston Villa_Arsenal,A
+E0_20251206_Bournemouth_Chelsea,A
+E0_20251206_Everton_Nott'm Forest,H
+E0_20251206_Man City_Sunderland,H
+E0_20251206_Newcastle_Burnley,H
+E0_20251206_Tottenham_Brentford,H
+E0_20251206_Leeds_Liverpool,A
+E0_20251207_Brighton_West Ham,H
+E0_20251207_Fulham_Crystal Palace,A
+E0_20251208_Wolves_Man United,A
+E0_20251213_Chelsea_Everton,H
+E0_20251213_Liverpool_Brighton,H
+E0_20251213_Burnley_Fulham,H
+E0_20251213_Arsenal_Wolves,H
+E0_20251214_Crystal Palace_Man City,A
+E0_20251214_Nott'm Forest_Tottenham,A
+E0_20251214_Sunderland_Newcastle,A
+E0_20251214_West Ham_Aston Villa,H
+E0_20251214_Brentford_Leeds,H
+E0_20251215_Man United_Bournemouth,H
+E0_20251220_Newcastle_Chelsea,A
+E0_20251220_Bournemouth_Burnley,H
+E0_20251220_Brighton_Sunderland,H
+E0_20251220_Man City_West Ham,H
+E0_20251220_Wolves_Brentford,H
+E0_20251220_Tottenham_Liverpool,A
+E0_20251220_Everton_Arsenal,A
+E0_20251220_Leeds_Crystal Palace,D
+E0_20251221_Aston Villa_Man United,A
+E0_20251222_Fulham_Nott'm Forest,H
+E0_20251226_Man United_Newcastle,H
+E0_20251227_Nott'm Forest_Man City,A
+E0_20251227_Arsenal_Brighton,H
+E0_20251227_Brentford_Bournemouth,H
+E0_20251227_Burnley_Everton,A
+E0_20251227_Liverpool_Wolves,H
+E0_20251227_West Ham_Fulham,H
+E0_20251227_Chelsea_Aston Villa,H
+E0_20251228_Sunderland_Leeds,A
+E0_20251228_Crystal Palace_Tottenham,A
+E0_20251230_Burnley_Newcastle,H
+E0_20251230_Chelsea_Bournemouth,H
+E0_20251230_Nott'm Forest_Everton,D
+E0_20251230_West Ham_Brighton,H
+E0_20251230_Arsenal_Aston Villa,H
+E0_20251230_Man United_Wolves,H
+E0_20260101_Crystal Palace_Fulham,H
+E0_20260101_Liverpool_Leeds,H
+E0_20260101_Brentford_Tottenham,A
+E0_20260101_Sunderland_Man City,A
+E0_20260103_Aston Villa_Nott'm Forest,H
+E0_20260103_Brighton_Burnley,D
+E0_20260103_Wolves_West Ham,H
+E0_20260103_Bournemouth_Arsenal,A
+E0_20260104_Leeds_Man United,A
+E0_20260104_Everton_Brentford,H
+E0_20260104_Newcastle_Crystal Palace,H
+E0_20260104_Tottenham_Sunderland,H
+E0_20260104_Fulham_Liverpool,A
+E0_20260104_Man City_Chelsea,H
+E0_20260106_West Ham_Nott'm Forest,H
+E0_20260107_Bournemouth_Tottenham,A
+E0_20260107_Brentford_Sunderland,H
+E0_20260107_Crystal Palace_Aston Villa,A
+E0_20260107_Everton_Wolves,H
+E0_20260107_Fulham_Chelsea,A
+E0_20260107_Man City_Brighton,H
+E0_20260107_Burnley_Man United,A
+E0_20260107_Newcastle_Leeds,H
+E0_20260108_Arsenal_Liverpool,H
+E0_20260117_Man United_Man City,A
+E0_20260117_Chelsea_Brentford,H
+E0_20260117_Leeds_Fulham,H
+E0_20260117_Liverpool_Burnley,H
+E0_20260117_Sunderland_Crystal Palace,A
+E0_20260117_Tottenham_West Ham,H
+E0_20260117_Nott'm Forest_Arsenal,A
+E0_20260118_Wolves_Newcastle,H
+E0_20260118_Aston Villa_Everton,H
+E0_20260119_Brighton_Bournemouth,H
+E0_20260124_West Ham_Sunderland,H
+E0_20260124_Burnley_Tottenham,A
+E0_20260124_Fulham_Brighton,A
+E0_20260124_Man City_Wolves,H
+E0_20260124_Bournemouth_Liverpool,A
+E0_20260125_Brentford_Nott'm Forest,H
+E0_20260125_Crystal Palace_Chelsea,A
+E0_20260125_Newcastle_Aston Villa,H
+E0_20260125_Arsenal_Man United,H
+E0_20260126_Everton_Leeds,H
+E0_20260131_Brighton_Everton,D
+E0_20260131_Leeds_Arsenal,A
+E0_20260131_Wolves_Bournemouth,H
+E0_20260131_Chelsea_West Ham,H
+E0_20260131_Liverpool_Newcastle,H
+E0_20260201_Aston Villa_Brentford,H
+E0_20260201_Man United_Fulham,H
+E0_20260201_Nott'm Forest_Crystal Palace,H
+E0_20260201_Tottenham_Man City,A
+E0_20260202_Sunderland_Burnley,A
+E0_20260206_Leeds_Nott'm Forest,H
+E0_20260207_Man United_Tottenham,H
+E0_20260207_Arsenal_Sunderland,H
+E0_20260207_Bournemouth_Aston Villa,H
+E0_20260207_Burnley_West Ham,A
+E0_20260207_Fulham_Everton,A
+E0_20260207_Wolves_Chelsea,A
+E0_20260207_Newcastle_Brentford,H
+E0_20260208_Brighton_Crystal Palace,D
+E0_20260208_Liverpool_Man City,H
+E0_20260210_Chelsea_Leeds,H
+E0_20260210_Everton_Bournemouth,H
+E0_20260210_Tottenham_Newcastle,H
+E0_20260210_West Ham_Man United,A
+E0_20260211_Aston Villa_Brighton,H
+E0_20260211_Crystal Palace_Burnley,H
+E0_20260211_Man City_Fulham,H
+E0_20260211_Nott'm Forest_Wolves,H
+E0_20260211_Sunderland_Liverpool,A
+E0_20260212_Brentford_Arsenal,A
+E0_20260218_Wolves_Arsenal,A
+E0_20260221_Aston Villa_Leeds,H
+E0_20260221_Brentford_Brighton,H
+E0_20260221_Chelsea_Burnley,H
+E0_20260221_West Ham_Bournemouth,H
+E0_20260221_Man City_Newcastle,H
+E0_20260222_Crystal Palace_Wolves,A
+E0_20260222_Nott'm Forest_Liverpool,A
+E0_20260222_Sunderland_Fulham,A
+E0_20260222_Tottenham_Arsenal,H
+E0_20260223_Everton_Man United,A
+E0_20260227_Wolves_Aston Villa,H
+E0_20260228_Bournemouth_Sunderland,H
+E0_20260228_Burnley_Brentford,A
+E0_20260228_Liverpool_West Ham,H
+E0_20260228_Newcastle_Everton,H
+E0_20260228_Leeds_Man City,A
+E0_20260301_Brighton_Nott'm Forest,H
+E0_20260301_Fulham_Tottenham,A
+E0_20260301_Man United_Crystal Palace,H
+E0_20260301_Arsenal_Chelsea,H
+E0_20260303_Bournemouth_Brentford,H
+E0_20260303_Everton_Burnley,H
+E0_20260303_Leeds_Sunderland,H
+E0_20260303_Wolves_Liverpool,A
+E0_20260304_Aston Villa_Chelsea,A
+E0_20260304_Brighton_Arsenal,A
+E0_20260304_Fulham_West Ham,A
+E0_20260304_Man City_Nott'm Forest,H
+E0_20260304_Newcastle_Man United,A
+E0_20260305_Tottenham_Crystal Palace,H
+E0_20260314_Burnley_Bournemouth,H
+E0_20260314_Sunderland_Brighton,A
+E0_20260314_Arsenal_Everton,H
+E0_20260314_Chelsea_Newcastle,H
+E0_20260314_West Ham_Man City,A
+E0_20260315_Crystal Palace_Leeds,H
+E0_20260315_Man United_Aston Villa,H
+E0_20260315_Nott'm Forest_Fulham,H
+E0_20260315_Liverpool_Tottenham,H
+E0_20260316_Brentford_Wolves,H
+E0_20260320_Bournemouth_Man United,A
+E0_20260321_Brighton_Liverpool,A
+E0_20260321_Fulham_Burnley,H
+E0_20260321_Everton_Chelsea,A
+E0_20260321_Leeds_Brentford,A
+E0_20260322_Newcastle_Sunderland,H
+E0_20260322_Aston Villa_West Ham,H
+E0_20260322_Tottenham_Nott'm Forest,H
+E0_20260410_West Ham_Wolves,H
+E0_20260411_Arsenal_Bournemouth,H
+E0_20260411_Brentford_Everton,H
+E0_20260411_Burnley_Brighton,A
+E0_20260411_Liverpool_Fulham,H
+E0_20260412_Crystal Palace_Newcastle,H
+E0_20260412_Nott'm Forest_Aston Villa,H
+E0_20260412_Sunderland_Tottenham,A
+E0_20260412_Chelsea_Man City,A
+E0_20260413_Man United_Leeds,H
+E0_20260418_Brentford_Fulham,H
+E0_20260418_Leeds_Wolves,A
+E0_20260418_Newcastle_Bournemouth,H
+E0_20260418_Tottenham_Brighton,H
+E0_20260418_Chelsea_Man United,H
+E0_20260419_Aston Villa_Sunderland,H
+E0_20260419_Everton_Liverpool,A
+E0_20260419_Nott'm Forest_Burnley,H
+E0_20260419_Man City_Arsenal,H
+E0_20260420_Crystal Palace_West Ham,A
+E0_20260421_Brighton_Chelsea,A
+E0_20260422_Bournemouth_Leeds,H
+E0_20260422_Burnley_Man City,A
+E0_20260424_Sunderland_Nott'm Forest,H
+E0_20260425_Fulham_Aston Villa,A
+E0_20260425_Liverpool_Crystal Palace,H
+E0_20260425_West Ham_Everton,H
+E0_20260425_Wolves_Tottenham,A
+E0_20260425_Arsenal_Newcastle,H
+E0_20260427_Man United_Brentford,H
+E0_20260501_Leeds_Burnley,H
+E0_20260502_Brentford_West Ham,H
+E0_20260502_Newcastle_Brighton,H
+E0_20260502_Wolves_Sunderland,H
+E0_20260502_Arsenal_Fulham,H
+E0_20260503_Bournemouth_Crystal Palace,H
+E0_20260503_Man United_Liverpool,H
+E0_20260503_Aston Villa_Tottenham,A
+E0_20260504_Chelsea_Nott'm Forest,H
+E0_20260504_Everton_Man City,A
+E0_20260509_Liverpool_Chelsea,H
+E0_20260509_Brighton_Wolves,H
+E0_20260509_Fulham_Bournemouth,H
+E0_20260509_Sunderland_Man United,A
+E0_20260509_Man City_Brentford,H
+E0_20260510_Burnley_Aston Villa,A
+E0_20260510_Crystal Palace_Everton,H
+E0_20260510_Nott'm Forest_Newcastle,H
+E0_20260510_West Ham_Arsenal,A
+E0_20260511_Tottenham_Leeds,H
+E0_20260513_Man City_Crystal Palace,H
+E0_20260515_Aston Villa_Liverpool,A
+E0_20260517_Man United_Nott'm Forest,H
+E0_20260517_Brentford_Crystal Palace,H
+E0_20260517_Everton_Sunderland,H
+E0_20260517_Leeds_Brighton,D
+E0_20260517_Wolves_Fulham,H
+E0_20260517_Newcastle_West Ham,H
+E0_20260518_Arsenal_Burnley,H
+E0_20260519_Bournemouth_Man City,A
+E0_20260519_Chelsea_Tottenham,H
+E0_20260524_Brighton_Man United,A
+E0_20260524_Burnley_Wolves,A
+E0_20260524_Crystal Palace_Arsenal,A
+E0_20260524_Fulham_Newcastle,A
+E0_20260524_Liverpool_Brentford,H
+E0_20260524_Man City_Aston Villa,H
+E0_20260524_Nott'm Forest_Bournemouth,H
+E0_20260524_Sunderland_Chelsea,A
+E0_20260524_Tottenham_Everton,H
+E0_20260524_West Ham_Leeds,H
+F1_20250815_Rennes_Marseille,A
+F1_20250816_Lens_Lyon,H
+F1_20250816_Monaco_Le Havre,H
+F1_20250816_Nice_Toulouse,H
+F1_20250817_Brest_Lille,A
+F1_20250817_Angers_Paris FC,A
+F1_20250817_Auxerre_Lorient,D
+F1_20250817_Metz_Strasbourg,A
+F1_20250817_Nantes_Paris SG,A
+F1_20250822_Paris SG_Angers,H
+F1_20250823_Marseille_Paris FC,H
+F1_20250823_Nice_Auxerre,H
+F1_20250823_Lyon_Metz,H
+F1_20250824_Lorient_Rennes,A
+F1_20250824_Le Havre_Lens,A
+F1_20250824_Strasbourg_Nantes,H
+F1_20250824_Toulouse_Brest,A
+F1_20250824_Lille_Monaco,H
+F1_20250829_Lens_Brest,H
+F1_20250830_Lorient_Lille,A
+F1_20250830_Nantes_Auxerre,H
+F1_20250830_Toulouse_Paris SG,A
+F1_20250831_Angers_Rennes,A
+F1_20250831_Le Havre_Nice,A
+F1_20250831_Monaco_Strasbourg,H
+F1_20250831_Paris FC_Metz,H
+F1_20250831_Lyon_Marseille,H
+F1_20250912_Marseille_Lorient,H
+F1_20250913_Nice_Nantes,H
+F1_20250913_Auxerre_Monaco,A
+F1_20250914_Lille_Toulouse,H
+F1_20250914_Brest_Paris FC,H
+F1_20250914_Metz_Angers,A
+F1_20250914_Paris SG_Lens,H
+F1_20250914_Strasbourg_Le Havre,D
+F1_20250914_Rennes_Lyon,A
+F1_20250919_Lyon_Angers,H
+F1_20250920_Nantes_Rennes,A
+F1_20250920_Brest_Nice,A
+F1_20250920_Lens_Lille,H
+F1_20250921_Paris FC_Strasbourg,H
+F1_20250921_Auxerre_Toulouse,D
+F1_20250921_Le Havre_Lorient,H
+F1_20250921_Monaco_Metz,H
+F1_20250922_Marseille_Paris SG,A
+F1_20250926_Strasbourg_Marseille,A
+F1_20250927_Lorient_Monaco,A
+F1_20250927_Toulouse_Nantes,A
+F1_20250927_Paris SG_Auxerre,H
+F1_20250928_Nice_Paris FC,H
+F1_20250928_Angers_Brest,A
+F1_20250928_Lille_Lyon,H
+F1_20250928_Metz_Le Havre,D
+F1_20250928_Rennes_Lens,H
+F1_20251003_Paris FC_Lorient,H
+F1_20251004_Metz_Marseille,A
+F1_20251004_Brest_Nantes,H
+F1_20251004_Auxerre_Lens,D
+F1_20251005_Lyon_Toulouse,H
+F1_20251005_Le Havre_Rennes,A
+F1_20251005_Monaco_Nice,H
+F1_20251005_Strasbourg_Angers,H
+F1_20251005_Lille_Paris SG,A
+F1_20251017_Paris SG_Strasbourg,H
+F1_20251018_Nice_Lyon,H
+F1_20251018_Angers_Monaco,A
+F1_20251018_Marseille_Le Havre,D
+F1_20251019_Lens_Paris FC,H
+F1_20251019_Lorient_Brest,H
+F1_20251019_Rennes_Auxerre,H
+F1_20251019_Toulouse_Metz,H
+F1_20251019_Nantes_Lille,A
+F1_20251024_Paris FC_Nantes,H
+F1_20251025_Brest_Paris SG,A
+F1_20251025_Monaco_Toulouse,H
+F1_20251025_Lens_Marseille,H
+F1_20251026_Lille_Metz,H
+F1_20251026_Angers_Lorient,H
+F1_20251026_Auxerre_Le Havre,D
+F1_20251026_Rennes_Nice,H
+F1_20251026_Lyon_Strasbourg,H
+F1_20251029_Le Havre_Brest,H
+F1_20251029_Lorient_Paris SG,A
+F1_20251029_Metz_Lens,A
+F1_20251029_Nice_Lille,H
+F1_20251029_Marseille_Angers,H
+F1_20251029_Nantes_Monaco,A
+F1_20251029_Paris FC_Lyon,A
+F1_20251029_Strasbourg_Auxerre,H
+F1_20251029_Toulouse_Rennes,D
+F1_20251101_Paris SG_Nice,H
+F1_20251101_Monaco_Paris FC,H
+F1_20251101_Auxerre_Marseille,A
+F1_20251102_Rennes_Strasbourg,H
+F1_20251102_Lens_Lorient,H
+F1_20251102_Lille_Angers,H
+F1_20251102_Nantes_Metz,H
+F1_20251102_Toulouse_Le Havre,D
+F1_20251102_Brest_Lyon,A
+F1_20251107_Paris FC_Rennes,A
+F1_20251108_Marseille_Brest,H
+F1_20251108_Le Havre_Nantes,A
+F1_20251108_Monaco_Lens,H
+F1_20251109_Lorient_Toulouse,H
+F1_20251109_Angers_Auxerre,H
+F1_20251109_Metz_Nice,A
+F1_20251109_Strasbourg_Lille,A
+F1_20251109_Lyon_Paris SG,A
+F1_20251121_Nice_Marseille,H
+F1_20251122_Lens_Strasbourg,H
+F1_20251122_Rennes_Monaco,A
+F1_20251122_Paris SG_Le Havre,H
+F1_20251123_Auxerre_Lyon,A
+F1_20251123_Brest_Metz,H
+F1_20251123_Nantes_Lorient,H
+F1_20251123_Toulouse_Angers,D
+F1_20251123_Lille_Paris FC,H
+F1_20251128_Metz_Rennes,A
+F1_20251129_Monaco_Paris SG,A
+F1_20251129_Paris FC_Auxerre,H
+F1_20251129_Marseille_Toulouse,H
+F1_20251130_Strasbourg_Brest,H
+F1_20251130_Angers_Lens,A
+F1_20251130_Le Havre_Lille,A
+F1_20251130_Lorient_Nice,A
+F1_20251130_Lyon_Nantes,H
+F1_20251205_Brest_Monaco,A
+F1_20251205_Lille_Marseille,H
+F1_20251206_Nantes_Lens,A
+F1_20251206_Toulouse_Strasbourg,D
+F1_20251206_Paris SG_Rennes,H
+F1_20251207_Nice_Angers,H
+F1_20251207_Auxerre_Metz,D
+F1_20251207_Le Havre_Paris FC,H
+F1_20251207_Lorient_Lyon,A
+F1_20251212_Angers_Nantes,H
+F1_20251213_Rennes_Brest,H
+F1_20251213_Metz_Paris SG,A
+F1_20251213_Paris FC_Toulouse,H
+F1_20251214_Lyon_Le Havre,H
+F1_20251214_Auxerre_Lille,A
+F1_20251214_Lens_Nice,H
+F1_20251214_Strasbourg_Lorient,H
+F1_20251214_Marseille_Monaco,H
+F1_20260102_Toulouse_Lens,A
+F1_20260103_Monaco_Lyon,H
+F1_20260103_Nice_Strasbourg,H
+F1_20260103_Lille_Rennes,H
+F1_20260104_Marseille_Nantes,H
+F1_20260104_Brest_Auxerre,H
+F1_20260104_Le Havre_Angers,H
+F1_20260104_Lorient_Metz,H
+F1_20260104_Paris SG_Paris FC,H
+F1_20260116_Monaco_Lorient,H
+F1_20260116_Paris SG_Lille,H
+F1_20260117_Lens_Auxerre,H
+F1_20260117_Toulouse_Nice,A
+F1_20260117_Angers_Marseille,A
+F1_20260118_Strasbourg_Metz,H
+F1_20260118_Nantes_Paris FC,H
+F1_20260118_Rennes_Le Havre,H
+F1_20260118_Lyon_Brest,H
+F1_20260123_Auxerre_Paris SG,A
+F1_20260124_Rennes_Lorient,H
+F1_20260124_Le Havre_Monaco,A
+F1_20260124_Marseille_Lens,H
+F1_20260125_Nantes_Nice,A
+F1_20260125_Brest_Toulouse,H
+F1_20260125_Metz_Lyon,A
+F1_20260125_Paris FC_Angers,H
+F1_20260125_Lille_Strasbourg,H
+F1_20260130_Lens_Le Havre,H
+F1_20260131_Paris FC_Marseille,A
+F1_20260131_Lorient_Nantes,H
+F1_20260131_Monaco_Rennes,H
+F1_20260201_Lyon_Lille,H
+F1_20260201_Angers_Metz,H
+F1_20260201_Nice_Brest,H
+F1_20260201_Toulouse_Auxerre,H
+F1_20260201_Strasbourg_Paris SG,A
+F1_20260206_Metz_Lille,A
+F1_20260207_Lens_Rennes,H
+F1_20260207_Brest_Lorient,H
+F1_20260207_Nantes_Lyon,A
+F1_20260208_Nice_Monaco,A
+F1_20260208_Angers_Toulouse,H
+F1_20260208_Auxerre_Paris FC,D
+F1_20260208_Le Havre_Strasbourg,H
+F1_20260208_Paris SG_Marseille,H
+F1_20260213_Rennes_Paris SG,A
+F1_20260213_Monaco_Nantes,H
+F1_20260214_Marseille_Strasbourg,H
+F1_20260214_Lille_Brest,H
+F1_20260214_Paris FC_Lens,A
+F1_20260215_Le Havre_Toulouse,H
+F1_20260215_Lorient_Angers,H
+F1_20260215_Metz_Auxerre,H
+F1_20260215_Lyon_Nice,H
+F1_20260220_Brest_Marseille,A
+F1_20260221_Lens_Monaco,H
+F1_20260221_Toulouse_Paris FC,H
+F1_20260221_Paris SG_Metz,H
+F1_20260222_Auxerre_Rennes,D
+F1_20260222_Angers_Lille,A
+F1_20260222_Nantes_Le Havre,D
+F1_20260222_Nice_Lorient,H
+F1_20260222_Strasbourg_Lyon,A
+F1_20260227_Strasbourg_Lens,A
+F1_20260228_Rennes_Toulouse,H
+F1_20260228_Monaco_Angers,H
+F1_20260228_Le Havre_Paris SG,A
+F1_20260301_Paris FC_Nice,A
+F1_20260301_Lille_Nantes,H
+F1_20260301_Lorient_Auxerre,H
+F1_20260301_Metz_Brest,A
+F1_20260301_Marseille_Lyon,H
+F1_20260306_Paris SG_Monaco,H
+F1_20260307_Nantes_Angers,H
+F1_20260307_Auxerre_Strasbourg,D
+F1_20260307_Toulouse_Marseille,A
+F1_20260308_Lens_Metz,H
+F1_20260308_Brest_Le Havre,D
+F1_20260308_Lille_Lorient,H
+F1_20260308_Nice_Rennes,H
+F1_20260308_Lyon_Paris FC,H
+F1_20260313_Marseille_Auxerre,H
+F1_20260314_Lorient_Lens,A
+F1_20260314_Angers_Nice,A
+F1_20260314_Monaco_Brest,H
+F1_20260315_Strasbourg_Paris FC,H
+F1_20260315_Le Havre_Lyon,A
+F1_20260315_Metz_Toulouse,A
+F1_20260315_Rennes_Lille,H
+F1_20260320_Lens_Angers,H
+F1_20260321_Toulouse_Lorient,H
+F1_20260321_Auxerre_Brest,D
+F1_20260321_Nice_Paris SG,A
+F1_20260322_Lyon_Monaco,H
+F1_20260322_Marseille_Lille,H
+F1_20260322_Paris FC_Le Havre,D
+F1_20260322_Rennes_Metz,H
+F1_20260322_Nantes_Strasbourg,H
+F1_20260403_Paris SG_Toulouse,H
+F1_20260404_Strasbourg_Nice,A
+F1_20260404_Brest_Rennes,H
+F1_20260404_Lille_Lens,H
+F1_20260405_Angers_Lyon,A
+F1_20260405_Le Havre_Auxerre,H
+F1_20260405_Lorient_Paris FC,H
+F1_20260405_Metz_Nantes,A
+F1_20260405_Monaco_Marseille,H
+F1_20260410_Paris FC_Monaco,A
+F1_20260410_Marseille_Metz,H
+F1_20260411_Auxerre_Nantes,D
+F1_20260411_Rennes_Angers,H
+F1_20260412_Nice_Le Havre,H
+F1_20260412_Toulouse_Lille,A
+F1_20260412_Lyon_Lorient,H
+F1_20260417_Lens_Toulouse,H
+F1_20260418_Lorient_Marseille,A
+F1_20260418_Angers_Le Havre,D
+F1_20260418_Lille_Nice,H
+F1_20260419_Monaco_Auxerre,H
+F1_20260419_Metz_Paris FC,A
+F1_20260419_Nantes_Brest,H
+F1_20260419_Strasbourg_Rennes,H
+F1_20260419_Paris SG_Lyon,H
+F1_20260422_Paris SG_Nantes,H
+F1_20260424_Brest_Lens,A
+F1_20260425_Lyon_Auxerre,H
+F1_20260425_Angers_Paris SG,A
+F1_20260425_Toulouse_Monaco,A
+F1_20260426_Lorient_Strasbourg,H
+F1_20260426_Le Havre_Metz,H
+F1_20260426_Paris FC_Lille,A
+F1_20260426_Rennes_Nantes,H
+F1_20260426_Marseille_Nice,H
+F1_20260502_Nantes_Marseille,A
+F1_20260502_Paris SG_Lorient,H
+F1_20260502_Metz_Monaco,A
+F1_20260502_Nice_Lens,H
+F1_20260503_Lille_Le Havre,H
+F1_20260503_Auxerre_Angers,H
+F1_20260503_Paris FC_Brest,H
+F1_20260503_Strasbourg_Toulouse,H
+F1_20260503_Lyon_Rennes,H
+F1_20260508_Lens_Nantes,H
+F1_20260510_Angers_Strasbourg,H
+F1_20260510_Auxerre_Nice,A
+F1_20260510_Le Havre_Marseille,A
+F1_20260510_Metz_Lorient,H
+F1_20260510_Monaco_Lille,H
+F1_20260510_Paris SG_Brest,H
+F1_20260510_Rennes_Paris FC,H
+F1_20260510_Toulouse_Lyon,A
+F1_20260513_Brest_Strasbourg,H
+F1_20260513_Lens_Paris SG,A
+F1_20260517_Brest_Angers,H
+F1_20260517_Lille_Auxerre,H
+F1_20260517_Lorient_Le Havre,D
+F1_20260517_Lyon_Lens,H
+F1_20260517_Marseille_Rennes,H
+F1_20260517_Nantes_Toulouse,H
+F1_20260517_Nice_Metz,H
+F1_20260517_Paris FC_Paris SG,A
+F1_20260517_Strasbourg_Monaco,A
+I1_20250823_Genoa_Lecce,H
+I1_20250823_Sassuolo_Napoli,A
+I1_20250823_Milan_Cremonese,H
+I1_20250823_Roma_Bologna,H
+I1_20250824_Cagliari_Fiorentina,A
+I1_20250824_Como_Lazio,A
+I1_20250824_Atalanta_Pisa,H
+I1_20250824_Juventus_Parma,H
+I1_20250825_Udinese_Verona,D
+I1_20250825_Inter_Torino,H
+I1_20250829_Cremonese_Sassuolo,A
+I1_20250829_Lecce_Milan,A
+I1_20250830_Bologna_Como,H
+I1_20250830_Parma_Atalanta,A
+I1_20250830_Napoli_Cagliari,H
+I1_20250830_Pisa_Roma,A
+I1_20250831_Genoa_Juventus,A
+I1_20250831_Torino_Fiorentina,D
+I1_20250831_Inter_Udinese,H
+I1_20250831_Lazio_Verona,H
+I1_20250913_Cagliari_Parma,H
+I1_20250913_Juventus_Inter,H
+I1_20250913_Fiorentina_Napoli,A
+I1_20250914_Roma_Torino,H
+I1_20250914_Atalanta_Lecce,H
+I1_20250914_Pisa_Udinese,H
+I1_20250914_Sassuolo_Lazio,A
+I1_20250914_Milan_Bologna,H
+I1_20250915_Verona_Cremonese,H
+I1_20250915_Como_Genoa,H
+I1_20250919_Lecce_Cagliari,D
+I1_20250920_Bologna_Genoa,H
+I1_20250920_Verona_Juventus,A
+I1_20250920_Udinese_Milan,A
+I1_20250921_Lazio_Roma,H
+I1_20250921_Cremonese_Parma,A
+I1_20250921_Torino_Atalanta,A
+I1_20250921_Fiorentina_Como,H
+I1_20250921_Inter_Sassuolo,H
+I1_20250922_Napoli_Pisa,H
+I1_20250927_Como_Cremonese,H
+I1_20250927_Juventus_Atalanta,H
+I1_20250927_Cagliari_Inter,A
+I1_20250928_Sassuolo_Udinese,H
+I1_20250928_Pisa_Fiorentina,A
+I1_20250928_Roma_Verona,H
+I1_20250928_Lecce_Bologna,A
+I1_20250928_Milan_Napoli,A
+I1_20250929_Parma_Torino,A
+I1_20250929_Genoa_Lazio,A
+I1_20251003_Verona_Sassuolo,A
+I1_20251004_Lazio_Torino,H
+I1_20251004_Parma_Lecce,A
+I1_20251004_Inter_Cremonese,H
+I1_20251004_Atalanta_Como,H
+I1_20251005_Udinese_Cagliari,H
+I1_20251005_Bologna_Pisa,H
+I1_20251005_Fiorentina_Roma,D
+I1_20251005_Napoli_Genoa,H
+I1_20251005_Juventus_Milan,H
+I1_20251018_Lecce_Sassuolo,A
+I1_20251018_Pisa_Verona,H
+I1_20251018_Torino_Napoli,A
+I1_20251018_Roma_Inter,H
+I1_20251019_Como_Juventus,A
+I1_20251019_Cagliari_Bologna,H
+I1_20251019_Genoa_Parma,H
+I1_20251019_Atalanta_Lazio,H
+I1_20251019_Milan_Fiorentina,H
+I1_20251020_Cremonese_Udinese,A
+I1_20251024_Milan_Pisa,H
+I1_20251025_Parma_Como,A
+I1_20251025_Udinese_Lecce,H
+I1_20251025_Napoli_Inter,H
+I1_20251025_Cremonese_Atalanta,A
+I1_20251026_Torino_Genoa,H
+I1_20251026_Sassuolo_Roma,A
+I1_20251026_Verona_Cagliari,H
+I1_20251026_Fiorentina_Bologna,H
+I1_20251026_Lazio_Juventus,A
+I1_20251028_Lecce_Napoli,A
+I1_20251028_Atalanta_Milan,A
+I1_20251029_Como_Verona,H
+I1_20251029_Juventus_Udinese,H
+I1_20251029_Roma_Parma,H
+I1_20251029_Bologna_Torino,D
+I1_20251029_Genoa_Cremonese,D
+I1_20251029_Inter_Fiorentina,H
+I1_20251030_Cagliari_Sassuolo,A
+I1_20251030_Pisa_Lazio,A
+I1_20251101_Udinese_Atalanta,A
+I1_20251101_Napoli_Como,H
+I1_20251101_Cremonese_Juventus,A
+I1_20251102_Verona_Inter,A
+I1_20251102_Fiorentina_Lecce,H
+I1_20251102_Torino_Pisa,H
+I1_20251102_Parma_Bologna,A
+I1_20251102_Milan_Roma,H
+I1_20251103_Sassuolo_Genoa,H
+I1_20251103_Lazio_Cagliari,H
+I1_20251107_Pisa_Cremonese,D
+I1_20251108_Como_Cagliari,H
+I1_20251108_Lecce_Verona,D
+I1_20251108_Juventus_Torino,H
+I1_20251108_Parma_Milan,A
+I1_20251109_Atalanta_Sassuolo,H
+I1_20251109_Bologna_Napoli,A
+I1_20251109_Genoa_Fiorentina,A
+I1_20251109_Roma_Udinese,H
+I1_20251109_Inter_Lazio,H
+I1_20251122_Cagliari_Genoa,H
+I1_20251122_Udinese_Bologna,D
+I1_20251122_Fiorentina_Juventus,A
+I1_20251122_Napoli_Atalanta,H
+I1_20251123_Verona_Parma,H
+I1_20251123_Cremonese_Roma,A
+I1_20251123_Lazio_Lecce,H
+I1_20251123_Inter_Milan,H
+I1_20251124_Torino_Como,H
+I1_20251124_Sassuolo_Pisa,H
+I1_20251128_Como_Sassuolo,A
+I1_20251129_Genoa_Verona,H
+I1_20251129_Parma_Udinese,A
+I1_20251129_Juventus_Cagliari,H
+I1_20251129_Milan_Lazio,H
+I1_20251130_Lecce_Torino,D
+I1_20251130_Pisa_Inter,A
+I1_20251130_Atalanta_Fiorentina,H
+I1_20251130_Roma_Napoli,A
+I1_20251201_Bologna_Cremonese,H
+I1_20251206_Sassuolo_Fiorentina,D
+I1_20251206_Inter_Como,H
+I1_20251206_Verona_Atalanta,A
+I1_20251207_Cremonese_Lecce,A
+I1_20251207_Cagliari_Roma,A
+I1_20251207_Lazio_Bologna,H
+I1_20251207_Napoli_Juventus,H
+I1_20251208_Pisa_Parma,H
+I1_20251208_Udinese_Genoa,D
+I1_20251208_Torino_Milan,A
+I1_20251212_Lecce_Pisa,D
+I1_20251213_Torino_Cremonese,D
+I1_20251213_Parma_Lazio,A
+I1_20251213_Atalanta_Cagliari,H
+I1_20251214_Milan_Sassuolo,H
+I1_20251214_Fiorentina_Verona,H
+I1_20251214_Udinese_Napoli,A
+I1_20251214_Genoa_Inter,A
+I1_20251214_Bologna_Juventus,A
+I1_20251215_Roma_Como,H
+I1_20251220_Lazio_Cremonese,H
+I1_20251220_Juventus_Roma,H
+I1_20251221_Cagliari_Pisa,H
+I1_20251221_Sassuolo_Torino,D
+I1_20251221_Fiorentina_Udinese,H
+I1_20251221_Genoa_Atalanta,A
+I1_20251227_Parma_Fiorentina,A
+I1_20251227_Lecce_Como,D
+I1_20251227_Torino_Cagliari,H
+I1_20251227_Udinese_Lazio,A
+I1_20251227_Pisa_Juventus,A
+I1_20251228_Milan_Verona,H
+I1_20251228_Cremonese_Napoli,A
+I1_20251228_Bologna_Sassuolo,H
+I1_20251228_Atalanta_Inter,A
+I1_20251229_Roma_Genoa,H
+I1_20260102_Cagliari_Milan,A
+I1_20260103_Como_Udinese,H
+I1_20260103_Genoa_Pisa,H
+I1_20260103_Sassuolo_Parma,H
+I1_20260103_Juventus_Lecce,H
+I1_20260103_Atalanta_Roma,A
+I1_20260104_Lazio_Napoli,A
+I1_20260104_Fiorentina_Cremonese,H
+I1_20260104_Verona_Torino,A
+I1_20260104_Inter_Bologna,H
+I1_20260106_Pisa_Como,H
+I1_20260106_Lecce_Roma,A
+I1_20260106_Sassuolo_Juventus,A
+I1_20260107_Bologna_Atalanta,A
+I1_20260107_Napoli_Verona,H
+I1_20260107_Lazio_Fiorentina,H
+I1_20260107_Parma_Inter,A
+I1_20260107_Torino_Udinese,H
+I1_20260108_Cremonese_Cagliari,A
+I1_20260108_Milan_Genoa,H
+I1_20260110_Como_Bologna,H
+I1_20260110_Udinese_Pisa,H
+I1_20260110_Roma_Sassuolo,H
+I1_20260110_Atalanta_Torino,H
+I1_20260111_Lecce_Parma,D
+I1_20260111_Fiorentina_Milan,A
+I1_20260111_Verona_Lazio,A
+I1_20260111_Inter_Napoli,H
+I1_20260112_Genoa_Cagliari,H
+I1_20260112_Juventus_Cremonese,H
+I1_20260114_Napoli_Parma,H
+I1_20260114_Inter_Lecce,H
+I1_20260115_Verona_Bologna,A
+I1_20260115_Como_Milan,A
+I1_20260116_Pisa_Atalanta,A
+I1_20260117_Udinese_Inter,A
+I1_20260117_Napoli_Sassuolo,H
+I1_20260117_Cagliari_Juventus,A
+I1_20260118_Parma_Genoa,D
+I1_20260118_Bologna_Fiorentina,H
+I1_20260118_Torino_Roma,A
+I1_20260118_Milan_Lecce,H
+I1_20260119_Cremonese_Verona,A
+I1_20260119_Lazio_Como,H
+I1_20260123_Inter_Pisa,H
+I1_20260124_Como_Torino,D
+I1_20260124_Fiorentina_Cagliari,H
+I1_20260124_Lecce_Lazio,A
+I1_20260125_Sassuolo_Cremonese,D
+I1_20260125_Atalanta_Parma,H
+I1_20260125_Genoa_Bologna,H
+I1_20260125_Juventus_Napoli,H
+I1_20260125_Roma_Milan,H
+I1_20260126_Verona_Udinese,A
+I1_20260130_Lazio_Genoa,H
+I1_20260131_Pisa_Sassuolo,A
+I1_20260131_Napoli_Fiorentina,H
+I1_20260131_Cagliari_Verona,H
+I1_20260201_Torino_Lecce,H
+I1_20260201_Como_Atalanta,A
+I1_20260201_Cremonese_Inter,A
+I1_20260201_Parma_Juventus,A
+I1_20260202_Udinese_Roma,A
+I1_20260203_Bologna_Milan,A
+I1_20260206_Verona_Pisa,H
+I1_20260207_Genoa_Napoli,A
+I1_20260207_Fiorentina_Torino,H
+I1_20260208_Bologna_Parma,H
+I1_20260208_Lecce_Udinese,A
+I1_20260208_Sassuolo_Inter,A
+I1_20260208_Juventus_Lazio,H
+I1_20260209_Atalanta_Cremonese,H
+I1_20260209_Roma_Cagliari,H
+I1_20260213_Pisa_Milan,A
+I1_20260214_Como_Fiorentina,A
+I1_20260214_Lazio_Atalanta,H
+I1_20260214_Inter_Juventus,H
+I1_20260215_Udinese_Sassuolo,A
+I1_20260215_Cremonese_Genoa,A
+I1_20260215_Parma_Verona,D
+I1_20260215_Torino_Bologna,H
+I1_20260215_Napoli_Roma,H
+I1_20260216_Cagliari_Lecce,H
+I1_20260218_Milan_Como,H
+I1_20260220_Sassuolo_Verona,D
+I1_20260221_Juventus_Como,H
+I1_20260221_Lecce_Inter,A
+I1_20260221_Cagliari_Lazio,A
+I1_20260222_Genoa_Torino,D
+I1_20260222_Atalanta_Napoli,A
+I1_20260222_Milan_Parma,H
+I1_20260222_Roma_Cremonese,H
+I1_20260223_Fiorentina_Pisa,H
+I1_20260223_Bologna_Udinese,H
+I1_20260227_Parma_Cagliari,H
+I1_20260228_Como_Lecce,H
+I1_20260228_Verona_Napoli,A
+I1_20260228_Inter_Genoa,H
+I1_20260301_Cremonese_Milan,A
+I1_20260301_Sassuolo_Atalanta,A
+I1_20260301_Torino_Lazio,A
+I1_20260301_Roma_Juventus,H
+I1_20260302_Pisa_Bologna,H
+I1_20260302_Udinese_Fiorentina,A
+I1_20260306_Napoli_Torino,H
+I1_20260307_Cagliari_Como,H
+I1_20260307_Atalanta_Udinese,H
+I1_20260307_Juventus_Pisa,H
+I1_20260308_Lecce_Cremonese,D
+I1_20260308_Bologna_Verona,H
+I1_20260308_Fiorentina_Parma,H
+I1_20260308_Genoa_Roma,A
+I1_20260308_Milan_Inter,A
+I1_20260309_Lazio_Sassuolo,H
+I1_20260313_Torino_Parma,H
+I1_20260314_Inter_Atalanta,H
+I1_20260314_Napoli_Lecce,H
+I1_20260314_Udinese_Juventus,A
+I1_20260315_Verona_Genoa,H
+I1_20260315_Pisa_Cagliari,H
+I1_20260315_Sassuolo_Bologna,H
+I1_20260315_Como_Roma,A
+I1_20260315_Lazio_Milan,A
+I1_20260316_Cremonese_Fiorentina,A
+I1_20260320_Cagliari_Napoli,A
+I1_20260320_Genoa_Udinese,H
+I1_20260321_Parma_Cremonese,D
+I1_20260321_Milan_Torino,H
+I1_20260321_Juventus_Sassuolo,H
+I1_20260322_Como_Pisa,H
+I1_20260322_Atalanta_Verona,H
+I1_20260322_Bologna_Lazio,A
+I1_20260322_Roma_Lecce,H
+I1_20260322_Fiorentina_Inter,A
+I1_20260404_Sassuolo_Cagliari,H
+I1_20260404_Verona_Fiorentina,A
+I1_20260404_Lazio_Parma,H
+I1_20260405_Cremonese_Bologna,A
+I1_20260405_Pisa_Torino,D
+I1_20260405_Inter_Roma,H
+I1_20260406_Udinese_Como,H
+I1_20260406_Lecce_Atalanta,A
+I1_20260406_Juventus_Genoa,H
+I1_20260406_Napoli_Milan,H
+I1_20260410_Roma_Pisa,H
+I1_20260411_Cagliari_Cremonese,H
+I1_20260411_Torino_Verona,H
+I1_20260411_Milan_Udinese,H
+I1_20260411_Atalanta_Juventus,A
+I1_20260412_Genoa_Sassuolo,A
+I1_20260412_Parma_Napoli,A
+I1_20260412_Bologna_Lecce,H
+I1_20260412_Como_Inter,A
+I1_20260413_Fiorentina_Lazio,H
+I1_20260417_Sassuolo_Como,H
+I1_20260417_Inter_Cagliari,H
+I1_20260418_Udinese_Parma,H
+I1_20260418_Napoli_Lazio,H
+I1_20260418_Roma_Atalanta,H
+I1_20260419_Cremonese_Torino,A
+I1_20260419_Verona_Milan,A
+I1_20260419_Pisa_Genoa,H
+I1_20260419_Juventus_Bologna,H
+I1_20260420_Lecce_Fiorentina,A
+I1_20260424_Napoli_Cremonese,H
+I1_20260425_Parma_Pisa,A
+I1_20260425_Bologna_Roma,A
+I1_20260425_Verona_Lecce,H
+I1_20260426_Fiorentina_Sassuolo,H
+I1_20260426_Genoa_Como,H
+I1_20260426_Torino_Inter,A
+I1_20260426_Milan_Juventus,A
+I1_20260427_Cagliari_Atalanta,A
+I1_20260427_Lazio_Udinese,H
+I1_20260501_Pisa_Lecce,H
+I1_20260502_Udinese_Torino,D
+I1_20260502_Como_Napoli,A
+I1_20260502_Atalanta_Genoa,H
+I1_20260503_Bologna_Cagliari,H
+I1_20260503_Sassuolo_Milan,A
+I1_20260503_Juventus_Verona,H
+I1_20260503_Inter_Parma,H
+I1_20260504_Cremonese_Lazio,A
+I1_20260504_Roma_Fiorentina,H
+I1_20260508_Torino_Sassuolo,H
+I1_20260509_Cagliari_Udinese,H
+I1_20260509_Lazio_Inter,A
+I1_20260509_Lecce_Juventus,A
+I1_20260510_Verona_Como,H
+I1_20260510_Cremonese_Pisa,A
+I1_20260510_Fiorentina_Genoa,H
+I1_20260510_Parma_Roma,A
+I1_20260510_Milan_Atalanta,H
+I1_20260511_Napoli_Bologna,H
+I1_20260517_Como_Parma,H
+I1_20260517_Genoa_Milan,A
+I1_20260517_Juventus_Fiorentina,H
+I1_20260517_Pisa_Napoli,A
+I1_20260517_Roma_Lazio,H
+I1_20260517_Inter_Verona,H
+I1_20260517_Atalanta_Bologna,H
+I1_20260517_Cagliari_Torino,H
+I1_20260517_Sassuolo_Lecce,H
+I1_20260517_Udinese_Cremonese,D
+I1_20260522_Fiorentina_Atalanta,A
+I1_20260523_Bologna_Inter,A
+I1_20260523_Lazio_Pisa,H
+I1_20260524_Parma_Sassuolo,A
+I1_20260524_Napoli_Udinese,H
+I1_20260524_Cremonese_Como,A
+I1_20260524_Lecce_Genoa,D
+I1_20260524_Milan_Cagliari,H
+I1_20260524_Torino_Juventus,A
+I1_20260524_Verona_Roma,A
+SP1_20250815_Girona_Vallecano,H
+SP1_20250815_Villarreal_Oviedo,H
+SP1_20250816_Mallorca_Barcelona,A
+SP1_20250816_Alaves_Levante,H
+SP1_20250816_Valencia_Sociedad,H
+SP1_20250817_Celta_Getafe,H
+SP1_20250817_Ath Bilbao_Sevilla,H
+SP1_20250817_Espanol_Ath Madrid,A
+SP1_20250818_Elche_Betis,A
+SP1_20250819_Real Madrid_Osasuna,H
+SP1_20250822_Betis_Alaves,H
+SP1_20250823_Mallorca_Celta,H
+SP1_20250823_Ath Madrid_Elche,H
+SP1_20250823_Levante_Barcelona,A
+SP1_20250824_Osasuna_Valencia,A
+SP1_20250824_Sociedad_Espanol,H
+SP1_20250824_Villarreal_Girona,H
+SP1_20250824_Oviedo_Real Madrid,A
+SP1_20250825_Ath Bilbao_Vallecano,H
+SP1_20250825_Sevilla_Getafe,H
+SP1_20250827_Celta_Betis,A
+SP1_20250829_Elche_Levante,H
+SP1_20250829_Valencia_Getafe,D
+SP1_20250830_Alaves_Ath Madrid,A
+SP1_20250830_Oviedo_Sociedad,A
+SP1_20250830_Girona_Sevilla,A
+SP1_20250830_Real Madrid_Mallorca,H
+SP1_20250831_Celta_Villarreal,A
+SP1_20250831_Betis_Ath Bilbao,H
+SP1_20250831_Espanol_Osasuna,H
+SP1_20250831_Vallecano_Barcelona,A
+SP1_20250912_Sevilla_Elche,H
+SP1_20250913_Getafe_Oviedo,H
+SP1_20250913_Sociedad_Real Madrid,A
+SP1_20250913_Ath Bilbao_Alaves,H
+SP1_20250913_Ath Madrid_Villarreal,H
+SP1_20250914_Celta_Girona,A
+SP1_20250914_Levante_Betis,A
+SP1_20250914_Osasuna_Vallecano,H
+SP1_20250914_Barcelona_Valencia,H
+SP1_20250915_Espanol_Mallorca,H
+SP1_20250919_Betis_Sociedad,A
+SP1_20250920_Girona_Levante,H
+SP1_20250920_Real Madrid_Espanol,H
+SP1_20250920_Alaves_Sevilla,A
+SP1_20250920_Villarreal_Osasuna,H
+SP1_20250920_Valencia_Ath Bilbao,H
+SP1_20250921_Vallecano_Celta,H
+SP1_20250921_Mallorca_Ath Madrid,A
+SP1_20250921_Elche_Oviedo,D
+SP1_20250921_Barcelona_Getafe,H
+SP1_20250923_Ath Bilbao_Girona,H
+SP1_20250923_Espanol_Valencia,H
+SP1_20250923_Levante_Real Madrid,A
+SP1_20250923_Sevilla_Villarreal,H
+SP1_20250924_Getafe_Alaves,H
+SP1_20250924_Ath Madrid_Vallecano,H
+SP1_20250924_Sociedad_Mallorca,H
+SP1_20250925_Osasuna_Elche,H
+SP1_20250925_Oviedo_Barcelona,A
+SP1_20250926_Girona_Espanol,H
+SP1_20250927_Getafe_Levante,H
+SP1_20250927_Ath Madrid_Real Madrid,H
+SP1_20250927_Mallorca_Alaves,H
+SP1_20250927_Villarreal_Ath Bilbao,H
+SP1_20250928_Vallecano_Sevilla,A
+SP1_20250928_Elche_Celta,A
+SP1_20250928_Barcelona_Sociedad,H
+SP1_20250928_Betis_Osasuna,H
+SP1_20250930_Valencia_Oviedo,H
+SP1_20251003_Osasuna_Getafe,D
+SP1_20251004_Oviedo_Levante,H
+SP1_20251004_Girona_Valencia,H
+SP1_20251004_Ath Bilbao_Mallorca,H
+SP1_20251004_Real Madrid_Villarreal,H
+SP1_20251005_Alaves_Elche,H
+SP1_20251005_Sevilla_Barcelona,A
+SP1_20251005_Espanol_Betis,H
+SP1_20251005_Sociedad_Vallecano,H
+SP1_20251005_Celta_Ath Madrid,A
+SP1_20251017_Oviedo_Espanol,H
+SP1_20251018_Sevilla_Mallorca,H
+SP1_20251018_Barcelona_Girona,H
+SP1_20251018_Villarreal_Betis,H
+SP1_20251018_Ath Madrid_Osasuna,H
+SP1_20251019_Elche_Ath Bilbao,D
+SP1_20251019_Celta_Sociedad,A
+SP1_20251019_Levante_Vallecano,H
+SP1_20251019_Getafe_Real Madrid,A
+SP1_20251020_Alaves_Valencia,H
+SP1_20251024_Sociedad_Sevilla,H
+SP1_20251025_Girona_Oviedo,H
+SP1_20251025_Espanol_Elche,H
+SP1_20251025_Ath Bilbao_Getafe,H
+SP1_20251025_Valencia_Villarreal,H
+SP1_20251026_Mallorca_Levante,H
+SP1_20251026_Real Madrid_Barcelona,H
+SP1_20251026_Osasuna_Celta,H
+SP1_20251026_Vallecano_Alaves,H
+SP1_20251027_Betis_Ath Madrid,A
+SP1_20251031_Getafe_Girona,H
+SP1_20251101_Villarreal_Vallecano,H
+SP1_20251101_Ath Madrid_Sevilla,H
+SP1_20251101_Sociedad_Ath Bilbao,H
+SP1_20251101_Real Madrid_Valencia,H
+SP1_20251102_Levante_Celta,H
+SP1_20251102_Alaves_Espanol,H
+SP1_20251102_Barcelona_Elche,H
+SP1_20251102_Betis_Mallorca,H
+SP1_20251103_Oviedo_Osasuna,H
+SP1_20251107_Elche_Sociedad,A
+SP1_20251108_Girona_Alaves,H
+SP1_20251108_Sevilla_Osasuna,H
+SP1_20251108_Ath Madrid_Levante,H
+SP1_20251108_Espanol_Villarreal,A
+SP1_20251109_Ath Bilbao_Oviedo,H
+SP1_20251109_Vallecano_Real Madrid,A
+SP1_20251109_Mallorca_Getafe,H
+SP1_20251109_Valencia_Betis,H
+SP1_20251109_Celta_Barcelona,A
+SP1_20251121_Valencia_Levante,H
+SP1_20251122_Alaves_Celta,H
+SP1_20251122_Barcelona_Ath Bilbao,H
+SP1_20251122_Osasuna_Sociedad,A
+SP1_20251122_Villarreal_Mallorca,H
+SP1_20251123_Oviedo_Vallecano,H
+SP1_20251123_Betis_Girona,H
+SP1_20251123_Getafe_Ath Madrid,A
+SP1_20251123_Elche_Real Madrid,A
+SP1_20251124_Espanol_Sevilla,A
+SP1_20251128_Getafe_Elche,H
+SP1_20251129_Mallorca_Osasuna,H
+SP1_20251129_Barcelona_Alaves,H
+SP1_20251129_Levante_Ath Bilbao,D
+SP1_20251129_Ath Madrid_Oviedo,H
+SP1_20251130_Sociedad_Villarreal,H
+SP1_20251130_Sevilla_Betis,H
+SP1_20251130_Celta_Espanol,H
+SP1_20251130_Girona_Real Madrid,A
+SP1_20251201_Vallecano_Valencia,H
+SP1_20251202_Barcelona_Ath Madrid,H
+SP1_20251203_Ath Bilbao_Real Madrid,A
+SP1_20251205_Oviedo_Mallorca,H
+SP1_20251206_Villarreal_Getafe,H
+SP1_20251206_Alaves_Sociedad,A
+SP1_20251206_Betis_Barcelona,A
+SP1_20251206_Ath Bilbao_Ath Madrid,A
+SP1_20251207_Elche_Girona,A
+SP1_20251207_Valencia_Sevilla,D
+SP1_20251207_Espanol_Vallecano,H
+SP1_20251207_Real Madrid_Celta,H
+SP1_20251208_Osasuna_Levante,H
+SP1_20251212_Sociedad_Girona,H
+SP1_20251213_Ath Madrid_Valencia,H
+SP1_20251213_Mallorca_Elche,H
+SP1_20251213_Barcelona_Osasuna,H
+SP1_20251213_Getafe_Espanol,H
+SP1_20251214_Sevilla_Oviedo,H
+SP1_20251214_Celta_Ath Bilbao,H
+SP1_20251214_Alaves_Real Madrid,A
+SP1_20251215_Vallecano_Betis,A
+SP1_20251219_Valencia_Mallorca,H
+SP1_20251220_Oviedo_Celta,H
+SP1_20251220_Levante_Sociedad,A
+SP1_20251220_Osasuna_Alaves,H
+SP1_20251220_Real Madrid_Sevilla,H
+SP1_20251221_Girona_Ath Madrid,A
+SP1_20251221_Villarreal_Barcelona,A
+SP1_20251221_Elche_Vallecano,H
+SP1_20251221_Betis_Getafe,H
+SP1_20251222_Ath Bilbao_Espanol,H
+SP1_20260102_Vallecano_Getafe,D
+SP1_20260103_Celta_Valencia,H
+SP1_20260103_Osasuna_Ath Bilbao,A
+SP1_20260103_Elche_Villarreal,A
+SP1_20260103_Espanol_Barcelona,A
+SP1_20260104_Sevilla_Levante,H
+SP1_20260104_Real Madrid_Betis,H
+SP1_20260104_Alaves_Oviedo,H
+SP1_20260104_Mallorca_Girona,A
+SP1_20260104_Sociedad_Ath Madrid,A
+SP1_20260109_Getafe_Sociedad,A
+SP1_20260110_Oviedo_Betis,H
+SP1_20260110_Villarreal_Alaves,H
+SP1_20260110_Girona_Osasuna,H
+SP1_20260110_Valencia_Elche,H
+SP1_20260111_Vallecano_Mallorca,H
+SP1_20260111_Levante_Espanol,D
+SP1_20260112_Sevilla_Celta,H
+SP1_20260116_Espanol_Girona,A
+SP1_20260117_Real Madrid_Levante,H
+SP1_20260117_Mallorca_Ath Bilbao,H
+SP1_20260117_Osasuna_Oviedo,A
+SP1_20260117_Betis_Villarreal,A
+SP1_20260118_Getafe_Valencia,H
+SP1_20260118_Ath Madrid_Alaves,H
+SP1_20260118_Celta_Vallecano,H
+SP1_20260118_Sociedad_Barcelona,A
+SP1_20260119_Elche_Sevilla,A
+SP1_20260123_Levante_Elche,H
+SP1_20260124_Vallecano_Osasuna,H
+SP1_20260124_Valencia_Espanol,H
+SP1_20260124_Sevilla_Ath Bilbao,H
+SP1_20260124_Villarreal_Real Madrid,A
+SP1_20260125_Ath Madrid_Mallorca,H
+SP1_20260125_Barcelona_Oviedo,H
+SP1_20260125_Sociedad_Celta,H
+SP1_20260125_Alaves_Betis,A
+SP1_20260126_Girona_Getafe,H
+SP1_20260130_Espanol_Alaves,H
+SP1_20260131_Oviedo_Girona,A
+SP1_20260131_Osasuna_Villarreal,A
+SP1_20260131_Levante_Ath Madrid,A
+SP1_20260131_Elche_Barcelona,A
+SP1_20260201_Real Madrid_Vallecano,H
+SP1_20260201_Betis_Valencia,H
+SP1_20260201_Getafe_Celta,H
+SP1_20260201_Ath Bilbao_Sociedad,H
+SP1_20260202_Mallorca_Sevilla,H
+SP1_20260206_Celta_Osasuna,H
+SP1_20260207_Barcelona_Mallorca,H
+SP1_20260207_Sociedad_Elche,H
+SP1_20260208_Alaves_Getafe,H
+SP1_20260208_Ath Bilbao_Levante,H
+SP1_20260208_Sevilla_Girona,H
+SP1_20260208_Ath Madrid_Betis,H
+SP1_20260208_Valencia_Real Madrid,A
+SP1_20260209_Villarreal_Espanol,H
+SP1_20260213_Elche_Osasuna,D
+SP1_20260214_Espanol_Celta,H
+SP1_20260214_Getafe_Villarreal,A
+SP1_20260214_Sevilla_Alaves,H
+SP1_20260214_Real Madrid_Sociedad,H
+SP1_20260215_Oviedo_Ath Bilbao,H
+SP1_20260215_Vallecano_Ath Madrid,A
+SP1_20260215_Levante_Valencia,H
+SP1_20260215_Mallorca_Betis,H
+SP1_20260216_Girona_Barcelona,A
+SP1_20260218_Levante_Villarreal,A
+SP1_20260220_Ath Bilbao_Elche,H
+SP1_20260221_Sociedad_Oviedo,H
+SP1_20260221_Betis_Vallecano,H
+SP1_20260221_Osasuna_Real Madrid,A
+SP1_20260221_Ath Madrid_Espanol,H
+SP1_20260222_Getafe_Sevilla,H
+SP1_20260222_Barcelona_Levante,H
+SP1_20260222_Celta_Mallorca,H
+SP1_20260222_Villarreal_Valencia,H
+SP1_20260223_Alaves_Girona,A
+SP1_20260227_Levante_Alaves,H
+SP1_20260228_Vallecano_Ath Bilbao,D
+SP1_20260228_Barcelona_Villarreal,H
+SP1_20260228_Mallorca_Sociedad,A
+SP1_20260228_Oviedo_Ath Madrid,A
+SP1_20260301_Elche_Espanol,D
+SP1_20260301_Valencia_Osasuna,H
+SP1_20260301_Betis_Sevilla,H
+SP1_20260301_Girona_Celta,H
+SP1_20260302_Real Madrid_Getafe,H
+SP1_20260304_Vallecano_Oviedo,H
+SP1_20260306_Celta_Real Madrid,A
+SP1_20260307_Osasuna_Mallorca,H
+SP1_20260307_Levante_Girona,A
+SP1_20260307_Ath Madrid_Sociedad,H
+SP1_20260307_Ath Bilbao_Barcelona,A
+SP1_20260308_Villarreal_Elche,H
+SP1_20260308_Getafe_Betis,H
+SP1_20260308_Sevilla_Vallecano,H
+SP1_20260308_Valencia_Alaves,H
+SP1_20260309_Espanol_Oviedo,H
+SP1_20260313_Alaves_Villarreal,A
+SP1_20260314_Girona_Ath Bilbao,H
+SP1_20260314_Ath Madrid_Getafe,H
+SP1_20260314_Oviedo_Valencia,H
+SP1_20260314_Real Madrid_Elche,H
+SP1_20260315_Mallorca_Espanol,H
+SP1_20260315_Barcelona_Sevilla,H
+SP1_20260315_Betis_Celta,H
+SP1_20260315_Sociedad_Osasuna,H
+SP1_20260316_Vallecano_Levante,H
+SP1_20260320_Villarreal_Sociedad,H
+SP1_20260321_Elche_Mallorca,H
+SP1_20260321_Espanol_Getafe,H
+SP1_20260321_Levante_Oviedo,H
+SP1_20260321_Osasuna_Girona,A
+SP1_20260321_Sevilla_Valencia,H
+SP1_20260322_Barcelona_Vallecano,H
+SP1_20260322_Celta_Alaves,H
+SP1_20260322_Ath Bilbao_Betis,H
+SP1_20260322_Real Madrid_Ath Madrid,H
+SP1_20260403_Vallecano_Elche,H
+SP1_20260404_Sociedad_Levante,H
+SP1_20260404_Mallorca_Real Madrid,A
+SP1_20260404_Betis_Espanol,H
+SP1_20260404_Ath Madrid_Barcelona,H
+SP1_20260405_Getafe_Ath Bilbao,H
+SP1_20260405_Valencia_Celta,H
+SP1_20260405_Oviedo_Sevilla,H
+SP1_20260405_Alaves_Osasuna,H
+SP1_20260406_Girona_Villarreal,A
+SP1_20260410_Real Madrid_Girona,H
+SP1_20260411_Sociedad_Alaves,H
+SP1_20260411_Elche_Valencia,A
+SP1_20260411_Barcelona_Espanol,H
+SP1_20260411_Sevilla_Ath Madrid,A
+SP1_20260412_Osasuna_Betis,A
+SP1_20260412_Mallorca_Vallecano,H
+SP1_20260412_Celta_Oviedo,H
+SP1_20260412_Ath Bilbao_Villarreal,H
+SP1_20260413_Levante_Getafe,D
+SP1_20260421_Ath Bilbao_Osasuna,H
+SP1_20260421_Mallorca_Valencia,H
+SP1_20260421_Girona_Betis,H
+SP1_20260421_Real Madrid_Alaves,H
+SP1_20260422_Elche_Ath Madrid,A
+SP1_20260422_Sociedad_Getafe,H
+SP1_20260422_Barcelona_Celta,H
+SP1_20260423_Levante_Sevilla,D
+SP1_20260423_Vallecano_Espanol,H
+SP1_20260423_Oviedo_Villarreal,A
+SP1_20260424_Betis_Real Madrid,A
+SP1_20260425_Alaves_Mallorca,H
+SP1_20260425_Getafe_Barcelona,A
+SP1_20260425_Valencia_Girona,H
+SP1_20260425_Ath Madrid_Ath Bilbao,H
+SP1_20260426_Vallecano_Sociedad,A
+SP1_20260426_Oviedo_Elche,H
+SP1_20260426_Osasuna_Sevilla,A
+SP1_20260426_Villarreal_Celta,H
+SP1_20260427_Espanol_Levante,H
+SP1_20260501_Girona_Mallorca,H
+SP1_20260502_Villarreal_Levante,H
+SP1_20260502_Valencia_Ath Madrid,A
+SP1_20260502_Alaves_Ath Bilbao,H
+SP1_20260502_Osasuna_Barcelona,A
+SP1_20260503_Celta_Elche,H
+SP1_20260503_Getafe_Vallecano,H
+SP1_20260503_Betis_Oviedo,H
+SP1_20260503_Espanol_Real Madrid,A
+SP1_20260504_Sevilla_Sociedad,H
+SP1_20260508_Levante_Osasuna,H
+SP1_20260509_Elche_Alaves,H
+SP1_20260509_Sevilla_Espanol,H
+SP1_20260509_Ath Madrid_Celta,H
+SP1_20260509_Sociedad_Betis,H
+SP1_20260510_Mallorca_Villarreal,A
+SP1_20260510_Ath Bilbao_Valencia,H
+SP1_20260510_Oviedo_Getafe,H
+SP1_20260510_Barcelona_Real Madrid,H
+SP1_20260511_Vallecano_Girona,A
+SP1_20260512_Celta_Levante,H
+SP1_20260512_Betis_Elche,H
+SP1_20260512_Osasuna_Ath Madrid,A
+SP1_20260513_Espanol_Ath Bilbao,H
+SP1_20260513_Villarreal_Sevilla,H
+SP1_20260513_Alaves_Barcelona,A
+SP1_20260513_Getafe_Mallorca,H
+SP1_20260514_Valencia_Vallecano,H
+SP1_20260514_Girona_Sociedad,A
+SP1_20260514_Real Madrid_Oviedo,H
+SP1_20260517_Ath Bilbao_Celta,H
+SP1_20260517_Ath Madrid_Girona,H
+SP1_20260517_Elche_Getafe,D
+SP1_20260517_Levante_Mallorca,H
+SP1_20260517_Osasuna_Espanol,H
+SP1_20260517_Oviedo_Alaves,H
+SP1_20260517_Sevilla_Real Madrid,A
+SP1_20260517_Sociedad_Valencia,H
+SP1_20260517_Vallecano_Villarreal,A
+SP1_20260517_Barcelona_Betis,H
+SP1_20260523_Alaves_Vallecano,H
+SP1_20260523_Betis_Levante,H
+SP1_20260523_Celta_Sevilla,H
+SP1_20260523_Espanol_Sociedad,A
+SP1_20260523_Getafe_Osasuna,H
+SP1_20260523_Girona_Elche,H
+SP1_20260523_Mallorca_Oviedo,H
+SP1_20260523_Real Madrid_Ath Bilbao,H
+SP1_20260523_Valencia_Barcelona,A
+SP1_20260524_Villarreal_Ath Madrid,A

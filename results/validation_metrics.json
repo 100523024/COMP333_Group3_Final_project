@@ -1,0 +1,140 @@
+{
+  "metric": "macro_f1 over labels H/D/A",
+  "feature_selection_adopted": false,
+  "feature_selection_votes": "1/3",
+  "final_model_columns": [
+    "Div",
+    "HomeTeam",
+    "AwayTeam",
+    "month",
+    "home_rest_days",
+    "home_prior_matches",
+    "home_points_last5",
+    "home_goal_difference_last5",
+    "away_rest_days",
+    "away_prior_matches",
+    "away_points_last5",
+    "away_goal_difference_last5"
+  ],
+  "baseline": {
+    "macro_f1": 0.407519,
+    "accuracy": 0.50742,
+    "f1_H": 0.631412,
+    "f1_D": 0.092081,
+    "f1_A": 0.499065,
+    "support_H": 755,
+    "support_D": 463,
+    "support_A": 534,
+    "n_fit": 14507,
+    "n_eval": 1752
+  },
+  "cleaning": {
+    "macro_f1": 0.407519,
+    "accuracy": 0.50742,
+    "f1_H": 0.631412,
+    "f1_D": 0.092081,
+    "f1_A": 0.499065,
+    "support_H": 755,
+    "support_D": 463,
+    "support_A": 534,
+    "n_fit": 14507,
+    "n_eval": 1752
+  },
+  "transformation": {
+    "macro_f1": 0.39943,
+    "accuracy": 0.502283,
+    "f1_H": 0.622735,
+    "f1_D": 0.060377,
+    "f1_A": 0.515178,
+    "support_H": 755,
+    "support_D": 463,
+    "support_A": 534,
+    "n_fit": 14507,
+    "n_eval": 1752
+  },
+  "feature_selection": {
+    "macro_f1": 0.39943,
+    "accuracy": 0.502283,
+    "f1_H": 0.622735,
+    "f1_D": 0.060377,
+    "f1_A": 0.515178,
+    "support_H": 755,
+    "support_D": 463,
+    "support_A": 534,
+    "n_fit": 14507,
+    "n_eval": 1752
+  },
+  "select_by_training_folds": [
+    {
+      "season": 2020,
+      "keep_div": 0.4116,
+      "drop_div": 0.4108
+    },
+    {
+      "season": 2021,
+      "keep_div": 0.4131,
+      "drop_div": 0.4121
+    },
+    {
+      "season": 2022,
+      "keep_div": 0.4214,
+      "drop_div": 0.4225
+    }
+  ],
+  "test": {
+    "fit_train_plus_validation": {
+      "baseline": {
+        "macro_f1": 0.391076,
+        "accuracy": 0.488584,
+        "f1_H": 0.612646,
+        "f1_D": 0.094251,
+        "f1_A": 0.466331,
+        "support_H": 1507,
+        "support_D": 883,
+        "support_A": 1114,
+        "n_fit": 16259,
+        "n_eval": 3504
+      },
+      "final": {
+        "macro_f1": 0.400184,
+        "accuracy": 0.492009,
+        "f1_H": 0.608409,
+        "f1_D": 0.105164,
+        "f1_A": 0.486979,
+        "support_H": 1507,
+        "support_D": 883,
+        "support_A": 1114,
+        "n_fit": 16259,
+        "n_eval": 3504
+      },
+      "final_minus_baseline": 0.009108
+    },
+    "fit_train_only": {
+      "baseline": {
+        "macro_f1": 0.385332,
+        "accuracy": 0.484018,
+        "f1_H": 0.606156,
+        "f1_D": 0.092486,
+        "f1_A": 0.457354,
+        "support_H": 1507,
+        "support_D": 883,
+        "support_A": 1114,
+        "n_fit": 14507,
+        "n_eval": 3504
+      },
+      "final": {
+        "macro_f1": 0.397786,
+        "accuracy": 0.493151,
+        "f1_H": 0.610725,
+        "f1_D": 0.095238,
+        "f1_A": 0.487395,
+        "support_H": 1507,
+        "support_D": 883,
+        "support_A": 1114,
+        "n_fit": 14507,
+        "n_eval": 3504
+      },
+      "final_minus_baseline": 0.012454
+    }
+  }
+}
