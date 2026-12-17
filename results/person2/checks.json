@@ -1,0 +1,72 @@
+{
+  "input": "results\\preparation\\matches_cleaned_AUDIT_NOT_MODEL_INPUT.csv",
+  "input_sha256": "b44d9acf8569da2b5492428e98c83c7032301a26c1e00665140c7f4d1acaf8ce",
+  "input_rows": 19763,
+  "input_columns_including_match_id": 185,
+  "versions": {
+    "pandas": "3.1.2",
+    "numpy": "2.3.3",
+    "scikit_learn": "1.10.0"
+  },
+  "exact_duplicate_rows": 0,
+  "duplicate_fixture_keys": 0,
+  "missing_core_values": 0,
+  "invalid_targets": 0,
+  "identity_cells_changed_by_cleaning": 0,
+  "rows_removed": 0,
+  "score_label_consistency": "passed",
+  "date_and_manifest_consistency": "passed",
+  "current_future_outcome_invariance": "passed",
+  "first_match_history_missing": "passed",
+  "rolling_points_and_rest_ranges": "passed",
+  "matches_existing_features": "passed",
+  "split_counts": {
+    "train": 14507,
+    "test": 3504,
+    "validation": 1752
+  },
+  "selected_group": "all_history",
+  "stage_columns": {
+    "Baseline": [
+      "Div",
+      "HomeTeam",
+      "AwayTeam"
+    ],
+    "Cleaning": [
+      "Div",
+      "HomeTeam",
+      "AwayTeam"
+    ],
+    "Transformation": [
+      "Div",
+      "HomeTeam",
+      "AwayTeam",
+      "month",
+      "home_rest_days",
+      "home_prior_matches",
+      "home_points_last5",
+      "home_goal_difference_last5",
+      "away_rest_days",
+      "away_prior_matches",
+      "away_points_last5",
+      "away_goal_difference_last5"
+    ],
+    "Feature selection": [
+      "Div",
+      "HomeTeam",
+      "AwayTeam",
+      "month",
+      "home_rest_days",
+      "home_prior_matches",
+      "home_points_last5",
+      "home_goal_difference_last5",
+      "away_rest_days",
+      "away_prior_matches",
+      "away_points_last5",
+      "away_goal_difference_last5"
+    ]
+  },
+  "test_scored": false,
+  "transfermarkt_included": false,
+  "shots_on_target_exceed_shots": 1
+}

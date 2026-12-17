@@ -1,0 +1,5 @@
+stage,macro_f1,feature_count_before_encoding,evaluation_split,baseline_status,delta_from_baseline
+Baseline,0.40737346101231187,3,validation_2023,already_cleaned_snapshot,0.0
+Cleaning,0.40737346101231187,3,validation_2023,already_cleaned_snapshot,0.0
+Transformation,0.39823412669483355,12,validation_2023,already_cleaned_snapshot,-0.00913933431747832
+Feature selection,0.39823412669483355,12,validation_2023,already_cleaned_snapshot,-0.00913933431747832
