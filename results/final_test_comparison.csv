@@ -1,4 +1,5 @@
 method,model_name,model_version,match_count,macro_f1,predictions_file,status
-trained_pipeline,,,,,,not_run
+baseline_pipeline,LogisticRegression + OneHotEncoder + StandardScaler,"scikit-learn 1.10.0, max_iter=2000",3504,0.391076,results/test_predictions_baseline.csv,measured
+trained_pipeline,LogisticRegression + OneHotEncoder + StandardScaler,"scikit-learn 1.10.0, max_iter=2000",3504,0.400184,results/test_predictions.csv,measured
 direct_llm_a,,,,,,not_run
 direct_llm_b,,,,,,not_run
