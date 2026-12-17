@@ -1,0 +1,12 @@
+test_duplicate_fixture_rejected (test_person2_preparation.PreparationTests.test_duplicate_fixture_rejected) ... ok
+test_invalid_target_rejected (test_person2_preparation.PreparationTests.test_invalid_target_rejected) ... ok
+test_leaking_feature_rejected (test_person2_preparation.PreparationTests.test_leaking_feature_rejected) ... ok
+test_manual_previous_five (test_person2_preparation.PreparationTests.test_manual_previous_five) ... ok
+test_missing_target_rejected (test_person2_preparation.PreparationTests.test_missing_target_rejected) ... ok
+test_whitespace_normalized (test_person2_preparation.PreparationTests.test_whitespace_normalized) ... ok
+test_wrong_date_rejected (test_person2_preparation.PreparationTests.test_wrong_date_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.944s
+
+OK
