@@ -48,7 +48,7 @@ are committed. Prompt records include the source correction and full public resp
 
 ## Team and submission
 
-Known team members: **Adrian, Idriss, and Shenhuan**. Add the remaining three members before submission.
+Known team members: **Adrian, Idriss Benabdessadek (student ID: 40248720), and Shenhuan**. Add the remaining three members before submission.
 
 - **LLM A:** GPT-6 in Codex; recorded model identifier `gpt-6-astra`.
 - **LLM B:** A different model; name and version to be added.
