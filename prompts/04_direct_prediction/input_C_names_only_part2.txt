@@ -1,0 +1,104 @@
+Continue with the next rows, same rules, same format (row_id,prediction only):
+
+Test rows T101 to T200:
+row_id,Div,date,HomeTeam,AwayTeam
+T101,D1,2025-05-11,Ein Frankfurt,St Pauli
+T102,SP1,2025-05-11,Barcelona,Real Madrid
+T103,SP1,2025-05-14,Real Madrid,Mallorca
+T104,SP1,2025-05-15,Getafe,Ath Bilbao
+T105,SP1,2025-05-15,Vallecano,Betis
+T106,F1,2025-05-17,Strasbourg,Le Havre
+T107,E0,2025-05-20,Man City,Bournemouth
+T108,SP1,2025-05-24,Vallecano,Mallorca
+T109,SP1,2025-05-24,Alaves,Osasuna
+T110,E0,2025-08-16,Wolves,Man City
+T111,SP1,2025-08-16,Valencia,Sociedad
+T112,E0,2025-08-25,Newcastle,Liverpool
+T113,SP1,2025-08-25,Sevilla,Getafe
+T114,SP1,2025-08-27,Celta,Betis
+T115,I1,2025-08-29,Cremonese,Sassuolo
+T116,D1,2025-08-30,Hoffenheim,Ein Frankfurt
+T117,E0,2025-08-30,Wolves,Everton
+T118,SP1,2025-08-30,Girona,Sevilla
+T119,D1,2025-09-21,Dortmund,Wolfsburg
+T120,F1,2025-09-27,Paris SG,Auxerre
+T121,I1,2025-09-28,Pisa,Fiorentina
+T122,SP1,2025-09-28,Betis,Osasuna
+T123,I1,2025-10-04,Parma,Lecce
+T124,D1,2025-10-05,Hamburg,Mainz
+T125,E0,2025-10-18,Burnley,Leeds
+T126,SP1,2025-10-18,Ath Madrid,Osasuna
+T127,E0,2025-10-19,Liverpool,Man United
+T128,E0,2025-10-25,Chelsea,Sunderland
+T129,I1,2025-10-25,Cremonese,Atalanta
+T130,F1,2025-10-26,Angers,Lorient
+T131,F1,2025-10-26,Lyon,Strasbourg
+T132,F1,2025-10-29,Nantes,Monaco
+T133,D1,2025-11-01,Mainz,Werder Bremen
+T134,SP1,2025-11-07,Elche,Sociedad
+T135,E0,2025-11-08,Everton,Fulham
+T136,E0,2025-11-08,Sunderland,Arsenal
+T137,F1,2025-11-09,Metz,Nice
+T138,D1,2025-11-22,Dortmund,Stuttgart
+T139,E0,2025-11-22,Bournemouth,West Ham
+T140,E0,2025-11-22,Wolves,Crystal Palace
+T141,I1,2025-11-22,Udinese,Bologna
+T142,I1,2025-11-23,Cremonese,Roma
+T143,SP1,2025-11-29,Levante,Ath Bilbao
+T144,SP1,2025-11-30,Sociedad,Villarreal
+T145,E0,2025-12-03,Arsenal,Brentford
+T146,E0,2025-12-03,Leeds,Chelsea
+T147,D1,2025-12-06,Wolfsburg,Union Berlin
+T148,D1,2025-12-06,Heidenheim,Freiburg
+T149,SP1,2025-12-06,Betis,Barcelona
+T150,E0,2025-12-13,Arsenal,Wolves
+T151,SP1,2025-12-13,Mallorca,Elche
+T152,SP1,2025-12-14,Alaves,Real Madrid
+T153,I1,2025-12-15,Roma,Como
+T154,D1,2025-12-20,RB Leipzig,Leverkusen
+T155,E0,2025-12-20,Brighton,Sunderland
+T156,I1,2025-12-27,Pisa,Juventus
+T157,SP1,2026-01-03,Osasuna,Ath Bilbao
+T158,I1,2026-01-10,Atalanta,Torino
+T159,E0,2026-01-17,Chelsea,Brentford
+T160,F1,2026-01-17,Angers,Marseille
+T161,F1,2026-01-18,Nantes,Paris FC
+T162,E0,2026-01-24,West Ham,Sunderland
+T163,D1,2026-01-25,Freiburg,FC Koln
+T164,I1,2026-01-31,Cagliari,Verona
+T165,SP1,2026-02-01,Getafe,Celta
+T166,E0,2026-02-06,Leeds,Nott'm Forest
+T167,D1,2026-02-07,Heidenheim,Hamburg
+T168,F1,2026-02-08,Le Havre,Strasbourg
+T169,I1,2026-02-09,Roma,Cagliari
+T170,E0,2026-02-10,Chelsea,Leeds
+T171,SP1,2026-02-14,Espanol,Celta
+T172,SP1,2026-02-14,Real Madrid,Sociedad
+T173,SP1,2026-02-15,Levante,Valencia
+T174,D1,2026-02-21,Wolfsburg,Augsburg
+T175,D1,2026-03-07,Wolfsburg,Hamburg
+T176,I1,2026-03-07,Juventus,Pisa
+T177,D1,2026-03-08,St Pauli,Ein Frankfurt
+T178,SP1,2026-03-08,Valencia,Alaves
+T179,E0,2026-03-22,Aston Villa,West Ham
+T180,SP1,2026-03-22,Celta,Alaves
+T181,D1,2026-04-04,Hoffenheim,Mainz
+T182,D1,2026-04-05,Ein Frankfurt,FC Koln
+T183,F1,2026-04-05,Monaco,Marseille
+T184,SP1,2026-04-05,Getafe,Ath Bilbao
+T185,I1,2026-04-06,Juventus,Genoa
+T186,F1,2026-04-12,Lyon,Lorient
+T187,D1,2026-04-25,Wolfsburg,M'gladbach
+T188,I1,2026-04-25,Parma,Pisa
+T189,F1,2026-04-26,Le Havre,Metz
+T190,I1,2026-04-26,Fiorentina,Sassuolo
+T191,SP1,2026-05-01,Girona,Mallorca
+T192,E0,2026-05-04,Everton,Man City
+T193,D1,2026-05-09,Wolfsburg,Bayern Munich
+T194,D1,2026-05-09,Hoffenheim,Werder Bremen
+T195,E0,2026-05-09,Fulham,Bournemouth
+T196,SP1,2026-05-09,Sevilla,Espanol
+T197,SP1,2026-05-12,Osasuna,Ath Madrid
+T198,SP1,2026-05-12,Betis,Elche
+T199,SP1,2026-05-17,Ath Madrid,Girona
+T200,I1,2026-05-23,Bologna,Inter

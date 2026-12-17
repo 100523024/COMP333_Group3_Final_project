@@ -1,0 +1,104 @@
+Continue with the next rows, same rules, same format (row_id,prediction only):
+
+Test rows T101 to T200:
+row_id,Div,HomeTeam,AwayTeam,month,home_rest_days,home_prior_matches,home_points_last5,home_goal_difference_last5,away_rest_days,away_prior_matches,away_points_last5,away_goal_difference_last5
+T101,D1,Ein Frankfurt,St Pauli,5,7.0,338,1.6,1.0,8.0,32,1.2,0.0
+T102,SP1,Barcelona,Real Madrid,5,8.0,376,2.6,0.8,7.0,376,2.4,0.6
+T103,SP1,Real Madrid,Mallorca,5,3.0,377,2.4,0.6,4.0,187,1.4,0.2
+T104,SP1,Getafe,Ath Bilbao,5,5.0,339,0.0,-1.6,4.0,377,2.0,0.6
+T105,SP1,Vallecano,Betis,5,6.0,225,1.4,-0.6,4.0,377,2.0,1.2
+T106,F1,Strasbourg,Le Havre,5,7.0,284,1.6,0.4,7.0,67,0.8,-1.2
+T107,E0,Man City,Bournemouth,5,10.0,378,2.6,1.4,10.0,302,1.6,0.2
+T108,SP1,Vallecano,Mallorca,5,6.0,227,2.0,0.0,6.0,189,0.6,-0.6
+T109,SP1,Alaves,Osasuna,5,6.0,303,2.0,0.4,6.0,265,2.0,0.6
+T110,E0,Wolves,Man City,8,83.0,266,0.8,-0.4,83.0,380,2.6,1.2
+T111,SP1,Valencia,Sociedad,8,85.0,380,1.4,0.4,84.0,380,0.8,-1.2
+T112,E0,Newcastle,Liverpool,8,9.0,343,1.0,0.0,10.0,381,1.0,-0.2
+T113,SP1,Sevilla,Getafe,8,8.0,381,0.6,-1.0,8.0,343,1.2,-0.6
+T114,SP1,Celta,Betis,8,4.0,382,1.4,-0.2,5.0,382,1.2,-0.4
+T115,I1,Cremonese,Sassuolo,8,6.0,39,1.2,-0.8,6.0,343,0.8,-0.8
+T116,D1,Hoffenheim,Ein Frankfurt,8,7.0,341,1.0,-0.8,7.0,341,2.2,1.8
+T117,E0,Wolves,Everton,8,7.0,268,0.2,-1.8,6.0,382,2.4,1.2
+T118,SP1,Girona,Sevilla,8,6.0,192,0.6,-2.2,5.0,382,0.6,-1.0
+T119,D1,Dortmund,Wolfsburg,9,8.0,343,2.6,2.0,8.0,343,1.8,0.6
+T120,F1,Paris SG,Auxerre,9,5.0,366,2.4,1.2,6.0,77,1.2,-0.4
+T121,I1,Pisa,Fiorentina,9,6.0,4,0.2,-0.8,7.0,384,1.0,-0.4
+T122,SP1,Betis,Osasuna,9,9.0,386,1.6,0.4,3.0,272,1.4,0.2
+T123,I1,Parma,Lecce,10,5.0,157,1.0,-0.6,6.0,157,0.4,-1.2
+T124,D1,Hamburg,Mainz,10,7.0,107,1.0,-1.2,8.0,345,0.8,-0.2
+T125,E0,Burnley,Leeds,10,13.0,273,0.2,-1.4,14.0,121,1.0,0.0
+T126,SP1,Ath Madrid,Osasuna,10,13.0,388,2.2,1.2,15.0,274,1.4,0.0
+T127,E0,Liverpool,Man United,10,15.0,387,1.8,0.2,15.0,387,1.8,-0.2
+T128,E0,Chelsea,Sunderland,10,7.0,388,1.4,0.2,7.0,84,1.6,0.2
+T129,I1,Cremonese,Atalanta,10,5.0,45,0.8,-0.6,6.0,387,1.8,1.2
+T130,F1,Angers,Lorient,10,8.0,336,0.4,-1.6,7.0,232,1.0,-0.8
+T131,F1,Lyon,Strasbourg,10,8.0,370,1.2,-0.4,9.0,293,2.0,1.2
+T132,F1,Nantes,Monaco,10,5.0,371,1.2,-0.2,4.0,371,1.6,0.4
+T133,D1,Mainz,Werder Bremen,11,6.0,348,0.6,-1.0,8.0,314,1.4,-1.0
+T134,SP1,Elche,Sociedad,11,5.0,125,0.8,-0.8,6.0,391,1.4,0.0
+T135,E0,Everton,Fulham,11,5.0,390,1.0,-0.8,7.0,200,0.6,-0.6
+T136,E0,Sunderland,Arsenal,11,5.0,86,2.0,0.4,7.0,390,3.0,1.4
+T137,F1,Metz,Nice,11,7.0,225,1.2,-1.6,8.0,373,2.0,0.6
+T138,D1,Dortmund,Stuttgart,11,14.0,350,1.6,0.2,13.0,282,2.4,0.8
+T139,E0,Bournemouth,West Ham,11,13.0,315,1.4,-0.4,14.0,391,1.2,-0.4
+T140,E0,Wolves,Crystal Palace,11,14.0,277,0.2,-1.8,13.0,391,1.0,0.0
+T141,I1,Udinese,Bologna,11,13.0,391,1.4,-0.4,13.0,391,2.2,1.2
+T142,I1,Cremonese,Roma,11,16.0,49,1.0,0.0,14.0,391,1.8,0.4
+T143,SP1,Levante,Ath Bilbao,11,8.0,241,0.2,-1.4,7.0,393,0.8,-1.0
+T144,SP1,Sociedad,Villarreal,11,8.0,393,2.2,0.8,8.0,393,2.6,1.8
+T145,E0,Arsenal,Brentford,12,3.0,393,2.2,1.2,4.0,165,1.8,0.4
+T146,E0,Leeds,Chelsea,12,4.0,127,0.6,-1.2,3.0,393,2.0,1.0
+T147,D1,Wolfsburg,Union Berlin,12,6.0,352,0.8,-0.6,7.0,216,1.0,-0.2
+T148,D1,Heidenheim,Freiburg,12,7.0,80,0.8,-2.0,6.0,318,1.4,-0.2
+T149,SP1,Betis,Barcelona,12,6.0,394,1.6,0.6,4.0,395,3.0,2.4
+T150,E0,Arsenal,Wolves,12,7.0,395,1.6,0.8,5.0,281,0.0,-2.0
+T151,SP1,Mallorca,Elche,12,8.0,205,1.0,-0.6,6.0,129,1.0,0.0
+T152,SP1,Alaves,Real Madrid,12,8.0,319,1.2,-0.4,7.0,396,1.2,0.2
+T153,I1,Roma,Como,12,8.0,394,1.2,0.2,9.0,52,1.6,0.4
+T154,D1,RB Leipzig,Leverkusen,12,8.0,320,1.4,0.8,7.0,354,1.8,1.4
+T155,E0,Brighton,Sunderland,12,7.0,320,1.4,0.0,6.0,92,1.4,-0.4
+T156,I1,Pisa,Juventus,12,6.0,16,0.4,-0.8,7.0,396,2.0,0.4
+T157,SP1,Osasuna,Ath Bilbao,1,14.0,283,1.4,0.2,12.0,398,1.2,-0.6
+T158,I1,Atalanta,Torino,1,3.0,399,2.4,0.8,3.0,399,1.8,0.6
+T159,E0,Chelsea,Brentford,1,10.0,401,0.6,-0.4,10.0,173,2.6,2.0
+T160,F1,Angers,Marseille,1,13.0,345,1.8,0.6,13.0,379,1.4,0.4
+T161,F1,Nantes,Paris FC,1,14.0,379,0.8,-1.0,14.0,17,0.4,-1.2
+T162,E0,West Ham,Sunderland,1,7.0,402,0.8,-0.8,7.0,98,1.2,-0.4
+T163,D1,Freiburg,FC Koln,1,7.0,324,1.6,0.0,8.0,290,0.8,-0.8
+T164,I1,Cagliari,Verona,1,7.0,326,1.4,-0.4,5.0,326,0.4,-0.8
+T165,SP1,Getafe,Celta,2,6.0,363,0.4,-1.2,7.0,401,2.0,1.0
+T166,E0,Leeds,Nott'm Forest,2,6.0,138,1.0,-0.8,5.0,138,1.6,0.2
+T167,D1,Heidenheim,Hamburg,2,6.0,88,0.4,-1.0,7.0,121,0.8,-0.2
+T168,F1,Le Havre,Strasbourg,2,9.0,88,1.0,-0.2,7.0,305,1.6,0.6
+T169,I1,Roma,Cagliari,2,7.0,403,2.0,1.0,9.0,327,2.0,0.6
+T170,E0,Chelsea,Leeds,2,3.0,405,2.4,1.2,4.0,139,1.4,-0.4
+T171,SP1,Espanol,Celta,2,5.0,327,0.2,-1.4,8.0,403,1.4,0.2
+T172,SP1,Real Madrid,Sociedad,2,6.0,403,3.0,2.2,7.0,403,2.6,1.2
+T173,SP1,Levante,Valencia,2,7.0,250,1.0,-0.6,7.0,403,1.4,-0.2
+T174,D1,Wolfsburg,Augsburg,2,6.0,362,0.4,-0.8,6.0,362,2.0,0.2
+T175,D1,Wolfsburg,Hamburg,3,6.0,364,0.2,-1.4,3.0,126,1.4,0.2
+T176,I1,Juventus,Pisa,3,6.0,407,1.0,0.0,5.0,27,0.2,-1.0
+T177,D1,St Pauli,Ein Frankfurt,3,8.0,58,1.8,-0.4,7.0,364,1.4,0.4
+T178,SP1,Valencia,Alaves,3,7.0,406,1.2,-0.2,9.0,330,1.0,-0.6
+T179,E0,Aston Villa,West Ham,3,7.0,296,0.8,-1.2,8.0,410,1.2,-0.4
+T180,SP1,Celta,Alaves,3,7.0,408,1.6,0.4,9.0,332,0.6,-0.6
+T181,D1,Hoffenheim,Mainz,4,15.0,367,1.0,-0.8,13.0,367,1.8,0.6
+T182,D1,Ein Frankfurt,FC Koln,4,14.0,367,1.4,0.2,15.0,299,0.6,-0.6
+T183,F1,Monaco,Marseille,4,14.0,389,3.0,1.6,14.0,389,1.8,0.0
+T184,SP1,Getafe,Ath Bilbao,4,15.0,371,1.8,0.4,14.0,409,1.4,-0.4
+T185,I1,Juventus,Genoa,4,16.0,410,1.6,0.6,17.0,372,1.8,0.4
+T186,F1,Lyon,Lorient,4,7.0,390,0.6,-0.4,7.0,252,1.2,0.0
+T187,D1,Wolfsburg,M'gladbach,4,7.0,370,0.8,-0.8,6.0,370,1.2,0.2
+T188,I1,Parma,Pisa,4,7.0,185,1.0,-0.8,6.0,33,0.6,-1.6
+T189,F1,Le Havre,Metz,4,8.0,98,0.8,-0.2,7.0,244,0.4,-1.0
+T190,I1,Fiorentina,Sassuolo,4,6.0,413,2.2,1.0,9.0,375,1.4,0.0
+T191,SP1,Girona,Mallorca,5,6.0,223,0.8,-0.4,6.0,223,1.4,0.4
+T192,E0,Everton,Man City,5,9.0,414,0.8,-0.2,12.0,413,2.2,1.0
+T193,D1,Wolfsburg,Bayern Munich,5,6.0,372,1.0,-0.6,7.0,372,2.6,1.8
+T194,D1,Hoffenheim,Werder Bremen,5,7.0,372,1.6,0.2,7.0,338,0.8,-0.6
+T195,E0,Fulham,Bournemouth,5,7.0,225,1.4,-0.4,6.0,339,2.2,1.0
+T196,SP1,Sevilla,Espanol,5,5.0,414,1.2,-0.4,6.0,338,0.4,-1.2
+T197,SP1,Osasuna,Ath Madrid,5,4.0,301,0.8,-0.4,3.0,415,1.2,0.0
+T198,SP1,Betis,Elche,5,3.0,415,1.8,0.8,3.0,149,2.0,0.2
+T199,SP1,Ath Madrid,Girona,5,5.0,416,1.8,0.4,3.0,226,0.4,-0.6
+T200,I1,Bologna,Inter,5,6.0,417,1.4,-0.4,6.0,417,2.2,1.6

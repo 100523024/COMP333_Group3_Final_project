@@ -1,5 +1,5 @@
 method,model_name,model_version,match_count,macro_f1,predictions_file,status
 baseline_pipeline,LogisticRegression + OneHotEncoder + StandardScaler,"scikit-learn 1.10.0, max_iter=2000",3504,0.391076,results/test_predictions_baseline.csv,measured
 trained_pipeline,LogisticRegression + OneHotEncoder + StandardScaler,"scikit-learn 1.10.0, max_iter=2000",3504,0.400184,results/test_predictions.csv,measured
-direct_llm_a,,,,,,not_run
-direct_llm_b,,,,,,not_run
+direct_llm_a,ChatGPT-6,"chatgpt.com Temporary Chat, 2026-12-17, version A (same inputs as model)",200,0.412873,results/person4/direct_predictions/chatgpt-6_A_full.csv,"measured on 200-match test sample (trained_pipeline 0.392741 on same 200); no clear memory of test matches (same score before/after Dec 2025 cutoff), see results/person4/FINDINGS.md"
+direct_llm_b,Claude Opus 5.5,"claude.ai new chat, 2026-12-17, version A (same inputs as model)",200,0.745678,results/person4/direct_predictions/claude-opus-5.5_A_full.csv,"measured on 200-match test sample (trained_pipeline 0.392741 on same 200); NOT a fair forecast: recalls 2024-2025 results (names only 0.871 before 2026, 0.451 in 2026), see results/person4/FINDINGS.md"

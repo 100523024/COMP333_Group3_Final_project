@@ -1,0 +1,5 @@
+llm,season,FTR_correct,all_3_odds_within_0.05
+chatgpt-6,2015-16,4/4,0/4
+chatgpt-6,2025-26,1/4,0/4
+claude-opus-5.5,2015-16,4/4,0/4
+claude-opus-5.5,2025-26,2/4,0/4

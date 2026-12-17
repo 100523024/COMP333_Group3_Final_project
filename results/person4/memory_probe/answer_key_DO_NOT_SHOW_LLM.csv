@@ -1,0 +1,9 @@
+row_id,Div,Date,HomeTeam,AwayTeam,FTR,B365H,B365D,B365A
+M1,E0,19/03/2016,Everton,Arsenal,A,2.7,3.5,2.7
+M2,E0,29/08/2015,Liverpool,West Ham,A,1.36,5.5,9.0
+M3,E0,13/02/2016,Everton,West Brom,A,1.53,4.2,7.5
+M4,E0,13/12/2015,Aston Villa,Arsenal,A,6.5,4.2,1.57
+M5,F1,15/02/2026,Lyon,Nice,H,1.62,3.9,5.5
+M6,E0,12/04/2026,Crystal Palace,Newcastle,H,3.0,3.6,2.2
+M7,I1,03/05/2026,Juventus,Verona,D,1.22,6.5,12.0
+M8,D1,08/03/2026,St Pauli,Ein Frankfurt,D,2.63,3.4,2.6
