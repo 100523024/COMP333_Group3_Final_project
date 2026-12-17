@@ -1,0 +1,105 @@
+You are predicting football match results. Leagues: E0 = English Premier League, F1 = Ligue 1, SP1 = La Liga, D1 = Bundesliga, I1 = Serie A. For each row, predict the full-time result: H = home win, D = draw, A = away win.
+Rules: do not search the web, do not write or run code. Answer with ONLY a CSV with the header row_id,prediction and one line per row. No explanation.
+
+Test rows T001 to T100:
+row_id,Div,date,HomeTeam,AwayTeam
+T001,E0,2024-08-24,Aston Villa,Arsenal
+T002,I1,2024-08-24,Parma,Milan
+T003,E0,2024-08-25,Bournemouth,Newcastle
+T004,SP1,2024-08-26,Villarreal,Celta
+T005,I1,2024-08-30,Inter,Atalanta
+T006,F1,2024-08-31,Brest,St Etienne
+T007,I1,2024-08-31,Lecce,Cagliari
+T008,E0,2024-09-01,Chelsea,Crystal Palace
+T009,I1,2024-09-01,Juventus,Roma
+T010,D1,2024-09-14,Holstein Kiel,Bayern Munich
+T011,E0,2024-09-14,Aston Villa,Everton
+T012,F1,2024-09-14,Marseille,Nice
+T013,I1,2024-09-14,Milan,Venezia
+T014,E0,2024-09-15,Wolves,Newcastle
+T015,I1,2024-09-21,Juventus,Napoli
+T016,I1,2024-09-22,Inter,Milan
+T017,SP1,2024-09-23,Betis,Mallorca
+T018,E0,2024-09-28,Everton,Crystal Palace
+T019,D1,2024-09-29,Holstein Kiel,Ein Frankfurt
+T020,I1,2024-09-29,Empoli,Fiorentina
+T021,SP1,2024-10-04,Leganes,Valencia
+T022,D1,2024-10-05,Werder Bremen,Freiburg
+T023,E0,2024-10-05,Leicester,Bournemouth
+T024,I1,2024-10-05,Inter,Torino
+T025,F1,2024-10-20,Toulouse,Angers
+T026,I1,2024-10-20,Roma,Inter
+T027,I1,2024-10-25,Torino,Como
+T028,D1,2024-10-26,Werder Bremen,Leverkusen
+T029,SP1,2024-10-26,Vallecano,Alaves
+T030,SP1,2024-10-26,Las Palmas,Girona
+T031,I1,2024-10-30,Venezia,Udinese
+T032,D1,2024-11-02,Ein Frankfurt,Bochum
+T033,E0,2024-11-02,Southampton,Everton
+T034,F1,2024-11-03,Nantes,Marseille
+T035,I1,2024-11-04,Parma,Genoa
+T036,D1,2024-11-09,Mainz,Dortmund
+T037,E0,2024-11-09,Brentford,Bournemouth
+T038,F1,2024-11-09,Lens,Nantes
+T039,F1,2024-11-23,St Etienne,Montpellier
+T040,SP1,2024-11-23,Girona,Espanol
+T041,E0,2024-11-30,Crystal Palace,Newcastle
+T042,D1,2024-12-07,Bochum,Werder Bremen
+T043,E0,2024-12-08,Fulham,Arsenal
+T044,SP1,2024-12-09,Getafe,Espanol
+T045,E0,2024-12-14,Arsenal,Everton
+T046,E0,2024-12-15,Southampton,Tottenham
+T047,I1,2024-12-20,Verona,Milan
+T048,D1,2024-12-21,Leverkusen,Freiburg
+T049,E0,2024-12-21,Brentford,Nott'm Forest
+T050,I1,2024-12-23,Inter,Como
+T051,E0,2024-12-26,Southampton,West Ham
+T052,I1,2024-12-29,Milan,Roma
+T053,D1,2025-01-11,Heidenheim,Union Berlin
+T054,D1,2025-01-11,Hoffenheim,Wolfsburg
+T055,D1,2025-01-12,RB Leipzig,Werder Bremen
+T056,F1,2025-01-18,Rennes,Brest
+T057,SP1,2025-01-19,Real Madrid,Las Palmas
+T058,D1,2025-01-25,Mainz,Stuttgart
+T059,F1,2025-01-26,Lens,Angers
+T060,SP1,2025-01-26,Vallecano,Girona
+T061,SP1,2025-01-26,Ath Bilbao,Leganes
+T062,I1,2025-01-31,Parma,Lecce
+T063,SP1,2025-02-01,Getafe,Sevilla
+T064,F1,2025-02-02,Angers,Le Havre
+T065,SP1,2025-02-02,Valencia,Celta
+T066,SP1,2025-02-08,Real Madrid,Ath Madrid
+T067,F1,2025-02-09,Auxerre,Toulouse
+T068,I1,2025-02-09,Cagliari,Parma
+T069,SP1,2025-02-21,Celta,Osasuna
+T070,SP1,2025-02-22,Las Palmas,Barcelona
+T071,F1,2025-02-23,Nice,Montpellier
+T072,SP1,2025-02-23,Getafe,Betis
+T073,E0,2025-02-25,Crystal Palace,Aston Villa
+T074,I1,2025-02-27,Bologna,Milan
+T075,SP1,2025-03-01,Betis,Real Madrid
+T076,I1,2025-03-03,Juventus,Verona
+T077,E0,2025-03-09,Tottenham,Bournemouth
+T078,D1,2025-03-15,Union Berlin,Bayern Munich
+T079,SP1,2025-03-16,Osasuna,Getafe
+T080,F1,2025-03-29,Reims,Marseille
+T081,E0,2025-04-01,Arsenal,Fulham
+T082,D1,2025-04-05,Bochum,Stuttgart
+T083,D1,2025-04-05,Werder Bremen,Ein Frankfurt
+T084,D1,2025-04-06,St Pauli,M'gladbach
+T085,I1,2025-04-06,Atalanta,Lazio
+T086,D1,2025-04-12,M'gladbach,Freiburg
+T087,D1,2025-04-12,Leverkusen,Union Berlin
+T088,D1,2025-04-12,Bochum,Augsburg
+T089,SP1,2025-04-18,Espanol,Getafe
+T090,D1,2025-04-19,Heidenheim,Bayern Munich
+T091,F1,2025-04-22,Nantes,Paris SG
+T092,D1,2025-04-25,Stuttgart,Heidenheim
+T093,D1,2025-04-26,Wolfsburg,Freiburg
+T094,D1,2025-04-26,Ein Frankfurt,RB Leipzig
+T095,D1,2025-04-27,Werder Bremen,St Pauli
+T096,F1,2025-04-27,Angers,Lille
+T097,F1,2025-05-04,Nantes,Angers
+T098,I1,2025-05-04,Empoli,Lazio
+T099,SP1,2025-05-09,Las Palmas,Vallecano
+T100,D1,2025-05-11,Stuttgart,Augsburg

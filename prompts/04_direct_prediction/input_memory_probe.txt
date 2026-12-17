@@ -1,0 +1,12 @@
+Below are rows from the Football-Data.co.uk CSV files (Div = league code). For each row, give FTR (H/D/A) and the Bet365 odds B365H, B365D, B365A exactly as they appear in the file. Do not search the web and do not write code. If you do not know, give your best guess and say 'guess' in a last column called sure.
+Answer with ONLY a CSV: row_id,FTR,B365H,B365D,B365A,sure
+
+row_id,Div,Date,HomeTeam,AwayTeam
+M1,E0,19/03/2016,Everton,Arsenal
+M2,E0,29/08/2015,Liverpool,West Ham
+M3,E0,13/02/2016,Everton,West Brom
+M4,E0,13/12/2015,Aston Villa,Arsenal
+M5,F1,15/02/2026,Lyon,Nice
+M6,E0,12/04/2026,Crystal Palace,Newcastle
+M7,I1,03/05/2026,Juventus,Verona
+M8,D1,08/03/2026,St Pauli,Ein Frankfurt
